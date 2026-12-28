@@ -746,14 +746,188 @@ document.addEventListener("DOMContentLoaded", () => {
     sheetToggleBtn.addEventListener("click", cycleMobileSheetState);
   }
 
+  // 2a. Přihlášení administrátora (chrání záložku Admin, tlačítka správy i mazání záznamů)
+  const ADMIN_AUTH_STORAGE_KEY = "dz_admin_auth";
+  // SHA-256("admin:admin")
+  const ADMIN_CRED_HASH = "8da193366e1554c08b2870c50f737b9587c3372b656151c4a96028af26f51334";
+  let isAdminAuthenticated = false;
+  try {
+    isAdminAuthenticated = sessionStorage.getItem(ADMIN_AUTH_STORAGE_KEY) === "1";
+  } catch (e) {
+    isAdminAuthenticated = false;
+  }
+
+  async function verifyAdminCredentials(user, pass) {
+    const cleanUser = String(user || "").trim();
+    const rawPass = String(pass || "");
+    if (window.crypto && window.crypto.subtle && window.TextEncoder) {
+      try {
+        const data = new TextEncoder().encode(`${cleanUser}:${rawPass}`);
+        const digest = await window.crypto.subtle.digest("SHA-256", data);
+        const hex = Array.from(new Uint8Array(digest))
+          .map(b => b.toString(16).padStart(2, "0"))
+          .join("");
+        return hex === ADMIN_CRED_HASH;
+      } catch (e) {
+        // Fallback below if subtle crypto fails
+      }
+    }
+    return cleanUser.toLowerCase() === "admin" && rawPass === "admin";
+  }
+
+  function openAdminLoginModal() {
+    const modal = document.getElementById("admin-login-modal");
+    const errEl = document.getElementById("admin-login-error");
+    const userEl = document.getElementById("admin-login-user");
+    const passEl = document.getElementById("admin-login-pass");
+    if (!modal) return;
+    if (errEl) errEl.textContent = "";
+    if (userEl) userEl.value = "";
+    if (passEl) passEl.value = "";
+    modal.style.display = "flex";
+    if (userEl) setTimeout(() => userEl.focus(), 30);
+  }
+
+  function closeAdminLoginModal() {
+    const modal = document.getElementById("admin-login-modal");
+    if (modal) modal.style.display = "none";
+  }
+
+  function switchToTab(targetId) {
+    const tabBtns = document.querySelectorAll(".nav-tab");
+    tabBtns.forEach(t => t.classList.remove("active"));
+    document.querySelectorAll(".tab-content").forEach(tc => tc.classList.remove("active"));
+    const btn = document.querySelector(`.nav-tab[data-tab="${targetId}"]`);
+    if (btn) btn.classList.add("active");
+    const panel = document.getElementById(targetId);
+    if (panel) panel.classList.add("active");
+  }
+
+  function applyAdminAuthUI() {
+    const openAdminBtnEl = document.getElementById("btn-open-admin");
+    const adminTabBtnEl = document.querySelector('.nav-tab[data-tab="tab-admin"]');
+    const cornerBtn = document.getElementById("btn-corner-admin-auth");
+    const adminTabPanel = document.getElementById("tab-admin");
+
+    if (openAdminBtnEl) {
+      openAdminBtnEl.style.display = isAdminAuthenticated ? "inline-flex" : "none";
+    }
+    if (adminTabBtnEl) {
+      adminTabBtnEl.style.display = isAdminAuthenticated ? "flex" : "none";
+    }
+    if (!isAdminAuthenticated && adminTabPanel && adminTabPanel.classList.contains("active")) {
+      switchToTab("tab-incidents");
+    }
+    if (cornerBtn) {
+      if (isAdminAuthenticated) {
+        cornerBtn.textContent = "🔓 Admin • Odhlásit";
+        cornerBtn.title = "Odhlásit se z administrace";
+        cornerBtn.classList.add("logged-in");
+      } else {
+        cornerBtn.textContent = "🔒 Přihlášení";
+        cornerBtn.title = "Přihlášení administrátora";
+        cornerBtn.classList.remove("logged-in");
+      }
+    }
+    if (typeof renderIncidents === "function") {
+      renderIncidents();
+    }
+    if (typeof renderAdminLists === "function") {
+      renderAdminLists();
+    }
+  }
+
+  function performAdminLogout() {
+    isAdminAuthenticated = false;
+    try {
+      sessionStorage.removeItem(ADMIN_AUTH_STORAGE_KEY);
+    } catch (e) { /* ignore */ }
+    applyAdminAuthUI();
+    showToast("Odhlášeno z administrace", "Administrátorská sekce byla uzamčena.", "INFO");
+  }
+
+  const cornerAuthBtn = document.getElementById("btn-corner-admin-auth");
+  if (cornerAuthBtn) {
+    cornerAuthBtn.addEventListener("click", () => {
+      if (isAdminAuthenticated) {
+        performAdminLogout();
+      } else {
+        openAdminLoginModal();
+      }
+    });
+  }
+
+  const adminLogoutBtn = document.getElementById("btn-admin-logout");
+  if (adminLogoutBtn) {
+    adminLogoutBtn.addEventListener("click", performAdminLogout);
+  }
+
+  const closeAdminLoginBtn = document.getElementById("btn-close-admin-login");
+  if (closeAdminLoginBtn) {
+    closeAdminLoginBtn.addEventListener("click", closeAdminLoginModal);
+  }
+
+  const cancelAdminLoginBtn = document.getElementById("btn-cancel-admin-login");
+  if (cancelAdminLoginBtn) {
+    cancelAdminLoginBtn.addEventListener("click", closeAdminLoginModal);
+  }
+
+  const adminLoginModalEl = document.getElementById("admin-login-modal");
+  if (adminLoginModalEl) {
+    adminLoginModalEl.addEventListener("click", (ev) => {
+      if (ev.target === adminLoginModalEl) closeAdminLoginModal();
+    });
+  }
+
+  document.addEventListener("keydown", (ev) => {
+    if (ev.key === "Escape" && adminLoginModalEl && adminLoginModalEl.style.display === "flex") {
+      closeAdminLoginModal();
+    }
+  });
+
+  const adminLoginForm = document.getElementById("admin-login-form");
+  if (adminLoginForm) {
+    adminLoginForm.addEventListener("submit", async (ev) => {
+      ev.preventDefault();
+      const user = document.getElementById("admin-login-user")?.value || "";
+      const pass = document.getElementById("admin-login-pass")?.value || "";
+      const errEl = document.getElementById("admin-login-error");
+
+      const ok = await verifyAdminCredentials(user, pass);
+      if (!ok) {
+        if (errEl) errEl.textContent = "Neplatné jméno nebo heslo.";
+        return;
+      }
+
+      isAdminAuthenticated = true;
+      try {
+        sessionStorage.setItem(ADMIN_AUTH_STORAGE_KEY, "1");
+      } catch (e) { /* ignore */ }
+      closeAdminLoginModal();
+      applyAdminAuthUI();
+      switchToTab("tab-admin");
+      if (typeof fetchAndRenderGdprAuditLog === "function") {
+        fetchAndRenderGdprAuditLog();
+      }
+      if (window.innerWidth <= 900 && typeof setMobileSheetState === "function") {
+        setMobileSheetState("full");
+      }
+      showToast("Přihlášení úspěšné", "Administrace DangerZone je odemčena.", "SUCCESS");
+    });
+  }
+
   // 2b. Tab navigace (při kliknutí na záložku na mobilu automaticky rozbalí sbalený panel)
   const tabs = document.querySelectorAll(".nav-tab");
   tabs.forEach(tab => {
     tab.addEventListener("click", () => {
+      const targetId = tab.getAttribute("data-tab");
+      if (targetId === "tab-admin" && !isAdminAuthenticated) {
+        openAdminLoginModal();
+        return;
+      }
       tabs.forEach(t => t.classList.remove("active"));
       document.querySelectorAll(".tab-content").forEach(tc => tc.classList.remove("active"));
       tab.classList.add("active");
-      const targetId = tab.getAttribute("data-tab");
       const targetEl = document.getElementById(targetId);
       if (targetEl) targetEl.classList.add("active");
 
@@ -1921,7 +2095,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const badgeClass = `badge-${inc.severity.toLowerCase()}`;
     const isSearch = isMissingOrWantedCategory(inc.category);
     const eventUrl = featureFlags.external_links ? getPrimarySourceUrl(inc) : null;
-    const canDelete = isSearch ? featureFlags.missing_delete : true;
+    const canDelete = isAdminAuthenticated && (isSearch ? featureFlags.missing_delete : true);
     const incRegCode = inferClientRegionCode(inc);
     const incRegName = CZECH_REGIONS[incRegCode]?.name || "Jihomoravský kraj";
     const missingProfile = isSearch ? getMissingPersonProfile(inc) : null;
@@ -2094,7 +2268,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 box-shadow: 2px 2px 0 #000;
                 font-size: 0.76rem; font-weight: 900; cursor: pointer; text-transform: uppercase;
               ">${isSearch ? "👁️ Detail &amp; Foto" : "Detail"}</button>
-              ${(isSearch ? featureFlags.missing_delete : true) ? `
+              ${(isAdminAuthenticated && (isSearch ? featureFlags.missing_delete : true)) ? `
               <button onclick="window.deleteOrRevokeIncident('${inc.id}', ${isSearch})" style="
                 flex: 1; padding: 6px 10px;
                 background: #ef4444; color: #000; border: 2px solid #000; border-radius: 0;
@@ -2300,7 +2474,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // Zobrazení pátrací karty s fotografií pohřešované/hledané osoby
     const isSearch = isMissingOrWantedCategory(inc.category);
     if (detailDeleteBtn) {
-      const canDelete = isSearch ? featureFlags.missing_delete : true;
+      const canDelete = isAdminAuthenticated && (isSearch ? featureFlags.missing_delete : true);
       detailDeleteBtn.style.display = canDelete ? "inline-flex" : "none";
     }
     const missingBox = document.getElementById("detail-missing-person-box");
@@ -2956,6 +3130,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // 10. Admin správa: okamžitý výmaz / odvolání pátrání a manuální přidání události
   window.deleteOrRevokeIncident = function(incidentId, isSearch = false) {
+    if (!isAdminAuthenticated) {
+      showToast("Vyžadováno přihlášení", "Pro mazání nebo odvolání záznamů se přihlaste jako administrátor.", "WARNING");
+      openAdminLoginModal();
+      return;
+    }
     const targetInc = incidentsData.find(i => i.id === incidentId);
     const effectiveIsSearch = isSearch || (targetInc ? isMissingOrWantedCategory(targetInc.category) : false);
     const muniLabel = targetInc?.municipality || "JMK";
@@ -3196,6 +3375,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const openAdminBtn = document.getElementById("btn-open-admin");
   if (openAdminBtn) {
     openAdminBtn.addEventListener("click", () => {
+      if (!isAdminAuthenticated) {
+        openAdminLoginModal();
+        return;
+      }
       tabs.forEach(t => t.classList.remove("active"));
       document.querySelectorAll(".tab-content").forEach(tc => tc.classList.remove("active"));
       const adminTabBtn = document.querySelector('.nav-tab[data-tab="tab-admin"]');
@@ -4199,6 +4382,7 @@ document.addEventListener("DOMContentLoaded", () => {
   loadFeatureFlags();
   syncFeatureToggleInputs();
   applyFeatureFlags();
+  applyAdminAuthUI();
 
   // =========================================================================
   // Nastavení posluchačů přepínačů správy modulů (Feature Toggles)

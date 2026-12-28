@@ -1,5 +1,5 @@
 // DangerZone JMK - Service Worker pro PWA, WebPush notifikace a měření latence
-const CACHE_NAME = 'dangerzone-jmk-v27';
+const CACHE_NAME = 'dangerzone-jmk-v28';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
