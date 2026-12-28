@@ -1,0 +1,2390 @@
+:root {
+  /* Oficiální vizuální identita UTB ve Zlíně & Fakulty aplikované informatiky (FAI UTB) */
+  --utb-orange: #F37222;       /* UTB hlavní univerzitní oranžová (Pantone 1585) */
+  --utb-orange-dark: #D95B0E;
+  --utb-fai-yellow: #FECB00;   /* FAI UTB fakultní žluto-zlatá (Pantone 123) */
+  --utb-fai-amber: #F5A500;    /* FAI UTB doplňková oranžovo-žlutá (Pantone 130) */
+  --utb-fai-blue: #007D9B;     /* FAI UTB doplňková petrolejově modrá (Pantone 7468) */
+  --utb-anthracite: #14161B;   /* UTB tmavý antracit / černá pro menu */
+  --utb-surface: #1C2029;      /* Antracitový povrch bočního panelu */
+
+  --bg-primary: var(--utb-anthracite);
+  --bg-surface: var(--utb-surface);
+  --bg-card: rgba(32, 37, 48, 0.92);
+  --border-color: #2E3545;
+  --border-active: var(--utb-orange);
+  --text-main: #f8fafc;
+  --text-muted: #9ca3af;
+  --accent-red: #ef4444;
+  --accent-orange: var(--utb-orange);
+  --accent-yellow: var(--utb-fai-yellow);
+  --accent-blue: #3b82f6;
+  --accent-green: #10b981;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body, html {
+  height: 100%;
+  width: 100%;
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  overflow: hidden;
+}
+
+#app-container {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  position: relative;
+}
+
+/* Map viewport */
+#map {
+  flex: 1;
+  height: 100%;
+  width: 100%;
+  z-index: 1;
+}
+
+/* Floating overlay controls on map (UTB / FAI Menu Bar) */
+.map-overlay-controls {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 1000;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.badge-region {
+  background: rgba(20, 22, 27, 0.92);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(243, 114, 34, 0.55);
+  border-left: 4px solid var(--utb-orange);
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 0.80rem;
+  color: #f8fafc;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+}
+
+.badge-region strong {
+  color: var(--utb-fai-yellow);
+}
+
+.live-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--utb-orange);
+  border-radius: 50%;
+  box-shadow: 0 0 8px var(--utb-fai-yellow);
+  animation: pulse-dot 1.8s infinite;
+}
+
+@keyframes pulse-dot {
+  0% { transform: scale(0.9); opacity: 0.8; }
+  50% { transform: scale(1.3); opacity: 1; }
+  100% { transform: scale(0.9); opacity: 0.8; }
+}
+
+.btn-sm {
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 0.80rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+  transition: all 0.2s;
+  backdrop-filter: blur(8px);
+}
+
+.btn-accent {
+  background: rgba(20, 22, 27, 0.92);
+  color: var(--utb-fai-yellow);
+  border: 1px solid rgba(254, 203, 0, 0.5);
+}
+
+.btn-accent:hover {
+  background: rgba(243, 114, 34, 0.25);
+  border-color: var(--utb-orange);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.btn-simulate {
+  background: linear-gradient(135deg, var(--utb-orange) 0%, #dc2626 100%);
+  color: #fff;
+  border: 1px solid rgba(254, 203, 0, 0.45);
+}
+
+.btn-simulate:hover {
+  background: linear-gradient(135deg, var(--utb-orange-dark) 0%, #b91c1c 100%);
+  transform: translateY(-1px);
+}
+
+.btn-admin {
+  background: linear-gradient(135deg, var(--utb-fai-yellow) 0%, var(--utb-fai-amber) 100%);
+  color: #14161B;
+  font-weight: 700;
+  border: 1px solid var(--utb-fai-yellow);
+}
+
+.btn-admin:hover {
+  background: linear-gradient(135deg, #ffd633 0%, var(--utb-orange) 100%);
+  color: #14161B;
+  transform: translateY(-1px);
+}
+
+.btn-delete-inline {
+  padding: 3px 8px;
+  border-radius: 5px;
+  background: rgba(239, 68, 68, 0.18);
+  border: 1px solid rgba(239, 68, 68, 0.5);
+  color: #fca5a5;
+  font-size: 0.68rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.btn-delete-inline:hover {
+  background: #dc2626;
+  color: #fff;
+}
+
+/* Sidebar panel */
+#sidebar {
+  width: 420px;
+  height: 100%;
+  background: var(--bg-surface);
+  border-left: 1px solid rgba(243, 114, 34, 0.35);
+  display: flex;
+  flex-direction: column;
+  z-index: 10;
+  box-shadow: -4px 0 25px rgba(0, 0, 0, 0.55);
+  transition: transform 0.3s ease;
+}
+
+/* Header (UTB Zlín & FAI UTB Brand Menu Header) */
+.header {
+  padding: 15px 18px;
+  background: linear-gradient(180deg, #181B22 0%, #121419 100%);
+  border-top: 4px solid var(--utb-orange);
+  border-image: linear-gradient(90deg, var(--utb-orange) 0%, var(--utb-fai-amber) 60%, var(--utb-fai-yellow) 100%) 1;
+  border-bottom: 1px solid rgba(243, 114, 34, 0.28);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.brand-icon {
+  width: 34px;
+  height: 34px;
+  background: linear-gradient(135deg, var(--utb-orange) 0%, var(--utb-fai-amber) 100%);
+  border: 1px solid rgba(254, 203, 0, 0.65);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  color: #ffffff;
+  font-size: 18px;
+  box-shadow: 0 2px 10px rgba(243, 114, 34, 0.4);
+}
+
+.brand-title-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.brand-title {
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.01em;
+}
+
+.utb-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, var(--utb-orange) 0%, var(--utb-fai-yellow) 100%);
+  color: #14161B;
+  box-shadow: 0 1px 6px rgba(243, 114, 34, 0.35);
+}
+
+.brand-sub {
+  font-size: 0.70rem;
+  color: #cbd5e1;
+  margin-top: 2px;
+}
+
+/* Navigation tabs (Hlavní menu v barvách UTB / FAI) */
+.nav-tabs {
+  display: flex;
+  background: #14161B;
+  border-bottom: 1px solid rgba(243, 114, 34, 0.3);
+}
+
+.nav-tab {
+  flex: 1;
+  padding: 11px 6px;
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  color: #9ca3af;
+  font-size: 0.79rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.18s ease;
+  text-align: center;
+}
+
+.nav-tab:hover {
+  color: #ffffff;
+  background: rgba(243, 114, 34, 0.08);
+  border-bottom-color: rgba(254, 203, 0, 0.45);
+}
+
+.nav-tab.active {
+  color: var(--utb-fai-yellow);
+  border-bottom-color: var(--utb-orange);
+  background: linear-gradient(180deg, rgba(243, 114, 34, 0.06) 0%, rgba(243, 114, 34, 0.20) 100%);
+  text-shadow: 0 0 12px rgba(254, 203, 0, 0.25);
+}
+
+/* Tab contents */
+.tab-content {
+  display: none;
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+}
+
+.tab-content.active {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Filter bar (Menu kategorií v barvách UTB / FAI) */
+.filter-bar {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  margin-bottom: 10px;
+}
+
+.filter-chip {
+  padding: 5px 11px;
+  border-radius: 14px;
+  background: rgba(20, 22, 27, 0.75);
+  border: 1px solid var(--border-color);
+  color: #cbd5e1;
+  font-size: 0.75rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s;
+}
+
+.filter-chip:hover {
+  color: #ffffff;
+  border-color: var(--utb-orange);
+  background: rgba(243, 114, 34, 0.12);
+}
+
+.filter-chip.active {
+  background: linear-gradient(135deg, rgba(243, 114, 34, 0.30) 0%, rgba(254, 203, 0, 0.20) 100%);
+  border-color: var(--utb-orange);
+  color: var(--utb-fai-yellow);
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(243, 114, 34, 0.25);
+}
+
+.privacy-notice {
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 0.74rem;
+  color: #a7f3d0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  line-height: 1.35;
+}
+
+/* Incident list & cards */
+.incidents-list {
+  flex: 1;
+}
+
+.incident-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.incident-card:hover {
+  border-color: #64748b;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+.incident-card::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; bottom: 0;
+  width: 4px;
+}
+
+.card-high::before { background-color: var(--accent-red); }
+.card-medium::before { background-color: var(--accent-orange); }
+.card-low::before { background-color: var(--accent-blue); }
+
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.badge-high { background: rgba(239, 68, 68, 0.2); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.4); }
+.badge-medium { background: rgba(249, 115, 22, 0.2); color: #fdba74; border: 1px solid rgba(249, 115, 22, 0.4); }
+.badge-low { background: rgba(59, 130, 246, 0.2); color: #93c5fd; border: 1px solid rgba(59, 130, 246, 0.4); }
+
+.card-title {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 6px;
+  line-height: 1.35;
+}
+
+.card-location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.sources-tags {
+  display: flex;
+  gap: 4px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.source-tag {
+  font-size: 0.66rem;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #cbd5e1;
+}
+
+/* Geofencing controls & preset buttons */
+.geofence-controls {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 14px;
+}
+
+.preset-buttons {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.btn-preset {
+  padding: 4px 9px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-color);
+  color: #cbd5e1;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.btn-preset:hover {
+  background: rgba(37, 99, 235, 0.3);
+  border-color: #3b82f6;
+  color: #fff;
+}
+
+/* Spatial test results */
+.spatial-results-box {
+  background: rgba(15, 23, 42, 0.8);
+  border: 1px solid #3b82f6;
+  border-radius: 10px;
+  padding: 12px;
+  margin-top: 14px;
+}
+
+.spatial-res-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.spatial-matches-list {
+  max-height: 140px;
+  overflow-y: auto;
+  margin-bottom: 8px;
+}
+
+.spatial-match-item {
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.04);
+  margin-bottom: 4px;
+  font-size: 0.78rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sql-console {
+  background: #050b14;
+  border: 1px solid #1e293b;
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin-top: 8px;
+}
+
+.sql-header {
+  font-size: 0.68rem;
+  color: #64748b;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+  font-weight: 700;
+}
+
+.sql-console pre {
+  font-family: Consolas, Monaco, monospace;
+  font-size: 0.72rem;
+  color: #38bdf8;
+  white-space: pre-wrap;
+  line-height: 1.35;
+}
+
+/* Perimeters list */
+.section-title {
+  font-size: 0.80rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+}
+
+.perimeters-list .perim-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Latency Evaluation tab */
+.eval-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 14px;
+}
+
+.latency-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.metric-box {
+  background: rgba(15, 23, 42, 0.7);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+}
+
+.metric-box.highlight {
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.1);
+}
+
+.metric-label {
+  font-size: 0.70rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.metric-value {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #38bdf8;
+  margin: 4px 0;
+}
+
+.metric-box.highlight .metric-value {
+  color: #6ee7b7;
+}
+
+.metric-sub {
+  font-size: 0.65rem;
+  color: #64748b;
+}
+
+.eval-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.80rem;
+}
+
+.eval-table td {
+  padding: 6px 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-primary { background: #2563eb; color: white; }
+.btn-primary:hover { background: #1d4ed8; }
+.btn-outline { background: transparent; border: 1px solid var(--border-color); color: var(--text-main); }
+.btn-outline:hover { background: rgba(255, 255, 255, 0.05); }
+
+/* Toast Notifications Container */
+.toast-container {
+  position: absolute;
+  top: 16px;
+  right: 440px;
+  z-index: 2000;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  pointer-events: none;
+  max-width: 380px;
+}
+
+.push-toast {
+  pointer-events: auto;
+  background: rgba(15, 23, 42, 0.95);
+  backdrop-filter: blur(10px);
+  border: 2px solid var(--accent-red);
+  border-radius: 12px;
+  padding: 14px 16px;
+  box-shadow: 0 10px 30px rgba(239, 68, 68, 0.4);
+  animation: slide-in 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes slide-in {
+  from { transform: translateX(50px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+.push-toast-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #fca5a5;
+  text-transform: uppercase;
+}
+
+.push-toast-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.push-toast-body {
+  font-size: 0.80rem;
+  color: #cbd5e1;
+  line-height: 1.35;
+}
+
+.push-toast-footer {
+  margin-top: 8px;
+  font-size: 0.70rem;
+  color: #94a3b8;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Modals */
+.modal-overlay {
+  display: none;
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(11, 17, 32, 0.8);
+  backdrop-filter: blur(5px);
+  z-index: 1500;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 22px;
+  width: 90%;
+  max-width: 440px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+}
+
+.form-group {
+  margin-bottom: 14px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.80rem;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 6px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  color: white;
+  font-size: 0.85rem;
+}
+
+.detail-props-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  background: rgba(15, 23, 42, 0.6);
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 0.78rem;
+}
+
+.detail-label { color: #64748b; font-weight: 600; }
+.detail-val { color: #f8fafc; font-family: monospace; }
+
+.detail-sources-list .source-item {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+  font-size: 0.78rem;
+}
+
+/* Dvousloupcový řádek ve formuláři (na mobilu se automaticky složí pod sebe) */
+.form-row-2col {
+  display: flex;
+  gap: 8px;
+}
+
+/* Interaktivní štítek Skóre fúze a plovoucí vysvětlující okno (Popover) */
+.fusion-score-trigger {
+  cursor: help;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.source-tag.fusion-score-trigger:hover {
+  box-shadow: 0 0 0 1px #10b981;
+  transform: translateY(-1px);
+}
+
+.fusion-popover {
+  position: fixed;
+  z-index: 3000;
+  width: 340px;
+  max-width: calc(100vw - 24px);
+  background: rgba(15, 23, 42, 0.97);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(16, 185, 129, 0.55);
+  border-radius: 12px;
+  padding: 13px 15px;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.75), 0 0 20px rgba(16, 185, 129, 0.15);
+  color: #e2e8f0;
+  font-size: 0.77rem;
+  line-height: 1.42;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(4px);
+  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s;
+}
+
+.fusion-popover.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.fusion-popover-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 700;
+  font-size: 0.82rem;
+  color: #6ee7b7;
+  margin-bottom: 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.fusion-popover-badge {
+  background: rgba(16, 185, 129, 0.22);
+  color: #6ee7b7;
+  border: 1px solid rgba(16, 185, 129, 0.5);
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 0.73rem;
+  font-weight: 700;
+}
+
+.fusion-formula-box {
+  background: rgba(2, 6, 23, 0.75);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  border-radius: 6px;
+  padding: 7px 9px;
+  margin-bottom: 8px;
+  font-size: 0.72rem;
+}
+
+.fusion-formula-box code {
+  color: #f8fafc;
+  font-family: monospace;
+  font-size: 0.71rem;
+}
+
+.fusion-scale-title {
+  font-weight: 700;
+  font-size: 0.73rem;
+  color: #94a3b8;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+}
+
+.fusion-scale-list {
+  margin: 0;
+  padding-left: 16px;
+  color: #cbd5e1;
+  font-size: 0.73rem;
+}
+
+.fusion-scale-list li {
+  margin-bottom: 3px;
+}
+
+.fusion-scale-list strong {
+  color: #6ee7b7;
+}
+
+/* Mobilní úchyt a přepínač spodního panelu – na desktopu skryté */
+.mobile-sheet-handle {
+  display: none;
+}
+
+.btn-mobile-sheet-toggle {
+  display: none;
+}
+
+/* ============================================================================
+ * RESPONZIVNÍ MOBILNÍ DESIGN A ERGONOMIE DOTYKOVÉHO OVLÁDÁNÍ
+ * ============================================================================ */
+@media (max-width: 900px) {
+  /* Kontejner aplikace využívá dynamickou výšku viewportu (100dvh) */
+  #app {
+    height: 100dvh;
+  }
+
+  /* Horní plovoucí lišta nad mapou: horizontálně posuvná v jedné řadě,
+     aby nikdy nepřekrývala pravé horní tlačítko zoomu (+ / -) z knihovny Leaflet */
+  .map-overlay-controls {
+    top: 10px;
+    left: 10px;
+    right: 54px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .map-overlay-controls::-webkit-scrollbar {
+    display: none;
+  }
+  .overlay-pill {
+    flex-shrink: 0;
+    padding: 8px 12px;
+    font-size: 0.78rem;
+  }
+
+  /* Spodní vysouvací panel (Bottom Sheet) se 3 výškovými stavy (collapsed / half / full) */
+  #sidebar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 52dvh;
+    border-left: none;
+    border-top: 2px solid var(--utb-orange);
+    border-radius: 18px 18px 0 0;
+    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.65);
+    transition: height 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  /* Stav 1: Sbalený panel – viditelná zůstává celá mapa a pouze hlavička se záložkami */
+  #sidebar[data-sheet-state="collapsed"] {
+    height: 108px;
+  }
+
+  /* Stav 2: Poloviční zobrazení (výchozí 52 % obrazovky) */
+  #sidebar[data-sheet-state="half"] {
+    height: 52dvh;
+  }
+
+  /* Stav 3: Plně vytažený panel pro pohodlnou práci s formuláři a seznamy (88 % obrazovky) */
+  #sidebar[data-sheet-state="full"] {
+    height: 88dvh;
+  }
+
+  /* Dotykový úchyt (pilulka) v horní části spodního panelu */
+  .mobile-sheet-handle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 0 4px 0;
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
+  }
+
+  .mobile-sheet-pill {
+    width: 42px;
+    height: 5px;
+    border-radius: 999px;
+    background: rgba(243, 114, 34, 0.65);
+    transition: background 0.2s, width 0.2s;
+  }
+
+  .mobile-sheet-handle:active .mobile-sheet-pill {
+    background: var(--utb-fai-yellow);
+    width: 54px;
+  }
+
+  /* Tlačítko pro rychlé přepnutí výšky panelu v hlavičce */
+  .btn-mobile-sheet-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: rgba(243, 114, 34, 0.18);
+    color: var(--utb-fai-yellow);
+    border: 1px solid rgba(243, 114, 34, 0.5);
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  /* Kompaktizace hlavičky na mobilu */
+  .header {
+    padding: 8px 14px 10px 14px;
+  }
+  .header-title h1 {
+    font-size: 0.98rem;
+  }
+  .header-subtitle {
+    display: none;
+  }
+
+  /* Zvětšení dotykových ploch (touch targets min. 40-44px) pro záložky a filtry */
+  .nav-tabs {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .nav-tabs::-webkit-scrollbar {
+    display: none;
+  }
+  .nav-tab {
+    padding: 11px 10px;
+    font-size: 0.78rem;
+    white-space: nowrap;
+    min-height: 42px;
+  }
+
+  /* Horizontálně posuvné filtry kategorií s větší dotykovou plochou */
+  .filter-bar {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding: 10px 14px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .filter-bar::-webkit-scrollbar {
+    display: none;
+  }
+  .filter-chip {
+    flex-shrink: 0;
+    padding: 7px 13px;
+    font-size: 0.78rem;
+    min-height: 34px;
+  }
+
+  /* Větší tlačítka pro okamžité smazání / odvolání pátrání na dotykových displejích */
+  .btn-delete-inline {
+    padding: 6px 10px;
+    font-size: 0.74rem;
+    min-height: 32px;
+  }
+
+  /* Prevence automatického přibližování (auto-zoom) na iOS Safari při kliknutí do inputu */
+  .form-input {
+    font-size: 16px;
+    padding: 10px 12px;
+  }
+
+  /* Modální okna posuvná i při otevřené softwarové klávesnici */
+  .modal {
+    width: 94%;
+    max-height: 88dvh;
+    overflow-y: auto;
+    padding: 16px;
+  }
+
+  /* Toast notifikace přizpůsobené šířce mobilního displeje */
+  .toast-container {
+    left: 12px;
+    right: 12px;
+    top: 56px;
+    max-width: none;
+  }
+
+  .region-selector-bar {
+    padding: 8px 12px;
+    gap: 8px;
+  }
+}
+
+/* Úzké obrazovky chytrých telefonů (pod 480px) */
+@media (max-width: 480px) {
+  .form-row-2col {
+    flex-direction: column;
+    gap: 0;
+  }
+  .detail-props-grid {
+    grid-template-columns: 1fr;
+  }
+  .latency-metrics-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .region-selector-bar {
+    flex-direction: column;
+  }
+}
+
+/* ============================================================================
+ * HRANICE NA MAPĚ, VÝBĚR KRAJŮ A MĚST, SKUPINY KATEGORIÍ A ODKAZY NA UDÁLOSTI
+ * ============================================================================ */
+
+/* Tlačítko přepínače hranic na mapě (v barvách UTB / FAI) */
+.btn-boundary {
+  background: rgba(20, 22, 27, 0.92);
+  color: #cbd5e1;
+  border: 1px solid rgba(243, 114, 34, 0.45);
+}
+
+.btn-boundary.active {
+  background: linear-gradient(135deg, var(--utb-orange) 0%, var(--utb-fai-amber) 100%);
+  color: #ffffff;
+  border-color: var(--utb-fai-yellow);
+  box-shadow: 0 0 12px rgba(243, 114, 34, 0.45);
+}
+
+.btn-boundary:hover {
+  background: var(--utb-orange);
+  color: #fff;
+}
+
+/* Lišta pro výběr kraje ČR a města / ORP (UTB menu selector) */
+.region-selector-bar {
+  display: flex;
+  gap: 10px;
+  padding: 10px 14px;
+  background: rgba(20, 22, 27, 0.90);
+  border-bottom: 1px solid rgba(243, 114, 34, 0.30);
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.region-select-group {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.region-select-group label {
+  font-size: 0.70rem;
+  font-weight: 700;
+  color: var(--utb-fai-yellow);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.region-select {
+  width: 100%;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: #14161B;
+  border: 1px solid rgba(243, 114, 34, 0.45);
+  color: #f8fafc;
+  font-size: 0.79rem;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.region-select:focus,
+.region-select:hover {
+  border-color: var(--utb-fai-yellow);
+  box-shadow: 0 0 0 2px rgba(243, 114, 34, 0.25);
+}
+
+/* Informační lišta při filtrování konkrétního města nebo přepnutí mimo pilotní kraj */
+.region-filter-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: rgba(243, 114, 34, 0.12);
+  border: 1px solid rgba(243, 114, 34, 0.42);
+  border-radius: 8px;
+  padding: 8px 11px;
+  margin-bottom: 12px;
+  font-size: 0.77rem;
+  color: #fde68a;
+}
+
+.region-filter-banner button {
+  background: rgba(243, 114, 34, 0.28);
+  color: #fff;
+  border: 1px solid var(--utb-orange);
+  border-radius: 5px;
+  padding: 3px 8px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.region-filter-banner button:hover {
+  background: var(--utb-orange);
+}
+
+/* Sekce kategorií v seznamu událostí (aby se nemíchala kriminalita s požáry atd.) */
+.incident-category-section {
+  margin-bottom: 16px;
+}
+
+.incident-category-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 11px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  background: rgba(20, 22, 27, 0.90);
+  border: 1px solid rgba(243, 114, 34, 0.22);
+  border-left: 4px solid var(--utb-orange);
+}
+
+.incident-category-title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.79rem;
+  font-weight: 700;
+  color: #f1f5f9;
+  letter-spacing: 0.01em;
+}
+
+.incident-category-count {
+  font-size: 0.71rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(243, 114, 34, 0.18);
+  color: var(--utb-fai-yellow);
+}
+
+/* Přímý klikací odkaz na aktuální event / původní zprávu přímo na kartě události */
+.card-event-link-row {
+  margin-top: 8px;
+  padding-top: 7px;
+  border-top: 1px dashed rgba(148, 163, 184, 0.16);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.card-event-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--utb-fai-yellow);
+  text-decoration: none;
+  padding: 3px 8px;
+  border-radius: 5px;
+  background: rgba(243, 114, 34, 0.12);
+  border: 1px solid rgba(243, 114, 34, 0.35);
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.card-event-link:hover {
+  background: rgba(243, 114, 34, 0.28);
+  color: #ffffff;
+  border-color: var(--utb-orange);
+}
+
+/* Tlačítko odkazu v modálním okně detailu události */
+.detail-external-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 7px;
+  background: rgba(243, 114, 34, 0.16);
+  border: 1px solid rgba(243, 114, 34, 0.5);
+  color: var(--utb-fai-yellow);
+  font-size: 0.80rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.detail-external-btn:hover {
+  background: var(--utb-orange);
+  color: #ffffff;
+}
+
+.source-link-inline {
+  color: var(--utb-fai-yellow);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.74rem;
+}
+
+.source-link-inline:hover {
+  text-decoration: underline;
+  color: #ffffff;
+}
+
+/* ============================================================================
+ * STATISTIKY (DENNÍ, TÝDENNÍ, MĚSÍČNÍ, ROČNÍ) & POROVNÁNÍ KRAJŮ ČR
+ * ============================================================================ */
+.stats-panel-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px 14px 18px 14px;
+}
+
+.stats-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.stats-period-switcher {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  background: #14161B;
+  padding: 5px;
+  border-radius: 9px;
+  border: 1px solid rgba(243, 114, 34, 0.35);
+}
+
+.stats-period-btn {
+  background: transparent;
+  border: 1px solid transparent;
+  color: #9ca3af;
+  font-size: 0.73rem;
+  font-weight: 700;
+  padding: 7px 4px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-align: center;
+}
+
+.stats-period-btn:hover {
+  color: #ffffff;
+  background: rgba(243, 114, 34, 0.12);
+}
+
+.stats-period-btn.active {
+  background: linear-gradient(135deg, var(--utb-orange) 0%, var(--utb-fai-amber) 100%);
+  color: #ffffff;
+  border-color: var(--utb-fai-yellow);
+  box-shadow: 0 2px 8px rgba(243, 114, 34, 0.35);
+}
+
+.stats-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.stats-kpi-box {
+  background: rgba(20, 22, 27, 0.85);
+  border: 1px solid rgba(243, 114, 34, 0.20);
+  border-radius: 9px;
+  padding: 9px 11px;
+}
+
+.stats-kpi-label {
+  font-size: 0.69rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #9ca3af;
+  font-weight: 700;
+}
+
+.stats-kpi-val {
+  font-size: 1.22rem;
+  font-weight: 800;
+  color: var(--utb-fai-yellow);
+  margin: 3px 0 2px 0;
+}
+
+.stats-kpi-sub {
+  font-size: 0.69rem;
+  color: #9ca3af;
+}
+
+.stats-section-box {
+  background: rgba(20, 22, 27, 0.82);
+  border: 1px solid rgba(243, 114, 34, 0.18);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.stats-section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.77rem;
+  font-weight: 700;
+  color: #e2e8f0;
+  margin-bottom: 10px;
+}
+
+.stats-mini-badge {
+  font-size: 0.68rem;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(243, 114, 34, 0.18);
+  color: var(--utb-fai-yellow);
+  border: 1px solid rgba(243, 114, 34, 0.4);
+}
+
+/* Sloupcový graf časové řady */
+.stats-timeline-chart {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 4px;
+  height: 138px;
+  padding: 18px 4px 4px 4px;
+  border-bottom: 1px solid rgba(243, 114, 34, 0.25);
+}
+
+.stats-bar-col {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+}
+
+.stats-bar-val {
+  font-size: 0.63rem;
+  font-weight: 700;
+  color: #cbd5e1;
+  line-height: 1;
+}
+
+.stats-bar-fill {
+  width: 100%;
+  max-width: 24px;
+  min-height: 4px;
+  border-radius: 4px 4px 0 0;
+  background: linear-gradient(180deg, var(--utb-fai-yellow) 0%, var(--utb-orange) 100%);
+  transition: height 0.25s ease, filter 0.15s ease;
+  cursor: pointer;
+}
+
+.stats-bar-fill:hover {
+  filter: brightness(1.22);
+}
+
+.stats-bar-lbl {
+  font-size: 0.61rem;
+  color: #94a3b8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+  text-align: center;
+}
+
+/* Rozpad podle kategorií */
+.stats-category-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.stats-cat-row {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.stats-cat-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.74rem;
+  color: #e2e8f0;
+}
+
+.stats-cat-track {
+  width: 100%;
+  height: 7px;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.stats-cat-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.3s ease;
+}
+
+/* Žebříček 14 krajů ČR */
+.stats-region-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  max-height: 240px;
+  overflow-y: auto;
+  padding-right: 3px;
+}
+
+.stats-region-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: rgba(30, 41, 59, 0.55);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+  font-size: 0.74rem;
+}
+
+.stats-region-row:hover {
+  background: rgba(243, 114, 34, 0.16);
+  border-color: rgba(243, 114, 34, 0.45);
+}
+
+.stats-region-row.active {
+  background: rgba(243, 114, 34, 0.28);
+  border-color: var(--utb-orange);
+}
+
+.stats-storage-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 0.69rem;
+  color: #64748b;
+  padding-top: 4px;
+}
+
+/* ============================================================================
+ * FOTOGRAFIE A PÁTRACÍ KARTA POHŘEŠOVANÝCH / HLEDANÝCH OSOB V DETAILU (PČR)
+ * ============================================================================ */
+.missing-person-detail-card {
+  display: flex;
+  gap: 14px;
+  align-items: stretch;
+  background: linear-gradient(135deg, rgba(20, 22, 27, 0.95) 0%, rgba(127, 29, 29, 0.25) 100%);
+  border: 1px solid rgba(239, 68, 68, 0.55);
+  border-left: 4px solid #ef4444;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+}
+
+.missing-person-photo-wrap {
+  position: relative;
+  width: 118px;
+  min-width: 118px;
+  height: 148px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid rgba(254, 203, 0, 0.65);
+  background: #0f172a;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.missing-person-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.missing-person-photo-badge {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(220, 38, 38, 0.92);
+  color: #ffffff;
+  font-size: 0.58rem;
+  font-weight: 800;
+  text-align: center;
+  padding: 3px 2px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.missing-person-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 5px;
+}
+
+.missing-person-header-tag {
+  display: inline-block;
+  align-self: flex-start;
+  background: rgba(239, 68, 68, 0.22);
+  border: 1px solid rgba(239, 68, 68, 0.5);
+  color: #fca5a5;
+  font-size: 0.66rem;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 4px;
+  letter-spacing: 0.03em;
+}
+
+.missing-person-name {
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: var(--utb-fai-yellow);
+  line-height: 1.2;
+}
+
+.missing-person-desc {
+  font-size: 0.77rem;
+  color: #e2e8f0;
+  line-height: 1.35;
+}
+
+.missing-person-warning {
+  font-size: 0.74rem;
+  color: #fdba74;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.missing-person-gdpr-note {
+  font-size: 0.68rem;
+  color: #a7f3d0;
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  border-radius: 5px;
+  padding: 4px 7px;
+  line-height: 1.25;
+}
+
+/* Miniatura fotografie přímo na kartě pohřešované osoby v bočním panelu */
+.card-missing-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.card-missing-thumb {
+  width: 44px;
+  height: 54px;
+  min-width: 44px;
+  border-radius: 6px;
+  object-fit: cover;
+  border: 1.5px solid var(--utb-fai-yellow);
+  background: #0f172a;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+@media (max-width: 480px) {
+  .missing-person-detail-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .missing-person-header-tag {
+    align-self: center;
+  }
+}
+
+/* ==========================================================================
+   Togglování kategorií & Vizuální indikátory filtru
+   ========================================================================== */
+.filter-toggle-hint {
+  font-size: 0.69rem;
+  color: #94a3b8;
+  margin-top: -4px;
+  margin-bottom: 10px;
+  padding: 3px 6px;
+  border-left: 2px solid var(--utb-orange);
+  background: rgba(243, 114, 34, 0.05);
+  border-radius: 0 4px 4px 0;
+}
+
+.filter-chip {
+  position: relative;
+  user-select: none;
+  opacity: 0.55;
+  transition: all 0.18s ease;
+}
+
+.filter-chip.active {
+  opacity: 1;
+  background: linear-gradient(135deg, rgba(243, 114, 34, 0.35) 0%, rgba(254, 203, 0, 0.22) 100%);
+  border-color: var(--utb-orange);
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(243, 114, 34, 0.28);
+}
+
+.filter-chip.active::before {
+  content: "● ";
+  color: var(--utb-fai-yellow);
+  font-size: 0.72rem;
+  margin-right: 2px;
+}
+
+.filter-chip[data-cat="all"].active::before {
+  content: "✓ ";
+  color: #6ee7b7;
+}
+
+/* Tlačítko v plovoucích mapových ovládacích prvcích */
+.btn-search-registry {
+  background: rgba(2, 132, 199, 0.85);
+  color: #ffffff;
+  border: 1px solid rgba(56, 189, 248, 0.5);
+  box-shadow: 0 2px 8px rgba(2, 132, 199, 0.35);
+}
+
+.btn-search-registry:hover {
+  background: #0284c7;
+  border-color: #38bdf8;
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   Vyhledávání v registrech (PČR Pátrání po vozidlech & MSp soudní spisy)
+   ========================================================================== */
+.registry-search-wrap {
+  margin-bottom: 16px;
+}
+
+.registry-input-group {
+  display: flex;
+  align-items: center;
+  position: relative;
+  background: #0f1218;
+  border: 1.5px solid rgba(56, 189, 248, 0.4);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+
+.registry-input-group:focus-within {
+  border-color: #38bdf8;
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.3);
+}
+
+.registry-search-icon {
+  padding-left: 12px;
+  font-size: 1.05rem;
+  color: #94a3b8;
+}
+
+.registry-input {
+  flex: 1;
+  background: transparent !important;
+  border: none !important;
+  color: #fff !important;
+  padding: 10px 12px;
+  font-size: 0.86rem;
+  outline: none;
+}
+
+.registry-preset-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.registry-preset-btn {
+  font-size: 0.69rem !important;
+  padding: 3px 8px !important;
+  border-radius: 12px !important;
+  border-color: rgba(56, 189, 248, 0.3) !important;
+  color: #93c5fd !important;
+  background: rgba(30, 58, 138, 0.2) !important;
+}
+
+.registry-preset-btn:hover {
+  background: rgba(30, 58, 138, 0.5) !important;
+  border-color: #38bdf8 !important;
+  color: #fff !important;
+}
+
+.registry-result-container {
+  min-height: 140px;
+  margin-bottom: 16px;
+}
+
+.registry-empty-state {
+  text-align: center;
+  padding: 30px 16px;
+  background: rgba(15, 23, 42, 0.5);
+  border: 1px dashed rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+}
+
+.registry-result-card {
+  border-radius: 8px;
+  padding: 14px;
+  background: #151921;
+  border: 1.5px solid;
+  animation: fadeIn 0.25s ease-out;
+}
+
+.registry-card-stolen {
+  border-color: #ef4444;
+  background: linear-gradient(180deg, rgba(239, 68, 68, 0.12) 0%, rgba(21, 25, 33, 0.95) 100%);
+}
+
+.registry-card-clean {
+  border-color: #10b981;
+  background: linear-gradient(180deg, rgba(16, 185, 129, 0.10) 0%, rgba(21, 25, 33, 0.95) 100%);
+}
+
+.registry-card-justice {
+  border-color: #f59e0b;
+  background: linear-gradient(180deg, rgba(245, 158, 11, 0.10) 0%, rgba(21, 25, 33, 0.95) 100%);
+}
+
+.registry-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 8px;
+}
+
+.registry-card-title {
+  font-size: 1.02rem;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.3;
+}
+
+.registry-badge-stolen {
+  background: rgba(239, 68, 68, 0.25);
+  color: #fca5a5;
+  border: 1px solid #ef4444;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.registry-badge-clean {
+  background: rgba(16, 185, 129, 0.2);
+  color: #6ee7b7;
+  border: 1px solid #10b981;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.registry-badge-justice {
+  background: rgba(245, 158, 11, 0.2);
+  color: #fcd34d;
+  border: 1px solid #f59e0b;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.registry-props-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 12px;
+  font-size: 0.77rem;
+  margin-bottom: 12px;
+}
+
+.registry-prop-label {
+  color: #94a3b8;
+  font-size: 0.71rem;
+  display: block;
+  margin-bottom: 1px;
+}
+
+.registry-prop-val {
+  color: #f1f5f9;
+  font-weight: 600;
+}
+
+.registry-action-box {
+  background: rgba(0, 0, 0, 0.35);
+  border-radius: 6px;
+  padding: 9px 12px;
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn-call-158 {
+  background: #dc2626;
+  color: #fff;
+  font-weight: 800;
+  padding: 6px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.78rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 2px 8px rgba(220, 38, 38, 0.4);
+}
+
+.btn-call-158:hover {
+  background: #ef4444;
+}
+
+.registry-legal-card {
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-top: 14px;
+}
+
+/* ==========================================================================
+   Modus Operandi (MO) & Policejní statistika kriminality
+   ========================================================================== */
+.mo-cards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.mo-card {
+  background: #171a22;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-left: 4px solid var(--utb-orange);
+  border-radius: 8px;
+  padding: 12px 14px;
+  transition: all 0.2s ease;
+}
+
+.mo-card:hover {
+  border-color: rgba(243, 114, 34, 0.4);
+  background: #1b1f28;
+}
+
+.mo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.mo-title {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.3;
+}
+
+.mo-badge-danger {
+  background: rgba(239, 68, 68, 0.2);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.4);
+  font-size: 0.67rem;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.mo-badge-warning {
+  background: rgba(245, 158, 11, 0.2);
+  color: #fcd34d;
+  border: 1px solid rgba(245, 158, 11, 0.4);
+  font-size: 0.67rem;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.mo-tactics {
+  font-size: 0.77rem;
+  color: #cbd5e1;
+  line-height: 1.45;
+  margin-bottom: 8px;
+  background: rgba(0, 0, 0, 0.25);
+  padding: 8px 10px;
+  border-radius: 6px;
+}
+
+.mo-meta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 10px;
+  font-size: 0.73rem;
+  margin-bottom: 8px;
+}
+
+.mo-meta-item strong {
+  color: #38bdf8;
+}
+
+.mo-prevention-box {
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  border-radius: 6px;
+  padding: 7px 10px;
+  font-size: 0.72rem;
+  color: #a7f3d0;
+}
+
+.mo-prevention-box ul {
+  margin: 4px 0 0 16px;
+  padding: 0;
+}
+
+.mo-prevention-box li {
+  margin-bottom: 2px;
+}
+
+
+
+
+/* ==========================================================================
+   Vlastní mapové značky s emoji ikonami kategorií
+   ========================================================================== */
+.custom-pin {
+  background: transparent !important;
+  border: none !important;
+}
+
+.brutal-marker-badge {
+  border: 3px solid #000 !important;
+  border-radius: 0 !important;
+  box-shadow: 3px 3px 0 #000 !important;
+  font-weight: 900;
+  user-select: none;
+}
+.brutal-marker-badge:hover {
+  transform: scale(1.22) translate(-2px, -2px) !important;
+  box-shadow: 6px 6px 0 #FECB00 !important;
+}
+
+
+/* ==========================================================================
+   Admin sekce: Správa modulů a funkcí (Feature Toggles)
+   ========================================================================== */
+.admin-toggles-card {
+  background: #0f172a;
+  border: 2px solid #38bdf8;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  box-shadow: 3px 3px 0 #000;
+}
+
+.admin-toggles-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.admin-toggle-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  background: #1e293b;
+  border: 2px solid #000;
+  box-shadow: 2px 2px 0 #000;
+  transition: background 0.15s ease;
+}
+
+.admin-toggle-item:hover {
+  background: #243248;
+}
+
+.admin-toggle-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.admin-toggle-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 2px;
+  line-height: 1.3;
+}
+
+.admin-toggle-desc {
+  font-size: 0.70rem;
+  color: #94a3b8;
+  line-height: 1.35;
+}
+
+.neo-switch {
+  position: relative;
+  display: inline-block;
+  width: 48px;
+  height: 26px;
+  flex-shrink: 0;
+  cursor: pointer;
+  user-select: none;
+}
+
+.neo-switch-input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+  position: absolute;
+}
+
+.neo-switch-slider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #475569;
+  border: 2px solid #000;
+  box-shadow: 2px 2px 0 #000;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 4px;
+}
+
+.neo-switch-slider::before {
+  position: absolute;
+  content: "";
+  height: 14px;
+  width: 14px;
+  left: 3px;
+  bottom: 4px;
+  background-color: #ffffff;
+  border: 1.5px solid #000;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 2px;
+}
+
+.neo-switch-input:checked + .neo-switch-slider {
+  background-color: #10b981;
+}
+
+.neo-switch-input:checked + .neo-switch-slider::before {
+  transform: translateX(22px);
+  background-color: #000000;
+}
+
+.neo-switch-input:focus-visible + .neo-switch-slider {
+  outline: 2px solid #FECB00;
+}
+
+/* =========================================================================
+   NEO-BRUTAL CONFIRMATION DIALOG (GDPR ČL. 17 & IN-APP DELETE)
+   ========================================================================= */
+.confirm-modal-box {
+  max-width: 490px;
+  background: #0f172a;
+  border: 3.5px solid #F37222 !important;
+  box-shadow: 6px 6px 0 #000000 !important;
+  padding: 20px;
+  color: #f8fafc;
+  border-radius: 0 !important;
+}
+
+.confirm-modal-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.confirm-modal-icon {
+  font-size: 1.6rem;
+}
+
+.confirm-modal-title {
+  margin: 0;
+  font-size: 1.12rem;
+  font-weight: 800;
+  color: #ffffff;
+  flex: 1;
+}
+
+.confirm-modal-close {
+  background: none;
+  border: none;
+  color: #94a3b8;
+  font-size: 1.6rem;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.confirm-modal-close:hover {
+  color: #f43f5e;
+}
+
+.confirm-modal-warning-bar {
+  background: #FECB00;
+  color: #000000;
+  font-weight: 900;
+  font-size: 0.78rem;
+  letter-spacing: 0.05em;
+  padding: 5px 10px;
+  border: 2px solid #000000;
+  box-shadow: 2px 2px 0 #000000;
+  margin-bottom: 14px;
+}
+
+.confirm-modal-text {
+  font-size: 0.92rem;
+  color: #e2e8f0;
+  line-height: 1.45;
+  margin: 0 0 10px 0;
+}
+
+.confirm-modal-info-box {
+  background: #1e293b;
+  border: 2px solid #000000;
+  box-shadow: 3px 3px 0 #000000;
+  padding: 10px 12px;
+  margin: 10px 0;
+  font-size: 0.82rem;
+  color: #cbd5e1;
+}
+
+.confirm-modal-legal-note {
+  font-size: 0.74rem;
+  color: #94a3b8;
+  border-left: 3px solid #38bdf8;
+  padding-left: 8px;
+  margin: 12px 0 16px 0;
+  line-height: 1.35;
+}
+
+.confirm-modal-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 14px;
+}
+
+.btn-confirm-cancel {
+  background: #334155 !important;
+  color: #f1f5f9 !important;
+  border: 2px solid #000000 !important;
+  box-shadow: 2px 2px 0 #000000 !important;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-confirm-cancel:hover {
+  background: #475569 !important;
+}
+
+.btn-confirm-execute {
+  background: #dc2626 !important;
+  color: #ffffff !important;
+  border: 2px solid #000000 !important;
+  box-shadow: 3px 3px 0 #000000 !important;
+  font-weight: 800;
+  cursor: pointer;
+  letter-spacing: 0.02em;
+}
+
+.btn-confirm-execute:hover {
+  background: #b91c1c !important;
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 #000000 !important;
+}
+
+.badge-simulated-source {
+  display: inline-block;
+  padding: 2px 7px;
+  background: #1e293b;
+  border: 1px solid #475569;
+  color: #94a3b8;
+  font-size: 0.70rem;
+  border-radius: 2px;
+}
+
+
+/* Live Data Sync Controls & Badges (Neo-Brutalist) */
+.btn-live-sync {
+  background: #dc2626 !important;
+  color: #ffffff !important;
+  border: 2px solid #000000 !important;
+  box-shadow: 2px 2px 0 #000000 !important;
+  font-weight: 800 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.btn-live-sync:hover {
+  background: #b91c1c !important;
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 #000000 !important;
+}
+
+.btn-live-sync.loading {
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+.live-pulse-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background-color: #22c55e;
+  border-radius: 50%;
+  box-shadow: 0 0 6px #22c55e;
+  animation: pulse-dot 1.4s infinite ease-in-out;
+}
+
+@keyframes pulse-dot {
+  0% { transform: scale(0.9); opacity: 0.8; }
+  50% { transform: scale(1.3); opacity: 1; }
+  100% { transform: scale(0.9); opacity: 0.8; }
+}
+
+.live-sync-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #181b22;
+  border: 2px solid #000000;
+  box-shadow: 2px 2px 0 #000000;
+  padding: 6px 10px;
+  margin: 6px 0 10px 0;
+  font-size: 0.75rem;
+}
+
+.live-sync-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #e2e8f0;
+}
+
+.live-status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #22c55e;
+}
+
+.live-status-dot.pulse {
+  animation: pulse-dot 1.5s infinite ease-in-out;
+}
+
+.last-sync-time {
+  font-size: 0.69rem;
+  color: #94a3b8;
+}
+
+.btn-sidebar-sync {
+  background: #F37222;
+  color: #000000;
+  border: 2px solid #000000;
+  box-shadow: 2px 2px 0 #000000;
+  font-size: 0.70rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  cursor: pointer;
+  transition: transform 0.08s ease;
+}
+
+.btn-sidebar-sync:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 #000000;
+}
+
+.badge-live-pulse {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 6px;
+  background: rgba(220, 38, 38, 0.2);
+  color: #fca5a5;
+  border: 1px solid #ef4444;
+  font-size: 0.65rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.badge-demo-tag {
+  display: inline-block;
+  padding: 2px 5px;
+  background: rgba(148, 163, 184, 0.15);
+  color: #94a3b8;
+  border: 1px solid #475569;
+  font-size: 0.65rem;
+  font-weight: 700;
+}
+
+.incident-time-text {
+  font-size: 0.73rem;
+  font-weight: 700;
+  color: #fde68a;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}

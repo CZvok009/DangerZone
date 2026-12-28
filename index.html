@@ -1,662 +1,969 @@
 <!DOCTYPE html>
-<html lang="cs">
+<html lang="cs" data-skin="brutal">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DangerZone – Přehled incidentů</title>
-  <style>
-    :root {
-      --bg: #0f172a;
-      --surface: #1e293b;
-      --surface-hover: #263449;
-      --border: #334155;
-      --text: #f1f5f9;
-      --muted: #94a3b8;
-      --high-bg: rgba(239, 68, 68, 0.16);
-      --high-text: #fca5a5;
-      --high-border: rgba(239, 68, 68, 0.4);
-      --med-bg: rgba(245, 158, 11, 0.16);
-      --med-text: #fcd34d;
-      --med-border: rgba(245, 158, 11, 0.4);
-      --low-bg: rgba(34, 197, 94, 0.16);
-      --low-text: #86efac;
-      --low-border: rgba(34, 197, 94, 0.4);
-      --accent: #38bdf8;
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>DangerZone JMK - Interaktivní demo systému včasného varování</title>
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#14161B">
+  <!-- Standardní meta tag pro mobilní PWA aplikace (nahrazuje zastaralý apple-mobile-web-app-capable) -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <!-- Vektorová ikona aplikace v barvách UTB Zlín (#F37222) a FAI (#FECB00) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23F37222'/><path d='M50 20 L80 75 L20 75 Z' fill='%23ffffff'/><circle cx='50' cy='63' r='4' fill='%23F37222'/><rect x='47' y='38' width='6' height='18' rx='3' fill='%23F37222'/></svg>">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+  <link rel="stylesheet" href="./styles.css?v=27">
+  <!-- Volitelné fonty pro skiny (offline fallback na systémová písma) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="./skins.css?v=27">
+  <!-- Aplikace výchozího skinu Neo-Brutal ještě před vykreslením (bez probliknutí) -->
+  <script>
+    try {
+      var s = localStorage.getItem("dz-skin") || "brutal";
+      document.documentElement.setAttribute("data-skin", s);
+    } catch (e) {
+      document.documentElement.setAttribute("data-skin", "brutal");
     }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.5;
-    }
-
-    .container {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 24px 16px 48px;
-    }
-
-    header {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 12px;
-      margin-bottom: 24px;
-    }
-
-    h1 {
-      margin: 0;
-      font-size: 1.75rem;
-      letter-spacing: -0.02em;
-    }
-
-    .subtitle {
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    .stats {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-      gap: 12px;
-      margin-bottom: 20px;
-    }
-
-    .stat-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 14px 16px;
-    }
-
-    .stat-label {
-      font-size: 0.8rem;
-      color: var(--muted);
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    .stat-value {
-      font-size: 1.6rem;
-      font-weight: 700;
-      margin-top: 4px;
-    }
-
-    .stat-high .stat-value { color: var(--high-text); }
-    .stat-med .stat-value { color: var(--med-text); }
-    .stat-low .stat-value { color: var(--low-text); }
-
-    .filters {
-      display: grid;
-      grid-template-columns: 2fr repeat(3, 1fr);
-      gap: 10px;
-      margin-bottom: 16px;
-    }
-
-    @media (max-width: 768px) {
-      .filters { grid-template-columns: 1fr 1fr; }
-    }
-
-    @media (max-width: 480px) {
-      .filters { grid-template-columns: 1fr; }
-    }
-
-    input, select {
-      width: 100%;
-      padding: 10px 12px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      font-size: 0.9rem;
-    }
-
-    input:focus, select:focus {
-      outline: 2px solid var(--accent);
-      outline-offset: -1px;
-    }
-
-    .table-wrap {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      overflow-x: auto;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.9rem;
-    }
-
-    th, td {
-      padding: 12px 14px;
-      text-align: left;
-      border-bottom: 1px solid var(--border);
-      vertical-align: top;
-    }
-
-    th {
-      font-size: 0.78rem;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--muted);
-      background: rgba(15, 23, 42, 0.5);
-      white-space: nowrap;
-    }
-
-    tbody tr:hover {
-      background: var(--surface-hover);
-    }
-
-    tbody tr:last-child td {
-      border-bottom: none;
-    }
-
-    .badge {
-      display: inline-block;
-      padding: 3px 9px;
-      border-radius: 999px;
-      font-size: 0.78rem;
-      font-weight: 600;
-      white-space: nowrap;
-      border: 1px solid transparent;
-    }
-
-    .badge-high { background: var(--high-bg); color: var(--high-text); border-color: var(--high-border); }
-    .badge-med  { background: var(--med-bg);  color: var(--med-text);  border-color: var(--med-border); }
-    .badge-low  { background: var(--low-bg);  color: var(--low-text);  border-color: var(--low-border); }
-
-    .time-cell {
-      white-space: nowrap;
-      color: var(--muted);
-      font-variant-numeric: tabular-nums;
-    }
-
-    .empty {
-      text-align: center;
-      padding: 32px;
-      color: var(--muted);
-    }
-
-    tr.highlight-high {
-      background: rgba(239, 68, 68, 0.08);
-    }
-
-    .hidden { display: none !important; }
-
-    /* Admin panel & modal */
-    .admin-panel {
-      background: var(--surface);
-      border: 1px solid var(--accent);
-      border-radius: 10px;
-      padding: 16px;
-      margin-bottom: 20px;
-    }
-
-    .admin-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 12px;
-    }
-
-    .admin-header h2 {
-      margin: 0;
-      font-size: 1rem;
-      color: var(--accent);
-    }
-
-    .admin-toggles {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 10px;
-    }
-
-    .toggle-item {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.9rem;
-      cursor: pointer;
-    }
-
-    .toggle-item input[type="checkbox"] {
-      width: auto;
-      accent-color: var(--accent);
-      cursor: pointer;
-    }
-
-    .btn {
-      padding: 7px 14px;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text);
-      font-size: 0.85rem;
-      cursor: pointer;
-    }
-
-    .btn:hover { border-color: var(--accent); }
-    .btn-primary { background: var(--accent); color: #0f172a; border-color: var(--accent); font-weight: 600; }
-
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(15, 23, 42, 0.78);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      z-index: 100;
-    }
-
-    .modal {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 20px;
-      width: 100%;
-      max-width: 340px;
-    }
-
-    .modal h3 { margin: 0 0 12px; font-size: 1.1rem; }
-    .modal-field { margin-bottom: 10px; }
-    .modal-error { color: var(--high-text); font-size: 0.82rem; min-height: 1.2em; margin-bottom: 8px; }
-    .modal-actions { display: flex; justify-content: flex-end; gap: 8px; }
-
-    footer {
-      margin-top: 32px;
-      text-align: center;
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
-
-    .secret-trigger {
-      cursor: default;
-      user-select: none;
-    }
-  </style>
+  </script>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <h1 id="app-title" class="secret-trigger">DangerZone</h1>
-      <div class="subtitle" id="status">Načítání dat…</div>
-    </header>
+  <div id="app-container">
+    <!-- Map Viewport -->
+    <div id="map"></div>
 
-    <section id="admin-panel" class="admin-panel hidden">
-      <div class="admin-header">
-        <h2>Administrace funkcí</h2>
-        <button class="btn" id="admin-logout">Odhlásit se</button>
+    <!-- Live Floating Controls on Map -->
+    <div class="map-overlay-controls">
+      <div class="badge-region">
+        <span class="live-dot"></span>
+        <span>Území: <strong id="map-active-region-label">Celá Česká republika (14 krajů)</strong></span>
       </div>
-      <div class="admin-toggles">
-        <label class="toggle-item"><input type="checkbox" id="opt-stats" /> Zobrazit statistiky</label>
-        <label class="toggle-item"><input type="checkbox" id="opt-filters" /> Zobrazit vyhledávání a filtry</label>
-        <label class="toggle-item"><input type="checkbox" id="opt-source" /> Zobrazit sloupec Zdroj</label>
-        <label class="toggle-item"><input type="checkbox" id="opt-jmk-only" /> Pouze Jihomoravský kraj</label>
-        <label class="toggle-item"><input type="checkbox" id="opt-highlight" /> Zvýraznit vysoké nebezpečí</label>
-      </div>
-    </section>
-
-    <section class="stats" id="stats-section">
-      <div class="stat-card">
-        <div class="stat-label">Celkem zobrazeno</div>
-        <div class="stat-value" id="stat-total">0</div>
-      </div>
-      <div class="stat-card stat-high">
-        <div class="stat-label">Vysoká (3)</div>
-        <div class="stat-value" id="stat-high">0</div>
-      </div>
-      <div class="stat-card stat-med">
-        <div class="stat-label">Střední (2)</div>
-        <div class="stat-value" id="stat-med">0</div>
-      </div>
-      <div class="stat-card stat-low">
-        <div class="stat-label">Nízká (1)</div>
-        <div class="stat-value" id="stat-low">0</div>
-      </div>
-    </section>
-
-    <section class="filters" id="filters-section">
-      <input type="search" id="search" placeholder="Hledat v názvu, městě nebo typu…" />
-      <select id="filter-region"><option value="">Všechny kraje</option></select>
-      <select id="filter-severity">
-        <option value="">Všechny úrovně</option>
-        <option value="Vysoká (3)">Vysoká (3)</option>
-        <option value="Střední (2)">Střední (2)</option>
-        <option value="Nízká (1)">Nízká (1)</option>
-      </select>
-      <select id="filter-source"><option value="">Všechny zdroje</option></select>
-    </section>
-
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th>Čas</th>
-            <th>Úroveň</th>
-            <th>Událost</th>
-            <th>Kraj</th>
-            <th>Město / Okres</th>
-            <th>Typ</th>
-            <th class="col-source">Zdroj</th>
-          </tr>
-        </thead>
-        <tbody id="table-body">
-          <tr><td colspan="7" class="empty">Načítání incidentů…</td></tr>
-        </tbody>
-      </table>
+      <button id="btn-toggle-boundaries" class="btn-sm btn-boundary active" title="Zobrazit nebo skrýt hranice kraje, okresů a vybraného města na mapě">
+        🗺️ Hranice ČR: ZAP
+      </button>
+      <button id="btn-open-registry" class="btn-sm btn-search-registry" title="Lustrace odcizených vozidel (SPZ/VIN) a spisů trestního řízení MSp">
+        🚘 Prověrka aut &amp; ⚖️ MSp
+      </button>
+      <button id="btn-live-sync" class="btn-sm btn-live-sync" title="Stáhnout a sloučit aktuální živá data ze všech oficiálních zdrojů IZS (HZS, PČR, ČHMÚ)">
+        <span class="live-pulse-dot"></span> 🔄 Živá data IZS
+      </button>
+      <button id="btn-quick-seed" class="btn-sm btn-accent" title="Obnovit realistická demo data pro JMK i celou ČR (14 krajů)">
+        🔄 Obnovit data ČR (14 krajů)
+      </button>
+      <button id="btn-simulate-event" class="btn-sm btn-simulate" title="Simulovat příchod události a otestovat e2e latenci">
+        ⚡ Simulovat poplach &amp; Push
+      </button>
+      <button id="btn-open-admin" class="btn-sm btn-admin" title="Otevřít Admin panel pro manuální přidání a správu událostí">
+        ➕ Nová událost &amp; ⚙️ Admin
+      </button>
     </div>
 
-    <footer>
-      DangerZone <span id="secret-dot" class="secret-trigger">•</span> Přehled událostí
-    </footer>
+    <!-- WebPush Notification Banner / Toast Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Sidebar Panel (na mobilu funguje jako posuvný Bottom Sheet se 3 stavy) -->
+    <div id="sidebar" data-sheet-state="half">
+      <!-- Úchyt pro mobilní zobrazení (umožňuje klepnutím nebo tažením sbalit/rozbalit panel) -->
+      <div id="mobile-sheet-handle" class="mobile-sheet-handle" title="Klepněte pro přepnutí velikosti panelu">
+        <div class="mobile-sheet-pill"></div>
+      </div>
+
+      <div class="header">
+        <div class="brand">
+          <div class="brand-icon" title="DangerZone – Systém včasného varování">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FECB00" stroke-width="2.4" stroke-linecap="square">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="M12 8v5" stroke="#F37222" stroke-width="2.8"/>
+              <circle cx="12" cy="16.5" r="1.3" fill="#F37222"/>
+            </svg>
+          </div>
+          <div>
+            <div class="brand-title-row">
+              <span class="brand-title">DangerZone JMK &amp; ČR</span>
+              <span class="utb-badge" title="Univerzita Tomáše Bati ve Zlíně – Fakulta aplikované informatiky">UTB • FAI</span>
+            </div>
+            <div class="brand-sub">Systém včasného varování z otevřených dat (14 krajů ČR)</div>
+          </div>
+        </div>
+        <!-- Tlačítko viditelné na mobilních zařízeních pro rychlé sbalení/rozbalení panelu -->
+        <button id="btn-mobile-sheet-toggle" class="btn-mobile-sheet-toggle" type="button" aria-label="Přepnout výšku panelu">
+          ↕ Mapa / Panel
+        </button>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <div class="nav-tabs">
+        <button class="nav-tab active" data-tab="tab-incidents" title="Aktivní bezpečnostní incidenty a mimořádné události">
+          <span class="tab-icon">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+              <line x1="12" y1="9" x2="12" y2="13"/>
+              <line x1="12" y1="17" x2="12.01" y2="17"/>
+            </svg>
+          </span>
+          <span class="tab-label">Incidenty</span>
+          <span id="tab-incidents-count" class="tab-badge-count">0</span>
+        </button>
+
+        <button class="nav-tab" data-tab="tab-registry" title="Lustrace odcizených vozidel (PČR) a spisů trestního řízení (MSp)">
+          <span class="tab-icon">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"/>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              <path d="M11 8v6M8 11h6"/>
+            </svg>
+          </span>
+          <span class="tab-label">Prověrka</span>
+          <span class="tab-sub">Auta &amp; MSp</span>
+        </button>
+
+        <button class="nav-tab" data-tab="tab-stats" title="Statistiky, TSK kriminality a analýza Modus Operandi">
+          <span class="tab-icon">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="20" x2="18" y2="10"/>
+              <line x1="12" y1="20" x2="12" y2="4"/>
+              <line x1="6" y1="20" x2="6" y2="14"/>
+              <line x1="2" y1="20" x2="22" y2="20"/>
+            </svg>
+          </span>
+          <span class="tab-label">Statistiky</span>
+          <span class="tab-sub">&amp; MO</span>
+        </button>
+
+        <button class="nav-tab" data-tab="tab-geofence" title="Bezpečnostní perimetry a geofencing (ST_DWithin)">
+          <span class="tab-icon">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <circle cx="12" cy="12" r="6"/>
+              <circle cx="12" cy="12" r="2"/>
+            </svg>
+          </span>
+          <span class="tab-label">Zóny</span>
+          <span class="tab-sub">Geofence</span>
+        </button>
+
+        <button class="nav-tab" data-tab="tab-admin" title="Operátorský panel pro vložení a správu pátrání (GDPR čl. 17)">
+          <span class="tab-icon">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="3"/>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+            </svg>
+          </span>
+          <span class="tab-label">Admin</span>
+          <span class="tab-sub">Správa</span>
+        </button>
+
+        <button class="nav-tab" data-tab="tab-evaluation" title="End-to-End latence a výkonnostní benchmark pipeline">
+          <span class="tab-icon">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+            </svg>
+          </span>
+          <span class="tab-label">Latence</span>
+          <span class="tab-sub">E2E ms</span>
+        </button>
+      </div>
+
+      <!-- TAB 1: INCIDENTS -->
+      <div id="tab-incidents" class="tab-content active">
+        <!-- Výběr kraje ČR a města / ORP -->
+        <div class="region-selector-bar">
+          <div class="region-select-group">
+            <label for="select-region" style="display: inline-flex; align-items: center; gap: 5px;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+              <span>Území / Kraj ČR</span>
+            </label>
+            <select id="select-region" class="region-select">
+              <option value="ALL" selected>🇨🇿 Celá Česká republika (všech 14 krajů)</option>
+              <option value="JMK">Jihomoravský kraj (Pilotní)</option>
+              <option value="PHA">Hlavní město Praha</option>
+              <option value="STC">Středočeský kraj</option>
+              <option value="JHC">Jihočeský kraj</option>
+              <option value="PLK">Plzeňský kraj</option>
+              <option value="KVK">Karlovarský kraj</option>
+              <option value="ULK">Ústecký kraj</option>
+              <option value="LBK">Liberecký kraj</option>
+              <option value="HKK">Královéhradecký kraj</option>
+              <option value="PAK">Pardubický kraj</option>
+              <option value="VYS">Kraj Vysočina</option>
+              <option value="OLK">Olomoucký kraj</option>
+              <option value="ZLK">Zlínský kraj</option>
+              <option value="MSK">Moravskoslezský kraj</option>
+            </select>
+          </div>
+          <div class="region-select-group">
+            <label for="select-city" style="display: inline-flex; align-items: center; gap: 5px;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 21h18M5 21V7l8-4v18M13 11l6-2v12M9 9h1M9 13h1M9 17h1M17 13h1M17 17h1"/></svg>
+              <span>Město / ORP</span>
+            </label>
+            <select id="select-city" class="region-select">
+              <option value="ALL" selected>Všechna města (celý kraj)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Filter bar s možností togglování libovolných kategorií -->
+        <div class="filter-bar" id="category-filter-bar">
+          <button class="filter-chip active" data-cat="all" title="Zapnout všechny kategorie">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            <span>Všechny typy</span>
+          </button>
+          <button class="filter-chip active" data-cat="pohřešovaní" title="Pátrání po pohřešovaných a hledaných osobách PČR">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/><circle cx="19" cy="11" r="2"/></svg>
+            <span>Pohřešovaní (PČR)</span>
+          </button>
+          <button class="filter-chip active" data-cat="kriminalita" title="Kriminalita a vyšetřování">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span>Kriminalita</span>
+          </button>
+          <button class="filter-chip active" data-cat="požár" title="Požáry a zásahy HZS">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+            <span>Požáry &amp; HZS</span>
+          </button>
+          <button class="filter-chip active" data-cat="nehoda" title="Dopravní nehody a uzavírky ŘSD">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            <span>Dopravní nehody</span>
+          </button>
+          <button class="filter-chip active" data-cat="počasí" title="Výstrahy ČHMÚ">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/><line x1="13" y1="19" x2="11" y2="23"/><line x1="17" y1="19" x2="15" y2="23"/></svg>
+            <span>Živelní výstrahy</span>
+          </button>
+        </div>
+        <div class="filter-toggle-hint">
+          <span>💡 <strong>Togglování:</strong> Klepnutím na jednotlivé kategorie je můžete libovolně zapínat nebo vypínat v jakékoliv kombinaci.</span>
+        </div>
+
+        <div class="privacy-notice">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span><strong>Privacy by Design &amp; GDPR čl. 17:</strong> Pátrání po pohřešovaných/hledaných osobách je bez osobních dat a maže se okamžitě po odvolání.</span>
+        </div>
+
+        <!-- Live Status Bar -->
+        <div class="live-sync-bar">
+          <div class="live-sync-info">
+            <span class="live-status-dot pulse"></span>
+            <span class="live-status-text">Kanál IZS: <strong id="live-channel-status">Aktivní</strong></span>
+            <span id="last-sync-time" class="last-sync-time">právě teď</span>
+          </div>
+          <button id="btn-sidebar-live-sync" class="btn-sidebar-sync" title="Aktualizovat živá data ze zdrojů IZS">
+            🔄 Synchronizovat teď
+          </button>
+        </div>
+
+        <div id="incidents-list" class="incidents-list">
+          <!-- Dynamically populated incident cards grouped by category -->
+        </div>
+      </div>
+
+      <!-- TAB: PROVĚRKA V REGISTRECH (PČR ODCIZENÁ VOZIDLA & EVIDENCE TRESTNÍHO ŘÍZENÍ MSP) -->
+      <div id="tab-registry" class="tab-content">
+        <div class="stats-panel-card" style="border-color: rgba(56, 189, 248, 0.4);">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px; gap: 8px;">
+            <div>
+              <h4 style="color: #fff; margin: 0 0 2px 0;">🔍 Prověrka vozidel (PČR) &amp; Evidence spisů (MSp)</h4>
+              <div style="font-size: 0.75rem; color: #94a3b8;">
+                Ověření odcizení vozidla v ČR a SIS II, lustrace spisových značek trestního řízení
+              </div>
+            </div>
+            <span class="badge" style="background: rgba(56, 189, 248, 0.18); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.45);">
+              OPEN DATA ČR
+            </span>
+          </div>
+
+          <!-- Vyhledávací pole -->
+          <div class="registry-search-wrap">
+            <div class="registry-input-group">
+              <span class="registry-search-icon">🔍</span>
+              <input type="text" id="registry-search-input" class="form-input registry-input" placeholder="Zadejte SPZ (např. 2BM 8421), VIN nebo spisovou značku (např. 3 T 45/2025)..." />
+              <button id="btn-registry-search" class="btn btn-primary" style="background: #0284c7; padding: 8px 18px; white-space: nowrap;">
+                🔍 Prověřit v registrech
+              </button>
+            </div>
+
+            <!-- Rychlé demo předvolby -->
+            <div class="registry-preset-row">
+              <span style="font-size: 0.72rem; color: #94a3b8; align-self: center;">Předvolby pro rychlé testování:</span>
+              <button type="button" class="btn-preset registry-preset-btn" data-query="2BM 8421">🏎️ 2BM 8421 (Odcizená Octavia, Brno)</button>
+              <button type="button" class="btn-preset registry-preset-btn" data-query="1AB 2345">🚘 1AB 2345 (Odcizený Golf, Praha)</button>
+              <button type="button" class="btn-preset registry-preset-btn" data-query="7B2 9104">🚗 7B2 9104 (Odcizené Audi, Znojmo)</button>
+              <button type="button" class="btn-preset registry-preset-btn" data-query="1BA 9999">🛡️ 1BA 9999 (Čisté vozidlo)</button>
+              <button type="button" class="btn-preset registry-preset-btn" data-query="3 T 45/2025">🏛️ Sp. zn. 3 T 45/2025 (MS Brno)</button>
+              <button type="button" class="btn-preset registry-preset-btn" data-query="12 ZT 120/2024">📜 Sp. zn. 12 ZT 120/2024 (KSZ Brno)</button>
+            </div>
+          </div>
+
+          <!-- Výsledkový kontejner prověrky -->
+          <div id="registry-result-container" class="registry-result-container">
+            <div class="registry-empty-state">
+              <div style="font-size: 2.2rem; margin-bottom: 8px;">🚘 ⚖️</div>
+              <div style="font-weight: 600; color: #e2e8f0; margin-bottom: 4px;">Zadejte SPZ, VIN nebo Spisovou značku</div>
+              <div style="font-size: 0.78rem; color: #94a3b8; max-width: 380px; margin: 0 auto; line-height: 1.4;">
+                Systém prověří databázi Policie ČR a Schengenského systému SIS II na odcizená vozidla, nebo vyhledá stav soudního řízení u soudů ČR.
+              </div>
+            </div>
+          </div>
+
+          <!-- Právní a GDPR doložka -->
+          <div class="registry-legal-card">
+            <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;">
+              <span style="font-size: 1.05rem;">🛡️</span>
+              <strong style="color: #6ee7b7; font-size: 0.78rem;">Zákonná garance k Rejstříku trestů (MSp) a GDPR:</strong>
+            </div>
+            <p style="font-size: 0.73rem; color: #94a3b8; margin: 0 0 6px 0; line-height: 1.42;">
+              Výpis z evidence <strong>Rejstříku trestů fyzických osob</strong> dle zákona č. 269/1994 Sb. a čl. 10 GDPR podléhá zákonnému utajení.
+              Lustrace osoby bez jejího souhlasu je v ČR nepřípustná. DangerZone prověřuje <strong>výhradně legální veřejné databáze</strong>:
+              Pátrání po motorových vozidlech Policie ČR a veřejná jednání soudů MSp (InfoSoud), bez ukládání dotazovaných dat.
+            </p>
+            <div style="display: flex; gap: 12px; font-size: 0.71rem; flex-wrap: wrap;">
+              <a href="https://msp.gov.cz/web/msp/rejstrik-trestu/evidence-trestu" target="_blank" rel="noopener noreferrer" style="color: #38bdf8; text-decoration: underline;">
+                🔗 Rejstřík trestů MSp (evidence-trestu) ↗
+              </a>
+              <a href="https://policie.gov.cz/patrani-vozidla/" target="_blank" rel="noopener noreferrer" style="color: #38bdf8; text-decoration: underline;">
+                🔗 Pátrání po vozidlech Policie ČR ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB: STATISTIKY (DENNÍ, TÝDENNÍ, MĚSÍČNÍ, ROČNÍ) -->
+      <div id="tab-stats" class="tab-content">
+        <div class="stats-panel-card">
+          <div class="stats-header-row">
+            <div>
+              <h4 style="color: #fff; margin: 0 0 2px 0;">📊 Historické a provozní statistiky</h4>
+              <div style="font-size: 0.75rem; color: #94a3b8;">
+                Území: <strong id="stats-region-label" style="color: #38bdf8;">Jihomoravský kraj</strong>
+              </div>
+            </div>
+            <button id="btn-export-stats-csv" class="btn-preset" style="border-color: #38bdf8; color: #7dd3fc;" title="Stáhnout statistiky ve formátu CSV (UTF-8 BOM pro Excel)">
+              ⬇️ Export CSV
+            </button>
+          </div>
+
+          <!-- Přepínač období: Denní / Týdenní / Měsíční / Roční -->
+          <div class="stats-period-switcher" role="tablist" aria-label="Časové období statistik">
+            <button type="button" class="stats-period-btn active" data-period="daily">Denní (14 dní)</button>
+            <button type="button" class="stats-period-btn" data-period="weekly">Týdenní (12 týdnů)</button>
+            <button type="button" class="stats-period-btn" data-period="monthly">Měsíční (12 měs.)</button>
+            <button type="button" class="stats-period-btn" data-period="yearly">Roční (2023–2026)</button>
+          </div>
+
+          <!-- KPI souhrnné karty -->
+          <div class="stats-kpi-grid">
+            <div class="stats-kpi-box">
+              <div class="stats-kpi-label">Celkem událostí</div>
+              <div id="stats-kpi-total" class="stats-kpi-val">-</div>
+              <div id="stats-kpi-period-sub" class="stats-kpi-sub">Za zvolené období</div>
+            </div>
+            <div class="stats-kpi-box">
+              <div class="stats-kpi-label">Průměr / období</div>
+              <div id="stats-kpi-avg" class="stats-kpi-val">-</div>
+              <div class="stats-kpi-sub">Klouzavý průměr</div>
+            </div>
+            <div class="stats-kpi-box">
+              <div class="stats-kpi-label">Špičkové období</div>
+              <div id="stats-kpi-peak" class="stats-kpi-val" style="font-size: 0.98rem;">-</div>
+              <div id="stats-kpi-peak-sub" class="stats-kpi-sub">Maximum událostí</div>
+            </div>
+            <div class="stats-kpi-box">
+              <div class="stats-kpi-label">Fúze &amp; GDPR čl. 17</div>
+              <div id="stats-kpi-fused" class="stats-kpi-val" style="color: #6ee7b7;">-</div>
+              <div id="stats-kpi-gdpr-sub" class="stats-kpi-sub">Sloučeno / Vymazáno</div>
+            </div>
+          </div>
+
+          <!-- Sloupcový graf časové řady -->
+          <div class="stats-section-box">
+            <div class="stats-section-title">
+              <span>📈 Časový vývoj bezpečnostních událostí</span>
+              <span id="stats-chart-unit-badge" class="stats-mini-badge">Denní agregace</span>
+            </div>
+            <div id="stats-timeline-chart" class="stats-timeline-chart">
+              <!-- Dynamicky vykreslené sloupce časové řady -->
+            </div>
+          </div>
+
+          <!-- Rozpad podle 5 bezpečnostních kategorií -->
+          <div class="stats-section-box">
+            <div class="stats-section-title">
+              <span>🗂️ Rozdělení podle 5 kategorií</span>
+              <span class="stats-mini-badge">Podíl v %</span>
+            </div>
+            <div id="stats-category-bars" class="stats-category-bars">
+              <!-- Dynamicky vykreslené horizontální pruhy kategorií -->
+            </div>
+          </div>
+
+          <!-- Porovnání všech 14 krajů ČR -->
+          <div class="stats-section-box">
+            <div class="stats-section-title">
+              <span>🇨🇿 Porovnání krajů ČR (kliknutím přepnete kraj)</span>
+              <span class="stats-mini-badge">14 krajů</span>
+            </div>
+            <div id="stats-region-list" class="stats-region-list">
+              <!-- Dynamicky vykreslený žebříček 14 krajů ČR -->
+            </div>
+          </div>
+
+          <!-- Oficiální statistika kriminality Policie ČR (TSK) -->
+          <div class="stats-section-box" style="border-top: 1px solid rgba(255, 255, 255, 0.1); margin-top: 18px; padding-top: 14px;">
+            <div class="stats-section-title">
+              <span>🚓 Kriminalita Policie ČR dle TSK (policie.gov.cz)</span>
+              <span id="pcr-stats-badge" class="stats-mini-badge" style="background: rgba(56, 189, 248, 0.18); color: #7dd3fc;">PČR TSK 2025</span>
+            </div>
+            <div style="font-size: 0.74rem; color: #94a3b8; margin-bottom: 12px;">
+              Statistické ukazatele zjištěné trestné činnosti, objasněnosti a škod pro: <strong id="pcr-stats-region-label" style="color: #38bdf8;">Jihomoravský kraj</strong>.
+            </div>
+
+            <!-- PČR KPI Grid -->
+            <div class="stats-kpi-grid" style="grid-template-columns: repeat(3, 1fr); margin-bottom: 12px;">
+              <div class="stats-kpi-box">
+                <div class="stats-kpi-label">Zjištěno TČ celkem</div>
+                <div id="pcr-kpi-registered" class="stats-kpi-val" style="color: #f87171;">-</div>
+                <div class="stats-kpi-sub">Evidováno PČR</div>
+              </div>
+              <div class="stats-kpi-box">
+                <div class="stats-kpi-label">Objasněnost</div>
+                <div id="pcr-kpi-clearance" class="stats-kpi-val" style="color: #6ee7b7;">-</div>
+                <div id="pcr-kpi-cleared-sub" class="stats-kpi-sub">Objasněno skutků</div>
+              </div>
+              <div class="stats-kpi-box">
+                <div class="stats-kpi-label">Způsobené škody</div>
+                <div id="pcr-kpi-damage" class="stats-kpi-val" style="color: #fcd34d;">-</div>
+                <div class="stats-kpi-sub">Celkem v mil. Kč</div>
+              </div>
+            </div>
+
+            <!-- PČR TSK breakdown bars -->
+            <div id="pcr-tsk-bars" class="stats-category-bars">
+              <!-- Dynamicky generované pruhy TSK kategorií -->
+            </div>
+          </div>
+
+          <!-- Analýza specifických Modus Operandi (MO) ve městě / kraji -->
+          <div class="stats-section-box" style="margin-top: 16px;">
+            <div class="stats-section-title">
+              <span>🕵️ Analýza Modus Operandi (vzorce trestné činnosti)</span>
+              <span id="mo-count-badge" class="stats-mini-badge" style="background: rgba(245, 158, 11, 0.2); color: #fcd34d;">Vzorce MO</span>
+            </div>
+            <div style="font-size: 0.74rem; color: #94a3b8; margin-bottom: 10px;">
+              Taktiky pachatelů, rizikové časy a doporučená prevence pro: <strong id="mo-location-label" style="color: #38bdf8;">Brno / Jihomoravský kraj</strong>.
+            </div>
+            <div id="modus-operandi-list" class="mo-cards-list">
+              <!-- Dynamicky generované MO karty -->
+            </div>
+          </div>
+
+          <div class="stats-storage-footer">
+            <span>💾 Trvalé úložiště: <code id="stats-storage-engine">SQLite3 (dangerzone_stats.sqlite3)</code></span>
+            <span id="stats-updated-at">Aktualizováno: právě teď</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: GEOFENCING & ST_DWITHIN -->
+      <div id="tab-geofence" class="tab-content">
+        <div class="geofence-controls">
+          <h4 style="color: #fff; margin-bottom: 8px;">🛡️ Uživatelské zóny (Geofencing)</h4>
+          <p style="font-size: 0.82rem; color: #94a3b8; margin-bottom: 14px;">
+            Nastavte anonymní zónu (např. domov nebo pracoviště). Klikněte do mapy pro umístění středu.
+          </p>
+
+          <div class="preset-buttons">
+            <span style="font-size: 0.75rem; color: #64748b; display: block; margin-bottom: 4px;">Rychlé předvolby ČR &amp; JMK:</span>
+            <button class="btn-preset" data-lat="49.1951" data-lon="16.6068" data-rad="3000" data-label="Brno - střed">🏙️ Brno centrum</button>
+            <button class="btn-preset" data-lat="49.1725" data-lon="16.6110" data-rad="3500" data-label="D1 Brno jih (km 195)">🛣️ D1 km 195</button>
+            <button class="btn-preset" data-lat="50.0755" data-lon="14.4378" data-rad="4000" data-label="Praha - centrum">🏛️ Praha</button>
+            <button class="btn-preset" data-lat="49.8209" data-lon="18.2625" data-rad="4000" data-label="Ostrava">🏭 Ostrava</button>
+            <button class="btn-preset" data-lat="49.7384" data-lon="13.3736" data-rad="3500" data-label="Plzeň">🍺 Plzeň</button>
+          </div>
+
+          <div class="form-group" style="margin-top: 14px;">
+            <label>Poloměr zóny: <strong id="geo-radius-display">3000</strong> m</label>
+            <input type="range" id="geo-radius-slider" min="500" max="15000" step="500" value="3000" style="width: 100%;">
+          </div>
+
+          <div style="display: flex; gap: 8px; margin-top: 12px;">
+            <button id="btn-run-spatial-test" class="btn btn-primary" style="flex: 1;">
+              🔍 Otestovat průnik ST_DWithin
+            </button>
+            <button id="btn-save-current-perimeter" class="btn btn-outline" style="flex: 1;">
+              ➕ Uložit perimetr
+            </button>
+          </div>
+        </div>
+
+        <!-- Spatial test results section -->
+        <div id="spatial-results-box" class="spatial-results-box" style="display: none;">
+          <div class="spatial-res-header">
+            <span>Výsledek prostorového dotazu:</span>
+            <span id="spatial-match-badge" class="badge badge-high">0 incidentů</span>
+          </div>
+          <div id="spatial-matches-list" class="spatial-matches-list"></div>
+          
+          <div class="sql-console">
+            <div class="sql-header">PostGIS ST_DWithin dotaz:</div>
+            <pre id="sql-query-display"></pre>
+          </div>
+        </div>
+
+        <div style="margin-top: 16px;">
+          <div class="section-title">Uložené perimetry uživatele</div>
+          <div id="perimeters-list" class="perimeters-list"></div>
+        </div>
+      </div>
+
+            <!-- TAB 3: ADMIN & MANUAL EVENT MANAGEMENT -->
+      <div id="tab-admin" class="tab-content">
+
+        <!-- SPRÁVA FUNKCÍ A MODULŮ SYSTÉMU (FEATURE TOGGLES) -->
+        <div class="admin-toggles-card geofence-controls" style="border-color: #38bdf8;">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px;">
+            <div style="display: flex; align-items: center; gap: 8px;">
+              <span style="font-size: 1.25rem;">⚙️</span>
+              <div>
+                <h4 style="color: #fff; margin: 0; font-size: 0.95rem;">Správa funkcí a modulů (Feature Toggles)</h4>
+                <div style="font-size: 0.70rem; color: #38bdf8; font-weight: 700;">OKAMŽITÉ ŘÍZENÍ SUBSYSTÉMŮ</div>
+              </div>
+            </div>
+            <button type="button" id="btn-reset-feature-flags" class="btn-preset" style="border-color: #38bdf8; color: #7dd3fc;" title="Vrátit všechny přepínače do doporučeného výchozího stavu">
+              🔄 Reset funkcí
+            </button>
+          </div>
+          <p style="font-size: 0.76rem; color: #94a3b8; margin-bottom: 12px; line-height: 1.4;">
+            Jednotlivé funkce můžete libovolně vypínat nebo zapínat. Změny se okamžitě projeví na mapě, kartách incidentů i v navigaci.
+          </p>
+
+          <div class="admin-toggles-grid">
+            <!-- Toggle 1: Mazání pohřešovaných -->
+            <div class="admin-toggle-item">
+              <div class="admin-toggle-text">
+                <div class="admin-toggle-title">👤 Mazání a odvolání pohřešovaných (GDPR výmaz)</div>
+                <div class="admin-toggle-desc">Povolí tlačítka pro okamžité odvolání / výmaz relací pohřešovaných osob dle GDPR čl. 17.</div>
+              </div>
+              <label class="neo-switch" title="Zapnout / vypnout mazání pohřešovaných">
+                <input type="checkbox" id="toggle-feature-missing-delete" class="neo-switch-input">
+                <span class="neo-switch-slider"></span>
+              </label>
+            </div>
+
+            <!-- Toggle 2: Externí odkazy -->
+            <div class="admin-toggle-item">
+              <div class="admin-toggle-text">
+                <div class="admin-toggle-title">🔗 Externí odkazy na oficiální zdroje (PČR, ČHMÚ, HZS)</div>
+                <div class="admin-toggle-desc">Zobrazuje prokliky na ověřené domény zdrojů na kartách a v detailu (vypnuto pro zamezení 404).</div>
+              </div>
+              <label class="neo-switch" title="Zapnout / vypnout externí odkazy událostí">
+                <input type="checkbox" id="toggle-feature-external-links" class="neo-switch-input">
+                <span class="neo-switch-slider"></span>
+              </label>
+            </div>
+
+            <!-- Toggle 3: Prověrka registrů -->
+            <div class="admin-toggle-item">
+              <div class="admin-toggle-text">
+                <div class="admin-toggle-title">🔍 Prověrka registrů (Vozidla &amp; InfoSoud MSp)</div>
+                <div class="admin-toggle-desc">Aktivuje modul pro lustraci odcizených vozidel v Schengenském SIS II a spisů soudních řízení.</div>
+              </div>
+              <label class="neo-switch" title="Zapnout / vypnout modul prověrky registrů">
+                <input type="checkbox" id="toggle-feature-registry-check" class="neo-switch-input" checked>
+                <span class="neo-switch-slider"></span>
+              </label>
+            </div>
+
+            <!-- Toggle 4: Hranice krajů ČR -->
+            <div class="admin-toggle-item">
+              <div class="admin-toggle-text">
+                <div class="admin-toggle-title">🗺️ Hranice krajů a okresů ČR na mapě</div>
+                <div class="admin-toggle-desc">Vykresluje vektorové administrativní polygony všech 14 krajů České republiky v mapě Leaflet.</div>
+              </div>
+              <label class="neo-switch" title="Zapnout / vypnout hranice krajů na mapě">
+                <input type="checkbox" id="toggle-feature-boundaries" class="neo-switch-input" checked>
+                <span class="neo-switch-slider"></span>
+              </label>
+            </div>
+
+            <!-- Toggle 5: Kaskádová fúze & Confidence skóre -->
+            <div class="admin-toggle-item">
+              <div class="admin-toggle-text">
+                <div class="admin-toggle-title">⚡ Kaskádová fúze událostí &amp; Skóre spolehlivosti</div>
+                <div class="admin-toggle-desc">Zobrazuje procentuální spolehlivost fúze více zdrojů (např. Policie ČR + HZS) na kartách.</div>
+              </div>
+              <label class="neo-switch" title="Zapnout / vypnout zobrazení fúzního skóre">
+                <input type="checkbox" id="toggle-feature-fusion-tags" class="neo-switch-input" checked>
+                <span class="neo-switch-slider"></span>
+              </label>
+            </div>
+
+            <!-- Toggle 6: Simulátor výstrah perimetru -->
+            <div class="admin-toggle-item">
+              <div class="admin-toggle-text">
+                <div class="admin-toggle-title">🔔 Notifikace a zvukové výstrahy perimetru</div>
+                <div class="admin-toggle-desc">Umožňuje generování okamžitých vizuálních i zvukových výstrah při narušení perimetru.</div>
+              </div>
+              <label class="neo-switch" title="Zapnout / vypnout výstrahy perimetru">
+                <input type="checkbox" id="toggle-feature-push-alerts" class="neo-switch-input" checked>
+                <span class="neo-switch-slider"></span>
+              </label>
+            </div>
+          </div>
+        </div>
+        <div class="geofence-controls" style="border-color: #f59e0b;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+            <h4 style="color: #fff;">🛠️ Manuální vložení události (Admin)</h4>
+            <span class="badge" style="background: rgba(245, 158, 11, 0.2); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.4);">OPERÁTOR</span>
+          </div>
+          <p style="font-size: 0.78rem; color: #94a3b8; margin-bottom: 12px;">
+            Přidejte novou událost nebo vyhlášené pátrání po pohřešované/hledané osobě kdekoliv v ČR. Polohu můžete zadat textem nebo kliknutím do mapy.
+          </p>
+
+          <div class="form-group">
+            <label>Rychlá šablona (Admin předvolba)</label>
+            <select id="admin-preset-select" class="form-input">
+              <option value="custom">-- Vlastní manuální zadání --</option>
+              <!-- Dočasně odkomentováno / zakomentováno:
+              <option value="missing_znojmo">🚨 Dítě v ohrožení / Pohřešovaná osoba (Znojmo)</option>
+              <option value="missing_senior">👤 Pohřešovaná osoba v ohrožení (Senior – Blansko)</option>
+              <option value="missing_child">🚨 Dítě v ohrožení (Pohřešované dítě – Vyškov)</option>
+              -->
+              <option value="wanted_person">🚓 Hledaná nebezpečná osoba (Policie ČR – Břeclav)</option>
+              <option value="crime_robbery">🚔 Kriminální čin: Přepadení / vloupání (Brno-střed)</option>
+              <option value="manual_accident">💥 Manuální hlášení: Uzavírka / nehoda (Brno)</option>
+              <option value="manual_hazard">☣️ Mimořádná událost: Únik nebezpečné látky (Hodonín)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Název události / pátrací relace *</label>
+            <input type="text" id="admin-title" class="form-input" placeholder="Např. Pohřešovaná osoba v ohrožení – Znojmo">
+          </div>
+
+          <div class="form-row-2col">
+            <div class="form-group" style="flex: 1;">
+              <label>Kategorie</label>
+              <select id="admin-category" class="form-input">
+                <option value="pohřešovaní">👤 Pohřešovaní / Hledaní (PČR)</option>
+                <option value="kriminalita">🚓 Kriminalita &amp; Veřejný pořádek</option>
+                <option value="požár">🔥 Požár / Zásah HZS</option>
+                <option value="nehoda">🚗 Dopravní nehoda / Uzavírka</option>
+                <option value="počasí">⛈️ Výstraha / Počasí (ČHMÚ)</option>
+                <option value="pátrání">🔍 Policejní pátrací relace v terénu</option>
+              </select>
+            </div>
+            <div class="form-group" style="flex: 1;">
+              <label>Závažnost</label>
+              <select id="admin-severity" class="form-input">
+                <option value="HIGH" selected>Vysoká (HIGH)</option>
+                <option value="MEDIUM">Střední (MEDIUM)</option>
+                <option value="LOW">Nízká (LOW)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row-2col">
+            <div class="form-group" style="flex: 1;">
+              <label>Obec / Město v ČR</label>
+              <input type="text" id="admin-municipality" class="form-input" placeholder="Např. Znojmo, Brno, Praha, Ostrava" value="Brno">
+            </div>
+            <div class="form-group" style="flex: 1;">
+              <label>Upřesnění místa (pro geokodér)</label>
+              <input type="text" id="admin-raw-location" class="form-input" placeholder="Např. Znojmo, D1 km 195 nebo Bystrc">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px;">
+              <label style="margin: 0;">Přesné GPS souřadnice (volitelné – klikněte do mapy)</label>
+              <button type="button" id="btn-admin-pick-map" class="btn-preset" style="border-color: #f59e0b; color: #fcd34d;">
+                📍 Vybrat kliknutím v mapě
+              </button>
+            </div>
+            <div style="display: flex; gap: 8px;">
+              <input type="number" step="0.0001" id="admin-lat" class="form-input" placeholder="Lat (např. 48.8555)">
+              <input type="number" step="0.0001" id="admin-lon" class="form-input" placeholder="Lon (např. 16.0488)">
+              <button type="button" id="btn-admin-clear-coords" class="btn-preset" title="Vymazat GPS (použije se geokódování z textu)">✕</button>
+            </div>
+          </div>
+
+          <div class="form-row-2col">
+            <div class="form-group" style="flex: 1;">
+              <label>Odkaz na aktuální událost / zdroj (volitelné URL)</label>
+              <input type="url" id="admin-source-url" class="form-input" placeholder="Např. https://aplikace.policie.cz/patrani-osoby/">
+            </div>
+            <div class="form-group" style="flex: 1;">
+              <label>Fotografie pohřešované osoby (URL nebo automatický portrét)</label>
+              <input type="url" id="admin-photo-url" class="form-input" placeholder="Prázdné = automatická pátrací podobizna PČR">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Popis / poznámka operátora</label>
+            <textarea id="admin-summary" class="form-input" rows="2" placeholder="Popis události nebo osoby (u pohřešovaných osob se fotografie zobrazí v detailu a smaže ihned po odvolání dle GDPR čl. 17)..."></textarea>
+          </div>
+
+          <button id="btn-admin-submit" class="btn btn-primary" style="background: #d97706;">
+            ➕ Přidat událost do systému
+          </button>
+        </div>
+
+                <!-- Sekce aktivních pohřešovaných (dynamicky řízeno přepínačem Feature Toggles) -->
+        <div id="admin-missing-persons-section" class="geofence-controls" style="border-color: #ef4444; display: none;">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px;">
+            <div class="section-title" style="margin: 0; color: #fca5a5;">👤 Aktivní pohřešovaní / hledaní (Okamžitý výmaz)</div>
+            <button id="btn-purge-all-searches" class="btn-preset" style="border-color: #ef4444; color: #fca5a5;" title="Okamžitě vymazat všechna ukončená/aktivní pátrání dle GDPR čl. 17">
+              ⚡ Odvolat vše (GDPR výmaz)
+            </button>
+          </div>
+          <p style="font-size: 0.74rem; color: #94a3b8; margin-bottom: 10px;">
+            Jakmile je osoba vypátrána nebo pátrání odvoláno, musí být záznam <strong>okamžitě a nevratně smazán</strong> (GDPR čl. 17).
+          </p>
+          <div id="admin-searches-list"></div>
+
+          <div style="margin-top: 10px; padding-top: 8px; border-top: 1px solid rgba(239, 68, 68, 0.25);">
+            <div style="font-size: 0.72rem; font-weight: 700; color: #6ee7b7; margin-bottom: 6px;">
+              🛡️ GDPR čl. 17 Auditní protokol výmazů (Anonymizováno):
+            </div>
+            <div id="admin-gdpr-audit-list" style="font-size: 0.72rem; color: #94a3b8;">
+              Zatím nebylo v této relaci odvoláno žádné aktivní pátrání.
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top: 8px;">
+          <div class="section-title">Všechny aktivní události (Možnost smazání)</div>
+          <div id="admin-all-incidents-list"></div>
+        </div>
+      </div>
+
+      <!-- TAB 4: EVALUATION & LATENCY -->
+      <div id="tab-evaluation" class="tab-content">
+        <div class="eval-card">
+          <h4 style="color: #fff; margin-bottom: 8px;">End-to-End Latence Pipeline</h4>
+          <p style="font-size: 0.82rem; color: #94a3b8; margin-bottom: 14px;">
+            Měření průchodu události kompletní pipeline od příjmu přes sémantické geokódování až po WebPush notifikaci.
+          </p>
+
+          <div class="latency-metrics-grid">
+            <div class="metric-box">
+              <div class="metric-label">📍 Geokódování</div>
+              <div id="metric-geo-ms" class="metric-value">0.11 ms</div>
+              <div class="metric-sub">NameTag + RÚIAN</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-label">🧬 Kaskádová fúze</div>
+              <div id="metric-dedup-ms" class="metric-value">0.48 ms</div>
+              <div class="metric-sub">Δt ≤ 2h, d ≤ 500m</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-label">🎯 Prostorový test</div>
+              <div id="metric-gist-ms" class="metric-value">0.06 ms</div>
+              <div class="metric-sub">GiST / ST_DWithin</div>
+            </div>
+            <div class="metric-box highlight">
+              <div class="metric-label">⚡ Celková latence</div>
+              <div id="metric-total-ms" class="metric-value">0.65 ms</div>
+              <div class="metric-sub">End-to-End</div>
+            </div>
+          </div>
+
+          <button id="btn-run-latency-bench" class="btn btn-outline" style="margin-top: 14px;">
+            ▶ Spustit benchmark (50 iterací)
+          </button>
+        </div>
+
+        <div class="eval-card" style="margin-top: 14px;">
+          <h4 style="color: #fff; margin-bottom: 8px;">Kvalitativní evaluace (Korpus 250 zpráv)</h4>
+          <table class="eval-table">
+            <tr><td>Velikost korpusu JMK</td><td style="font-weight: 700;">250 zpráv</td></tr>
+            <tr><td>Precision (přesnost)</td><td style="color: #6ee7b7; font-weight: 700;">96,94 %</td></tr>
+            <tr><td>Recall (úplnost)</td><td style="color: #6ee7b7; font-weight: 700;">91,36 %</td></tr>
+            <tr><td>F1-Skóre</td><td style="color: #6ee7b7; font-weight: 700;">94,07 %</td></tr>
+            <tr><td>Mediánová prostorová chyba</td><td style="font-weight: 700;">0,0 m</td></tr>
+            <tr><td>Přesnost do 500 m</td><td style="font-weight: 700;">88,8 %</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal for Simulating New Incident -->
+    <div id="simulate-modal" class="modal-overlay">
+      <div class="modal">
+        <h3 style="margin-bottom: 8px; color: #fff;">Simulace nové události v perimetru</h3>
+        <p style="font-size: 0.85rem; color: #94a3b8; margin-bottom: 14px;">
+          Vygenerujte novou událost pro otestování automatického záchytu v perimetru a doručení push notifikace.
+        </p>
+
+        <div class="form-group">
+          <label>Předvolba scénáře události</label>
+          <select id="sim-scenario-select" class="form-input">
+            <option value="d1_accident" selected>Dopravní nehoda: střet 2 kamionů na D1 km 195.2 (v perimetru Brno jih)</option>
+            <option value="d2_obstacle">Překážka v provozu: utržený náklad na D2 km 14</option>
+            <option value="factory_fire">Požár: zahoření elektroinstalace v hale Modřice</option>
+            <option value="crime_incident">Kriminalita: Loupežné přepadení a uzávěra ulice v Brně</option>
+            <option value="chmu_storm">ČHMÚ Výstraha: Bouřka s přívalovým deštěm pro Brno-venkov</option>
+            <option value="missing_person">Pohřešovaná osoba: Pátrání po seniorovi v Brno-Bystrc</option>
+            <option value="missing_znojmo">Pohřešovaná osoba: Dítě v ohrožení – Znojmo</option>
+            <option value="revoke_znojmo">Odvolání pátrání (GDPR čl. 17): Osoba vypátrána – Znojmo</option>
+            <option value="custom">Vlastní scénář...</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Název události</label>
+          <input type="text" id="sim-title" class="form-input" value="Hlášena vážná nehoda 2 nákladních vozidel na dálnici D1 km 195">
+        </div>
+
+        <div class="form-group">
+          <label>Lokalita v textu (pro NameTag sémantickou extrakci)</label>
+          <input type="text" id="sim-location-text" class="form-input" value="D1 km 195">
+        </div>
+
+        <div class="form-row-2col">
+          <div class="form-group" style="flex: 1;">
+            <label>Kategorie</label>
+            <select id="sim-category" class="form-input">
+              <option value="nehoda" selected>Dopravní nehoda</option>
+              <option value="požár">Požár / HZS</option>
+              <option value="kriminalita">Kriminalita &amp; Veřejný pořádek</option>
+              <option value="počasí">Počasí / Meteorologie</option>
+              <option value="pohřešovaní">Pohřešovaná / hledaná osoba</option>
+              <option value="pátrání">Policejní pátrací relace</option>
+            </select>
+          </div>
+          <div class="form-group" style="flex: 1;">
+            <label>Závažnost</label>
+            <select id="sim-severity" class="form-input">
+              <option value="HIGH" selected>Vysoká (HIGH)</option>
+              <option value="MEDIUM">Střední (MEDIUM)</option>
+              <option value="LOW">Nízká (LOW)</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 10px; margin-top: 20px;">
+          <button id="btn-confirm-simulate" class="btn btn-primary" style="flex: 1;">⚡ Spustit simulaci &amp; odeslat</button>
+          <button id="btn-cancel-simulate" class="btn btn-outline" style="flex: 1; margin: 0;">Zrušit</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal for Incident Detail -->
+    <div id="incident-detail-modal" class="modal-overlay">
+      <div class="modal" style="max-width: 530px;">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px;">
+          <div id="detail-badge" class="badge badge-high">HIGH</div>
+          <button id="btn-close-detail" style="background: none; border: none; color: #94a3b8; font-size: 1.5rem; cursor: pointer;">&times;</button>
+        </div>
+        <h3 id="detail-title" style="color: #fff; margin-bottom: 10px; line-height: 1.3;">-</h3>
+
+        <!-- Pátrací karta Policie ČR s fotografií pohřešované/hledané osoby (zobrazí se u pohřešovaných/hledaných) -->
+        <div id="detail-missing-person-box" class="missing-person-detail-card" style="display: none;">
+          <div class="missing-person-photo-wrap">
+            <img id="detail-missing-photo" src="" alt="Fotografie pohřešované osoby" class="missing-person-photo" />
+            <span class="missing-person-photo-badge">POLICIE ČR • PÁTRÁNÍ</span>
+          </div>
+          <div class="missing-person-info">
+            <div class="missing-person-header-tag">🚨 AKTIVNÍ PÁTRACÍ RELACE – LINKA 158</div>
+            <div id="detail-missing-name" class="missing-person-name">Pohřešovaná osoba</div>
+            <div id="detail-missing-desc" class="missing-person-desc">-</div>
+            <div id="detail-missing-warning" class="missing-person-warning">-</div>
+            <div class="missing-person-gdpr-note">
+              🛡️ <strong>GDPR čl. 17:</strong> Fotografie je načtena z živé relace PČR a při odvolání pátrání se okamžitě vymaže.
+            </div>
+          </div>
+        </div>
+
+        <p id="detail-summary" style="font-size: 0.88rem; color: #cbd5e1; margin-bottom: 12px; line-height: 1.4;">-</p>
+
+        <!-- Dočasně zakomentováno dle požadavku: odkaz na původní zprávu u zdroje vypnut (zamezuje 404 chybám) -->
+        <div id="detail-primary-link-wrap" style="display: none;"></div>
+
+        <div class="detail-props-grid">
+          <div><span class="detail-label">🕒 Čas hlášení:</span> <span id="detail-time" class="detail-val">-</span></div>
+          <div><span class="detail-label">🏷️ Kód incidentu:</span> <span id="detail-code" class="detail-val">-</span></div>
+          <div><span class="detail-label">📍 Lokalita:</span> <span id="detail-municipality" class="detail-val">-</span></div>
+          <div><span class="detail-label">🌐 GPS WGS-84:</span> <span id="detail-coords" class="detail-val">-</span></div>
+          <div><span class="detail-label">📐 S-JTSK Křovák:</span> <span id="detail-sjtsk" class="detail-val">-</span></div>
+          <div id="detail-fusion-row" class="fusion-score-trigger" style="cursor: help;">
+            <span class="detail-label" style="border-bottom: 1px dashed #6ee7b7; color: #6ee7b7;">🧬 Skóre fúze ⓘ:</span>
+            <span id="detail-confidence" class="detail-val" style="color: #6ee7b7; font-weight: 700;">-</span>
+          </div>
+          <div><span class="detail-label">📑 Sloučeno zpráv:</span> <span id="detail-count" class="detail-val">-</span></div>
+        </div>
+
+        <div style="margin-top: 14px;">
+          <div class="section-title">Fúzované zdrojové záznamy (s přímými odkazy):</div>
+          <div id="detail-sources-list" class="detail-sources-list"></div>
+        </div>
+
+        <div style="margin-top: 16px; display: flex; gap: 10px;">
+          <button id="btn-detail-delete" class="btn" style="background: #dc2626; color: #fff;">
+            🗑️ Odvolat pátrání / Smazat událost
+          </button>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Neo-Brutal Confirmation Modal for GDPR Deletion / Revocation -->
+    <div id="confirm-modal" class="modal-overlay" style="display: none; z-index: 10001;">
+      <div class="modal confirm-modal-box">
+        <div class="confirm-modal-header">
+          <span class="confirm-modal-icon">⚠️</span>
+          <h3 id="confirm-modal-title" class="confirm-modal-title">Potvrzení výmazu dle čl. 17 GDPR</h3>
+          <button id="btn-close-confirm" class="confirm-modal-close" aria-label="Zavřít">&times;</button>
+        </div>
+        <div class="confirm-modal-warning-bar">
+          🛡️ NEVRATNÁ OPERACE • PRIVACY BY DESIGN
+        </div>
+        <div class="confirm-modal-body">
+          <p id="confirm-modal-message" class="confirm-modal-text">
+            Opravdu si přejete tuto položku smazat?
+          </p>
+          <div id="confirm-modal-incident-info" class="confirm-modal-info-box">
+            <!-- Dynamicky vloženo z JS -->
+          </div>
+          <div class="confirm-modal-legal-note">
+            Po potvrzení bude záznam okamžitě a nevratně odstraněn ze všech klientských map a databázových indexů a do GDPR protokolu bude zapsán anonymizovaný kryptografický otisk výmazu.
+          </div>
+        </div>
+        <div class="confirm-modal-actions">
+          <button id="btn-cancel-confirm" type="button" class="btn btn-confirm-cancel">✖ Zrušit (ESC)</button>
+          <button id="btn-execute-confirm" type="button" class="btn btn-confirm-execute">⚡ Potvrdit okamžitý výmaz</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Plovoucí vysvětlující okno (Popover) pro Skóre fúze při najetí myší nebo klepnutí -->
+    <div id="fusion-score-popover" class="fusion-popover" role="tooltip" aria-hidden="true">
+      <div class="fusion-popover-header">
+        <span>🔬 Skóre fúze &amp; věrohodnosti</span>
+        <span id="fusion-popover-current" class="fusion-popover-badge">98 %</span>
+      </div>
+      <div class="fusion-popover-body">
+        <p style="margin: 0 0 8px 0;">
+          Vyjadřuje <strong>míru jistoty</strong>, s jakou kaskádový deduplikátor ověřil a sloučil hlášení z otevřených zdrojů do jedné reálné události na mapě.
+        </p>
+        <div class="fusion-formula-box">
+          <div style="font-weight: 700; color: #38bdf8; margin-bottom: 3px;">5stupňová kaskáda shody (Δt ≤ 2 h, d ≤ 500 m):</div>
+          <code>Shoda = 45 % prostor + 25 % čas + 30 % text (práh ≥ 50 %)</code>
+        </div>
+        <div class="fusion-scale-title">Stupnice výsledné věrohodnosti:</div>
+        <ul class="fusion-scale-list">
+          <li><strong>75 %</strong> – Nově zachycená událost z <strong>1 zdroje</strong></li>
+          <li><strong>85 %</strong> – Aktualizované hlášení ze stejného zdroje</li>
+          <li><strong>92–98 %</strong> – Sloučeno a potvrzeno ze <strong>2 nezávislých zdrojů</strong> (např. ŘSD DATEX II + HZS POŽÁRY.cz)</li>
+          <li><strong>99 %</strong> – <strong>3+ nezávislé zdroje</strong> nebo centrální databáze <strong>PČR Pátrání</strong></li>
+        </ul>
+      </div>
+    </div>
   </div>
 
-  <div id="login-modal" class="modal-backdrop hidden">
-    <form id="login-form" class="modal">
-      <h3>Přihlášení administrátora</h3>
-      <div class="modal-field">
-        <input type="text" id="login-user" placeholder="Uživatelské jméno" autocomplete="username" required />
-      </div>
-      <div class="modal-field">
-        <input type="password" id="login-pass" placeholder="Heslo" autocomplete="current-password" required />
-      </div>
-      <div id="login-error" class="modal-error"></div>
-      <div class="modal-actions">
-        <button type="button" class="btn" id="login-cancel">Zrušit</button>
-        <button type="submit" class="btn btn-primary">Přihlásit</button>
-      </div>
-    </form>
-  </div>
-
-  <script>
-    let allIncidents = [];
-
-    const DEFAULT_CONFIG = {
-      showStats: true,
-      showFilters: true,
-      showSource: true,
-      jmkOnly: false,
-      highlightHigh: true,
-    };
-
-    let config = loadConfig();
-    let isAdmin = sessionStorage.getItem("dz_admin") === "1";
-
-    function loadConfig() {
-      try {
-        return { ...DEFAULT_CONFIG, ...JSON.parse(localStorage.getItem("dz_config") || "{}") };
-      } catch {
-        return { ...DEFAULT_CONFIG };
-      }
-    }
-
-    function saveConfig() {
-      localStorage.setItem("dz_config", JSON.stringify(config));
-    }
-
-    function applyConfig() {
-      document.getElementById("stats-section").classList.toggle("hidden", !config.showStats);
-      document.getElementById("filters-section").classList.toggle("hidden", !config.showFilters);
-      document.querySelectorAll(".col-source").forEach((el) =>
-        el.classList.toggle("hidden", !config.showSource)
-      );
-      document.getElementById("admin-panel").classList.toggle("hidden", !isAdmin);
-
-      document.getElementById("opt-stats").checked = config.showStats;
-      document.getElementById("opt-filters").checked = config.showFilters;
-      document.getElementById("opt-source").checked = config.showSource;
-      document.getElementById("opt-jmk-only").checked = config.jmkOnly;
-      document.getElementById("opt-highlight").checked = config.highlightHigh;
-    }
-
-    async function sha256(text) {
-      const data = new TextEncoder().encode(text);
-      const hash = await crypto.subtle.digest("SHA-256", data);
-      return [...new Uint8Array(hash)].map((b) => b.toString(16).padStart(2, "0")).join("");
-    }
-
-    // SHA-256("admin:admin")
-    const ADMIN_HASH = "8da193366e1554c08b2870c50f737b9587c3372b656151c4a96028af26f51334";
-
-    function openLoginModal() {
-      if (isAdmin) return;
-      document.getElementById("login-error").textContent = "";
-      document.getElementById("login-user").value = "";
-      document.getElementById("login-pass").value = "";
-      document.getElementById("login-modal").classList.remove("hidden");
-      document.getElementById("login-user").focus();
-    }
-
-    function closeLoginModal() {
-      document.getElementById("login-modal").classList.add("hidden");
-    }
-
-    function parseSemicolonCSV(text) {
-      // Remove UTF-8 BOM if present
-      const clean = text.replace(/^\uFEFF/, "").trim();
-      if (!clean) return [];
-
-      const rows = [];
-      let row = [];
-      let cell = "";
-      let inQuotes = false;
-
-      for (let i = 0; i < clean.length; i++) {
-        const ch = clean[i];
-        const next = clean[i + 1];
-
-        if (ch === '"') {
-          if (inQuotes && next === '"') {
-            cell += '"';
-            i++;
-          } else {
-            inQuotes = !inQuotes;
-          }
-        } else if (ch === ";" && !inQuotes) {
-          row.push(cell.trim());
-          cell = "";
-        } else if ((ch === "\n" || ch === "\r") && !inQuotes) {
-          if (ch === "\r" && next === "\n") i++;
-          row.push(cell.trim());
-          if (row.some((v) => v !== "")) rows.push(row);
-          row = [];
-          cell = "";
-        } else {
-          cell += ch;
-        }
-      }
-      if (cell.length > 0 || row.length > 0) {
-        row.push(cell.trim());
-        if (row.some((v) => v !== "")) rows.push(row);
-      }
-
-      if (rows.length < 2) return [];
-      const headers = rows[0];
-      return rows.slice(1).map((cols) => {
-        const obj = {};
-        headers.forEach((h, idx) => {
-          obj[h] = cols[idx] ?? "";
-        });
-        return obj;
-      });
-    }
-
-    function severityClass(sev) {
-      if (sev.includes("(3)")) return "badge-high";
-      if (sev.includes("(2)")) return "badge-med";
-      return "badge-low";
-    }
-
-    function escapeHtml(str) {
-      return String(str)
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
-    }
-
-    function populateSelect(id, values) {
-      const select = document.getElementById(id);
-      const unique = [...new Set(values.filter(Boolean))].sort((a, b) =>
-        a.localeCompare(b, "cs")
-      );
-      unique.forEach((val) => {
-        const opt = document.createElement("option");
-        opt.value = val;
-        opt.textContent = val;
-        select.appendChild(opt);
-      });
-    }
-
-    function render() {
-      const q = document.getElementById("search").value.toLowerCase().trim();
-      const region = document.getElementById("filter-region").value;
-      const severity = document.getElementById("filter-severity").value;
-      const source = document.getElementById("filter-source").value;
-
-      const filtered = allIncidents.filter((item) => {
-        if (config.jmkOnly && item["KRAJ"] !== "Jihomoravský kraj") return false;
-        if (region && item["KRAJ"] !== region) return false;
-        if (severity && item["ÚROVEŇ NEBEZPEČÍ"] !== severity) return false;
-        if (source && item["ZDROJ"] !== source) return false;
-        if (q) {
-          const hay = `${item["NÁZEV"]} ${item["MĚSTO / OKRES"]} ${item["TYP PŘESTUPKU"]} ${item["KRAJ"]}`.toLowerCase();
-          if (!hay.includes(q)) return false;
-        }
-        return true;
-      });
-
-      document.getElementById("stat-total").textContent = filtered.length;
-      document.getElementById("stat-high").textContent = filtered.filter((i) =>
-        (i["ÚROVEŇ NEBEZPEČÍ"] || "").includes("(3)")
-      ).length;
-      document.getElementById("stat-med").textContent = filtered.filter((i) =>
-        (i["ÚROVEŇ NEBEZPEČÍ"] || "").includes("(2)")
-      ).length;
-      document.getElementById("stat-low").textContent = filtered.filter((i) =>
-        (i["ÚROVEŇ NEBEZPEČÍ"] || "").includes("(1)")
-      ).length;
-
-      const tbody = document.getElementById("table-body");
-      if (filtered.length === 0) {
-        tbody.innerHTML = '<tr><td colspan="7" class="empty">Žádné odpovídající záznamy.</td></tr>';
-        return;
-      }
-
-      tbody.innerHTML = filtered
-        .map((item) => {
-          const isHigh = (item["ÚROVEŇ NEBEZPEČÍ"] || "").includes("(3)");
-          const rowClass = config.highlightHigh && isHigh ? ' class="highlight-high"' : "";
-          const sourceClass = config.showSource ? "col-source" : "col-source hidden";
-          return `
-        <tr${rowClass}>
-          <td class="time-cell">${escapeHtml(item["ČAS"])}</td>
-          <td><span class="badge ${severityClass(item["ÚROVEŇ NEBEZPEČÍ"] || "")}">${escapeHtml(item["ÚROVEŇ NEBEZPEČÍ"])}</span></td>
-          <td>${escapeHtml(item["NÁZEV"])}</td>
-          <td>${escapeHtml(item["KRAJ"])}</td>
-          <td>${escapeHtml(item["MĚSTO / OKRES"])}</td>
-          <td>${escapeHtml(item["TYP PŘESTUPKU"])}</td>
-          <td class="${sourceClass}">${escapeHtml(item["ZDROJ"])}</td>
-        </tr>`;
-        })
-        .join("");
-    }
-
-    async function init() {
-      try {
-        const res = await fetch(`incidents.csv?t=${Date.now()}`);
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const text = await res.text();
-        allIncidents = parseSemicolonCSV(text).sort((a, b) =>
-          (b["ČAS"] || "").localeCompare(a["ČAS"] || "")
-        );
-
-        populateSelect("filter-region", allIncidents.map((i) => i["KRAJ"]));
-        populateSelect("filter-source", allIncidents.map((i) => i["ZDROJ"]));
-
-        document.getElementById("status").textContent =
-          `Načteno ${allIncidents.length} událostí z incidents.csv`;
-        render();
-      } catch (err) {
-        document.getElementById("status").textContent = "Chyba při načítání incidents.csv";
-        document.getElementById("table-body").innerHTML =
-          `<tr><td colspan="7" class="empty">Nepodařilo se načíst data (${escapeHtml(err.message)}). Pokud soubor otevíráš lokálně přes file://, spusť ho přes GitHub Pages nebo lokální web server.</td></tr>`;
-      }
-    }
-
-    ["search", "filter-region", "filter-severity", "filter-source"].forEach((id) => {
-      document.getElementById(id).addEventListener("input", render);
-      document.getElementById(id).addEventListener("change", render);
-    });
-
-    // Skryté spuštění přihlášení: 3x klik na nadpis "DangerZone", 3x klik na tečku v patičce, nebo Ctrl+Shift+A
-    let clickCount = 0;
-    let clickTimer = null;
-    function handleSecretClick() {
-      clickCount++;
-      clearTimeout(clickTimer);
-      clickTimer = setTimeout(() => (clickCount = 0), 700);
-      if (clickCount >= 3) {
-        clickCount = 0;
-        openLoginModal();
-      }
-    }
-    document.getElementById("app-title").addEventListener("click", handleSecretClick);
-    document.getElementById("secret-dot").addEventListener("click", handleSecretClick);
-    document.addEventListener("keydown", (e) => {
-      if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === "a") {
-        e.preventDefault();
-        openLoginModal();
-      }
-    });
-
-    document.getElementById("login-cancel").addEventListener("click", closeLoginModal);
-    document.getElementById("login-form").addEventListener("submit", async (e) => {
-      e.preventDefault();
-      const user = document.getElementById("login-user").value.trim();
-      const pass = document.getElementById("login-pass").value;
-      const hash = await sha256(`${user}:${pass}`);
-      if (hash === ADMIN_HASH) {
-        isAdmin = true;
-        sessionStorage.setItem("dz_admin", "1");
-        closeLoginModal();
-        applyConfig();
-      } else {
-        document.getElementById("login-error").textContent = "Neplatné přihlašovací údaje.";
-      }
-    });
-
-    document.getElementById("admin-logout").addEventListener("click", () => {
-      isAdmin = false;
-      sessionStorage.removeItem("dz_admin");
-      applyConfig();
-    });
-
-    const toggleMap = {
-      "opt-stats": "showStats",
-      "opt-filters": "showFilters",
-      "opt-source": "showSource",
-      "opt-jmk-only": "jmkOnly",
-      "opt-highlight": "highlightHigh",
-    };
-    Object.entries(toggleMap).forEach(([id, key]) => {
-      document.getElementById(id).addEventListener("change", (e) => {
-        config[key] = e.target.checked;
-        saveConfig();
-        applyConfig();
-        render();
-      });
-    });
-
-    applyConfig();
-    init();
-  </script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="./cz_boundaries.js?v=27"></script>
+  <script src="./app.js?v=27"></script>
+  <script src="./skins.js?v=27"></script>
 </body>
 </html>

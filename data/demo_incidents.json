@@ -1,0 +1,3165 @@
+[
+  {
+    "id": "demo-inc-d1-195",
+    "incident_code": "INC-JMK-D1-195",
+    "title": "Dopravní nehoda: střet 2 vozidel a zátaras na D1 km 195",
+    "canonical_summary": "Fúzované hlášení ze 2 nezávislých zdrojů: ŘSD NDIC (DATEX II) a HZS JMK (POŽÁRY.cz). Zásah záchranných složek, blokován pravý a odstavný jízdní pruh směrem na Brno.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "JMK",
+    "municipality": "Brno",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.611,
+        49.1725
+      ],
+      "latitude": 49.1725,
+      "longitude": 16.611
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.98,
+    "source_names": [
+      "DATEX_II",
+      "POZARY_JMK"
+    ],
+    "source_url": "https://dopravniinfo.cz/",
+    "photo_url": null,
+    "metadata": {
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "DATEX_II",
+        "source_id": "datex_d1_195_01",
+        "source_url": "https://dopravniinfo.cz/",
+        "title": "Nehoda na dálnici D1 km 195 směr Praha",
+        "summary": "Omezení v pravém jízdním pruhu.",
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "D1 km 195",
+        "metadata": {}
+      },
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "pozary_d1_195_02",
+        "source_url": "https://www.pozary.cz/",
+        "title": "Zásah hasičů u dopravní nehody na dálnici D1",
+        "summary": "Provedeno protipožární opatření a zajištění místa nehody.",
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "D1 195. kilometr",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-modrice-poz",
+    "incident_code": "INC-JMK-MODRICE-01",
+    "title": "Požár výrobní technologie v průmyslovém areálu Modřice",
+    "canonical_summary": "Vyhlášen II. stupeň požárního poplachu. Na místě 8 jednotek požární ochrany. Zplodiny hoření nestoupají nad obytnou zástavbu, obyvatelům doporučeno nevětrat.",
+    "category": "požár",
+    "severity": "HIGH",
+    "region_code": "JMK",
+    "municipality": "Modřice",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.616,
+        49.1265
+      ],
+      "latitude": 49.1265,
+      "longitude": 16.616
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.92,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/",
+    "photo_url": null,
+    "metadata": {
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "pozary_modrice_01",
+        "source_url": "https://www.pozary.cz/",
+        "title": "Zásah u požáru průmyslového objektu v Modřicích",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Modřice, Brněnská ulice",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-chmu-vitr",
+    "incident_code": "INC-JMK-CHMU-WIND",
+    "title": "Výstraha ČHMÚ: Velmi silný vítr s nárazy nad 75 km/h",
+    "canonical_summary": "Výstraha SIVS platná pro okresy Brno-město, Brno-venkov, Blansko a Vyškov. Hrozí pády větví, vyvrácení stromů a komplikace v silniční dopravě.",
+    "category": "počasí",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Brno-venkov",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.7,
+        49.25
+      ],
+      "latitude": 49.25,
+      "longitude": 16.7
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.95,
+    "source_names": [
+      "CHMU_CAP"
+    ],
+    "source_url": "https://www.chmi.cz/",
+    "photo_url": null,
+    "metadata": {
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "CHMU_CAP",
+        "source_id": "chmu_cap_wind_2026",
+        "source_url": "https://www.chmi.cz/",
+        "title": "OASIS CAP 1.2 Výstraha SIVS: Velmi silný vítr (Jihomoravský kraj)",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Jihomoravský kraj (okresy Brno-město, Brno-venkov)",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-d2-014",
+    "incident_code": "INC-JMK-D2-014",
+    "title": "Překážka na dálnici D2 km 14 směr Bratislava (odpadlá pneumatika)",
+    "canonical_summary": "DATEX II hlášení: Nebezpečná překážka v levém jízdním pruhu před sjezdem Hustopeče. Dopravní policie a ŘSD údržba na místě k odstranění.",
+    "category": "doprava",
+    "severity": "LOW",
+    "region_code": "JMK",
+    "municipality": "Hustopeče",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.69,
+        49.035
+      ],
+      "latitude": 49.035,
+      "longitude": 16.69
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.9,
+    "source_names": [
+      "DATEX_II"
+    ],
+    "source_url": "https://dopravniinfo.cz/",
+    "photo_url": null,
+    "metadata": {
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "DATEX_II",
+        "source_id": "datex_d2_14_01",
+        "source_url": "https://dopravniinfo.cz/",
+        "title": "Překážka na komunikaci D2 km 14.2",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "D2 km 14",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-pol-tisnov",
+    "incident_code": "INC-JMK-POL-TISNOV",
+    "title": "Mimořádné policejní pátrání v terénu – Tišnovsko",
+    "canonical_summary": "Privacy by Design (GDPR čl. 5 a 17): Osobní údaje a podobizny se v systému neukládají. Veřejnost je pouze informována o pátrací akci Policie ČR v katastru Tišnova s odkazem na oficiální evidenci PČR.",
+    "category": "pátrání",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Tišnov",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.425,
+        49.349
+      ],
+      "latitude": 49.349,
+      "longitude": 16.425
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.88,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/",
+    "photo_url": null,
+    "metadata": {
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "tydenik_tisnov_01",
+        "source_url": "https://tydenikpolicie.cz/",
+        "title": "Rozsáhlá pátrací akce policistů v lesním terénu na Tišnovsku",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Tišnov, okres Brno-venkov",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-d52-008",
+    "incident_code": "INC-JMK-D52-008",
+    "title": "Kolona 3 km na komunikaci D52 km 8 směr Mikulov",
+    "canonical_summary": "Zpomalení provozu z důvodu opravy povrchu vozovky u Rajhradu. Zdržení cca 15 minut.",
+    "category": "doprava",
+    "severity": "LOW",
+    "region_code": "JMK",
+    "municipality": "Rajhrad",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.595,
+        49.085
+      ],
+      "latitude": 49.085,
+      "longitude": 16.595
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.9,
+    "source_names": [
+      "DATEX_II"
+    ],
+    "source_url": "https://dopravniinfo.cz/",
+    "photo_url": null,
+    "metadata": {
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "DATEX_II",
+        "source_id": "datex_d52_8_01",
+        "source_url": "https://dopravniinfo.cz/",
+        "title": "Práce na silnici a tvořící se kolona na D52 km 8",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "D52 km 8",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-pcr-pohres-01",
+    "incident_code": "INC-JMK-PCR-POH-01",
+    "title": "Pohřešovaná osoba v ohrožení (Senior) – Brno-Bystrc (okolí přehrady)",
+    "canonical_summary": "Aktivní relace v evidenci pohřešovaných osob Policie ČR. Fotografie a popis osoby jsou načteny z aktivní relace PČR a v souladu s GDPR čl. 17 (Právo na výmaz) budou okamžitě a nevratně vymazány ihned po vypátrání osoby nebo odvolání pátrání. Oficiální evidence: https://policie.gov.cz/patrani-osoby/",
+    "category": "pohřešovaní",
+    "severity": "HIGH",
+    "region_code": "JMK",
+    "municipality": "Brno",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.5175,
+        49.2285
+      ],
+      "latitude": 49.2285,
+      "longitude": 16.5175
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.99,
+    "source_names": [
+      "PCR_PATRANI"
+    ],
+    "source_url": "https://policie.gov.cz/patrani-osoby/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "JMK",
+      "auto_delete_on_revoke": true,
+      "privacy_by_design_applied": true,
+      "portrait_type": "senior_male",
+      "person_name": "Jan K. (ročník 1951, 75 let)",
+      "person_description": "Zdánlivé stáří 74–76 let, výška 174 cm, hubená postava, šedé vlasy, dioptrické brýle. Oblečen do tmavě zelené turistické bundy a šedých kalhot.",
+      "person_warning": "Senior v ohrožení života (orientační potíže, nutná medikace). Naposledy spatřen u přístaviště Brněnské přehrady.",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "PCR_PATRANI",
+        "source_id": "pcr_patrani_bystrc_01",
+        "source_url": "https://policie.gov.cz/patrani-osoby/",
+        "title": "Pátrání po pohřešované osobě v ohrožení – Brno-Bystrc",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Brno-Bystrc",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-pcr-hled-02",
+    "incident_code": "INC-JMK-PCR-HLED-02",
+    "title": "Dítě v ohrožení / Pohřešovaná mladistvá osoba – Znojmo",
+    "canonical_summary": "Vyhlášeno pátrání v rámci Národního koordinačního mechanismu pátrání po pohřešovaných dětech (NKM). Fotografie a popis osoby podléhají režimu GDPR čl. 17: okamžitý výmaz ihned po odvolání pátrací relace PČR. Oficiální evidence: https://policie.gov.cz/patrani-osoby/",
+    "category": "pohřešovaní",
+    "severity": "HIGH",
+    "region_code": "JMK",
+    "municipality": "Znojmo",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.0488,
+        48.8555
+      ],
+      "latitude": 48.8555,
+      "longitude": 16.0488
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.99,
+    "source_names": [
+      "PCR_PATRANI"
+    ],
+    "source_url": "https://policie.gov.cz/patrani-osoby/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "JMK",
+      "auto_delete_on_revoke": true,
+      "privacy_by_design_applied": true,
+      "portrait_type": "youth_female",
+      "person_name": "Tereza M. (ročník 2013, 13 let)",
+      "person_description": "Zdánlivé stáří 13–14 let, výška 158 cm, štíhlá postava, delší hnědé vlasy. Na sobě měla modrou mikinu s kapucí, džíny a bílý batoh.",
+      "person_warning": "Dítě v ohrožení (NKM). Naposledy spatřena v blízkosti vlakového nádraží Znojmo.",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "PCR_PATRANI",
+        "source_id": "pcr_patrani_znojmo_02",
+        "source_url": "https://policie.gov.cz/patrani-osoby/",
+        "title": "Mimořádné pátrání – Dítě v ohrožení (okres Znojmo)",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Znojmo",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-krim-brno-01",
+    "incident_code": "INC-JMK-KRIM-BRNO-01",
+    "title": "Ozbrojené přepadení provozovny a uzávěra ulice – Brno-střed",
+    "canonical_summary": "Zásah hlídek Policie ČR a Městské policie Brno po hlášeném přepadení provozovny v centru města. Oblast v okolí ulice Koliště je dočasně uzavřena, probíhá zajišťování stop a pátrání po pachateli.",
+    "category": "kriminalita",
+    "severity": "HIGH",
+    "region_code": "JMK",
+    "municipality": "Brno",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.6152,
+        49.1988
+      ],
+      "latitude": 49.1988,
+      "longitude": 16.6152
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.96,
+    "source_names": [
+      "POLICIE_CR",
+      "MP_BRNO"
+    ],
+    "source_url": "https://tydenikpolicie.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "JMK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POLICIE_CR",
+        "source_id": "pcr_krim_brno_01",
+        "source_url": "https://tydenikpolicie.cz/",
+        "title": "Policisté zasahují u přepadení v centru Brna",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Brno-střed, Koliště",
+        "metadata": {}
+      },
+      {
+        "source_name": "MP_BRNO",
+        "source_id": "mpb_krim_brno_02",
+        "source_url": "https://www.mpb.cz/cs/media/tiskove-zpravy/",
+        "title": "Součinnost hlídek MP Brno při uzávěře ulice Koliště",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Brno, Koliště",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-pha-krim-01",
+    "incident_code": "INC-PHA-KRIM-01",
+    "title": "Zásah prvosledových hlídek PČR u incidentu na Václavském náměstí – Praha",
+    "canonical_summary": "Fúzované hlášení PČR a MP Praha: Dočasné omezení průchodu ve střední části Václavského náměstí z důvodu zadržení nebezpečného pachatele majetkové a násilné trestné činnosti.",
+    "category": "kriminalita",
+    "severity": "HIGH",
+    "region_code": "PHA",
+    "municipality": "Praha",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.4267,
+        50.0813
+      ],
+      "latitude": 50.0813,
+      "longitude": 14.4267
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.97,
+    "source_names": [
+      "POLICIE_CR"
+    ],
+    "source_url": "https://tydenikpolicie.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "PHA",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POLICIE_CR",
+        "source_id": "pcr_pha_vaclav_01",
+        "source_url": "https://tydenikpolicie.cz/",
+        "title": "Zásah prvosledových hlídek v centru Prahy",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Praha 1, Václavské náměstí",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-stc-nehoda-01",
+    "incident_code": "INC-STC-KLADNO-01",
+    "title": "Vážná dopravní nehoda autobusu a osobního vozu – Kladno",
+    "canonical_summary": "Zásah složek IZS Středočeského kraje na příjezdu do Kladna. Komunikace uzavřena, zřízena objízdná trasa.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "STC",
+    "municipality": "Kladno",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.1028,
+        50.1473
+      ],
+      "latitude": 50.1473,
+      "longitude": 14.1028
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.95,
+    "source_names": [
+      "DATEX_II"
+    ],
+    "source_url": "https://dopravniinfo.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "STC",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "DATEX_II",
+        "source_id": "datex_stc_kladno_01",
+        "source_url": "https://dopravniinfo.cz/",
+        "title": "Dopravní nehoda se zraněním u Kladna",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Kladno",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-jhc-pozar-01",
+    "incident_code": "INC-JHC-CB-POZ-01",
+    "title": "Požár skladovací haly v průmyslové zóně – České Budějovice",
+    "canonical_summary": "HZS Jihočeského kraje zasahuje u požáru střechy skladu v Českých Budějovicích. Nasazena výšková technika, bez zranění osob.",
+    "category": "požár",
+    "severity": "MEDIUM",
+    "region_code": "JHC",
+    "municipality": "České Budějovice",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.4743,
+        48.9745
+      ],
+      "latitude": 48.9745,
+      "longitude": 14.4743
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.92,
+    "source_names": [
+      "POZARY_CR"
+    ],
+    "source_url": "https://www.pozary.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "JHC",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POZARY_CR",
+        "source_id": "pozary_jhc_cb_01",
+        "source_url": "https://www.pozary.cz/",
+        "title": "Požár skladovacího objektu v Českých Budějovicích",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "České Budějovice",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-plk-pohres-01",
+    "incident_code": "INC-PLK-PCR-POH-01",
+    "title": "Pohřešovaná osoba v ohrožení (Dítě) – Plzeň-Bory",
+    "canonical_summary": "Aktivní relace v evidenci pohřešovaných osob Policie ČR v Plzeňském kraji. Fotografie a popis z aktivní relace PČR podléhají režimu GDPR čl. 17: okamžitý výmaz po odvolání pátrání.",
+    "category": "pohřešovaní",
+    "severity": "HIGH",
+    "region_code": "PLK",
+    "municipality": "Plzeň",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        13.368,
+        49.7285
+      ],
+      "latitude": 49.7285,
+      "longitude": 13.368
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.99,
+    "source_names": [
+      "PCR_PATRANI"
+    ],
+    "source_url": "https://policie.gov.cz/patrani-osoby/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "PLK",
+      "auto_delete_on_revoke": true,
+      "privacy_by_design_applied": true,
+      "portrait_type": "child_male",
+      "person_name": "Jakub N. (ročník 2016, 10 let)",
+      "person_description": "Zdánlivé stáří 9–10 let, výška 142 cm, krátké světle hnědé vlasy. Oblečen do červeno-černé sportovní bundy, tmavých kalhot a modrých tenisek.",
+      "person_warning": "Dítě v ohrožení. Nevrátil se ze zájmového kroužku v městské části Plzeň-Bory.",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "PCR_PATRANI",
+        "source_id": "pcr_patrani_plzen_01",
+        "source_url": "https://policie.gov.cz/patrani-osoby/",
+        "title": "Pátrání po dítěti v ohrožení – Plzeň",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Plzeň",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-kvk-chmu-01",
+    "incident_code": "INC-KVK-CHMU-01",
+    "title": "Výstraha ČHMÚ: Silné bouřky a přívalové srážky – Karlovy Vary",
+    "canonical_summary": "Výstraha SIVS ČHMÚ pro Karlovarský kraj: Očekávají se lokální přívalové srážky s úhrny kolem 40 mm a nárazy větru v oblasti Krušných hor a Karlových Varů.",
+    "category": "počasí",
+    "severity": "MEDIUM",
+    "region_code": "KVK",
+    "municipality": "Karlovy Vary",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        12.8712,
+        50.2325
+      ],
+      "latitude": 50.2325,
+      "longitude": 12.8712
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.94,
+    "source_names": [
+      "CHMU_CAP"
+    ],
+    "source_url": "https://www.chmi.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "KVK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "CHMU_CAP",
+        "source_id": "chmu_kvk_storm_01",
+        "source_url": "https://www.chmi.cz/",
+        "title": "OASIS CAP 1.2 Výstraha SIVS: Silné bouřky (Karlovarský kraj)",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Karlovy Vary",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-ulk-pozar-01",
+    "incident_code": "INC-ULK-USTI-01",
+    "title": "Požár průmyslového objektu a měření koncentrací v ovzduší – Ústí nad Labem",
+    "canonical_summary": "Zásah chemické laboratoře HZS Ústeckého kraje u požáru v průmyslovém areálu. Naměřené hodnoty škodlivin nepřekračují hygienické limity.",
+    "category": "požár",
+    "severity": "HIGH",
+    "region_code": "ULK",
+    "municipality": "Ústí nad Labem",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.0323,
+        50.6607
+      ],
+      "latitude": 50.6607,
+      "longitude": 14.0323
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.96,
+    "source_names": [
+      "POZARY_CR"
+    ],
+    "source_url": "https://www.pozary.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "ULK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POZARY_CR",
+        "source_id": "pozary_ulk_usti_01",
+        "source_url": "https://www.pozary.cz/",
+        "title": "Požár v průmyslové zóně Ústí nad Labem",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Ústí nad Labem",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-lbk-nehoda-01",
+    "incident_code": "INC-LBK-LIBEREC-01",
+    "title": "Hromadná nehoda 3 vozidel na průtahu I/35 – Liberec",
+    "canonical_summary": "DATEX II + HZS LBK: Nehoda v blízkosti tunelu v Liberci na tahu I/35 směr Turnov. Provoz sveden do jednoho jízdního pruhu.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "LBK",
+    "municipality": "Liberec",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        15.0543,
+        50.7663
+      ],
+      "latitude": 50.7663,
+      "longitude": 15.0543
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.93,
+    "source_names": [
+      "DATEX_II"
+    ],
+    "source_url": "https://dopravniinfo.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "LBK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "DATEX_II",
+        "source_id": "datex_lbk_i35_01",
+        "source_url": "https://dopravniinfo.cz/",
+        "title": "Dopravní nehoda na komunikaci I/35 Liberec",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Liberec",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-hkk-krim-01",
+    "incident_code": "INC-HKK-HK-01",
+    "title": "Pátrací akce PČR po nebezpečném pachateli – Hradec Králové",
+    "canonical_summary": "Policisté v Hradci Králové prověřují pohyb hledané osoby v okolí hlavního nádraží. Nasazena kynologická služba PČR.",
+    "category": "kriminalita",
+    "severity": "MEDIUM",
+    "region_code": "HKK",
+    "municipality": "Hradec Králové",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        15.8328,
+        50.2092
+      ],
+      "latitude": 50.2092,
+      "longitude": 15.8328
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.89,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "HKK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "tydenik_hkk_01",
+        "source_url": "https://tydenikpolicie.cz/",
+        "title": "Pátrací akce policistů v Hradci Králové",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Hradec Králové",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-pak-nehoda-01",
+    "incident_code": "INC-PAK-PCE-01",
+    "title": "Střet vozidla na železničním přejezdu a omezení dopravy – Pardubice",
+    "canonical_summary": "Zásah jednotek HZS Správy železnic a HZS PAK u mimořádné události na okraji Pardubic. Provoz na silnici I/37 dočasně řízen kyvadlově.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "PAK",
+    "municipality": "Pardubice",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        15.7812,
+        50.0343
+      ],
+      "latitude": 50.0343,
+      "longitude": 15.7812
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.95,
+    "source_names": [
+      "POZARY_CR"
+    ],
+    "source_url": "https://www.pozary.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "PAK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POZARY_CR",
+        "source_id": "pozary_pak_pce_01",
+        "source_url": "https://www.pozary.cz/",
+        "title": "Zásah hasičů u střetu na přejezdu u Pardubic",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Pardubice",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-vys-nehoda-01",
+    "incident_code": "INC-VYS-JIHLAVA-01",
+    "title": "Havárie kamionu a tvořící se kolona na přivaděči k D1 – Jihlava",
+    "canonical_summary": "ŘSD NDIC: Havárie nákladního vozidla na silnici I/38 u exitu 112 dálnice D1 (Jihlava). Probíhá vyprošťování těžkou technikou.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "VYS",
+    "municipality": "Jihlava",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        15.5912,
+        49.3961
+      ],
+      "latitude": 49.3961,
+      "longitude": 15.5912
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.92,
+    "source_names": [
+      "DATEX_II"
+    ],
+    "source_url": "https://dopravniinfo.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "VYS",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "DATEX_II",
+        "source_id": "datex_vys_jihlava_01",
+        "source_url": "https://dopravniinfo.cz/",
+        "title": "Nehoda nákladního vozidla u Jihlavy (I/38 x D1)",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Jihlava",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-olk-pocasi-01",
+    "incident_code": "INC-OLK-OLOMOUC-01",
+    "title": "Výstraha ČHMÚ: Povodňová bdělost (1. SPA na řece Moravě) – Olomouc",
+    "canonical_summary": "V důsledku vydatných srážek v Jeseníkách došlo k vzestupu hladiny řeky Moravy v profilu Olomouc na úroveň 1. stupně povodňové aktivity.",
+    "category": "počasí",
+    "severity": "MEDIUM",
+    "region_code": "OLK",
+    "municipality": "Olomouc",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        17.2509,
+        49.5938
+      ],
+      "latitude": 49.5938,
+      "longitude": 17.2509
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.95,
+    "source_names": [
+      "CHMU_CAP"
+    ],
+    "source_url": "https://www.chmi.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "OLK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "CHMU_CAP",
+        "source_id": "chmu_olk_flood_01",
+        "source_url": "https://www.chmi.cz/",
+        "title": "OASIS CAP 1.2 Hydrologická výstraha (Olomoucký kraj)",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Olomouc",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-zlk-pozar-01",
+    "incident_code": "INC-ZLK-ZLIN-01",
+    "title": "Požár lesního porostu v obtížně přístupném terénu – Zlín",
+    "canonical_summary": "Pět jednotek HZS Zlínského kraje likviduje požár lesního porostu nad Zlínem. Zřízeno čerpací stanoviště vody.",
+    "category": "požár",
+    "severity": "MEDIUM",
+    "region_code": "ZLK",
+    "municipality": "Zlín",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        17.6628,
+        49.2244
+      ],
+      "latitude": 49.2244,
+      "longitude": 17.6628
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.91,
+    "source_names": [
+      "POZARY_CR"
+    ],
+    "source_url": "https://www.pozary.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "ZLK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POZARY_CR",
+        "source_id": "pozary_zlk_zlin_01",
+        "source_url": "https://www.pozary.cz/",
+        "title": "Zásah hasičů u lesního požáru u Zlína",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Zlín",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-msk-krim-01",
+    "incident_code": "INC-MSK-OSTRAVA-01",
+    "title": "Mimořádné bezpečnostní opatření PČR a uzavírka – Ostrava-Poruba",
+    "canonical_summary": "Krajské ředitelství policie Moravskoslezského kraje provádí bezpečnostní zásah v Ostravě-Porubě. Na místě pyrotechnická služba PČR a hlídky MP Ostrava.",
+    "category": "kriminalita",
+    "severity": "HIGH",
+    "region_code": "MSK",
+    "municipality": "Ostrava",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        18.2625,
+        49.8209
+      ],
+      "latitude": 49.8209,
+      "longitude": 18.2625
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.97,
+    "source_names": [
+      "POLICIE_CR"
+    ],
+    "source_url": "https://tydenikpolicie.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "MSK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POLICIE_CR",
+        "source_id": "pcr_msk_ostrava_01",
+        "source_url": "https://tydenikpolicie.cz/",
+        "title": "Bezpečnostní opatření PČR a pyrotechniků v Ostravě",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Ostrava",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-jmk-hod-01",
+    "incident_code": "INC-JMK-HOD-01",
+    "title": "Únik nebezpečné látky a zásah chemické jednotky HZS – Hodonín",
+    "canonical_summary": "Jednotky HZS JMK likvidují únik provozních kapalin a plynu v průmyslové zóně Hodonín.",
+    "category": "požár",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Hodonín",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        17.1324,
+        48.8489
+      ],
+      "latitude": 48.8489,
+      "longitude": 17.1324
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.94,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "JMK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "src_demo-inc-jmk-hod-01",
+        "source_url": "https://www.pozary.cz/",
+        "title": "Únik nebezpečné látky a zásah chemické jednotky HZS – Hodonín",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Hodonín",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-jmk-bre-01",
+    "incident_code": "INC-JMK-BRE-01",
+    "title": "Zadržení převaděče a kontrola vozidel PČR u hraničního přechodu – Břeclav",
+    "canonical_summary": "Cizinecká policie a hlídky PČR provádějí zvýšený dohled na příjezdu do Břeclavi.",
+    "category": "kriminalita",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Břeclav",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.8822,
+        48.7589
+      ],
+      "latitude": 48.7589,
+      "longitude": 16.8822
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.91,
+    "source_names": [
+      "POLICIE_CR"
+    ],
+    "source_url": "https://tydenikpolicie.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "JMK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POLICIE_CR",
+        "source_id": "src_demo-inc-jmk-bre-01",
+        "source_url": "https://tydenikpolicie.cz/",
+        "title": "Zadržení převaděče a kontrola vozidel PČR u hraničního přechodu – Břeclav",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Břeclav",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-pha-neh-02",
+    "incident_code": "INC-PHA-JS-02",
+    "title": "Řetězová nehoda 4 vozidel na Jižní spojce směr Barrandovský most – Praha 4",
+    "canonical_summary": "Fúzované hlášení TSK Praha a ŘSD NDIC: blokovány dva jízdní pruhy, kolona 5 km.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "PHA",
+    "municipality": "Praha",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.462,
+        50.0445
+      ],
+      "latitude": 50.0445,
+      "longitude": 14.462
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 3,
+    "confidence_score": 0.98,
+    "source_names": [
+      "DATEX_II"
+    ],
+    "source_url": "https://dopravniinfo.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "PHA",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "DATEX_II",
+        "source_id": "src_demo-inc-pha-neh-02",
+        "source_url": "https://dopravniinfo.cz/",
+        "title": "Řetězová nehoda 4 vozidel na Jižní spojce směr Barrandovský most – Praha 4",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Praha",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-pha-poz-03",
+    "incident_code": "INC-PHA-KARLIN-03",
+    "title": "Požár střechy administrativní budovy a evakuace osob – Praha 8 (Karlín)",
+    "canonical_summary": "HZS hl. m. Prahy zasahuje s výškovou technikou u požáru vzduchotechniky v Karlíně.",
+    "category": "požár",
+    "severity": "MEDIUM",
+    "region_code": "PHA",
+    "municipality": "Praha",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.4515,
+        50.0922
+      ],
+      "latitude": 50.0922,
+      "longitude": 14.4515
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.95,
+    "source_names": [
+      "POZARY_CR"
+    ],
+    "source_url": "https://www.pozary.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "PHA",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POZARY_CR",
+        "source_id": "src_demo-inc-pha-poz-03",
+        "source_url": "https://www.pozary.cz/",
+        "title": "Požár střechy administrativní budovy a evakuace osob – Praha 8 (Karlín)",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Praha",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-pha-poh-04",
+    "incident_code": "INC-PHA-PCR-POH-04",
+    "title": "Pohřešovaná osoba v ohrožení (Senior, 78 let) – Praha 5 (Smíchov)",
+    "canonical_summary": "Aktivní relace PČR v Praze: Senior odešel ze zdravotnického zařízení. Režim GDPR čl. 17.",
+    "category": "pohřešovaní",
+    "severity": "HIGH",
+    "region_code": "PHA",
+    "municipality": "Praha",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.403,
+        50.071
+      ],
+      "latitude": 50.071,
+      "longitude": 14.403
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.99,
+    "source_names": [
+      "PCR_PATRANI"
+    ],
+    "source_url": "https://policie.gov.cz/patrani-osoby/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "PHA",
+      "auto_delete_on_revoke": true,
+      "privacy_by_design_applied": true,
+      "portrait_type": "senior_male",
+      "person_name": "Karel V. (ročník 1948, 78 let)",
+      "person_description": "Výška 172 cm, šedé vlasy, dioptrické brýle, modrá bunda. Vyžaduje pravidelné podávání léků.",
+      "person_warning": "Senior v ohrožení života – naposledy spatřen u stanice Anděl (Praha 5).",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "PCR_PATRANI",
+        "source_id": "src_demo-inc-pha-poh-04",
+        "source_url": "https://policie.gov.cz/patrani-osoby/",
+        "title": "Pohřešovaná osoba v ohrožení (Senior, 78 let) – Praha 5 (Smíchov)",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Praha",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-pha-let-05",
+    "incident_code": "INC-PHA-D7-05",
+    "title": "Omezení provozu a zásah složek IZS u terminálu Letiště Václava Havla – Praha 6",
+    "canonical_summary": "Krátkodobá dopravní uzavírka příjezdového okruhu k letišti Ruzyně.",
+    "category": "nehoda",
+    "severity": "LOW",
+    "region_code": "PHA",
+    "municipality": "Praha",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.2632,
+        50.1008
+      ],
+      "latitude": 50.1008,
+      "longitude": 14.2632
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.9,
+    "source_names": [
+      "DATEX_II"
+    ],
+    "source_url": "https://dopravniinfo.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "PHA",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "DATEX_II",
+        "source_id": "src_demo-inc-pha-let-05",
+        "source_url": "https://dopravniinfo.cz/",
+        "title": "Omezení provozu a zásah složek IZS u terminálu Letiště Václava Havla – Praha 6",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Praha",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-stc-mb-02",
+    "incident_code": "INC-STC-MB-02",
+    "title": "Vážná nehoda kamionu a osobního vozu na dálnici D10 km 44 – Mladá Boleslav",
+    "canonical_summary": "Uzavřen pravý jízdní pruh dálnice D10 u Mladé Boleslavi směr Turnov.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "STC",
+    "municipality": "Mladá Boleslav",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.9032,
+        50.4113
+      ],
+      "latitude": 50.4113,
+      "longitude": 14.9032
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.97,
+    "source_names": [
+      "DATEX_II"
+    ],
+    "source_url": "https://dopravniinfo.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "STC",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "DATEX_II",
+        "source_id": "src_demo-inc-stc-mb-02",
+        "source_url": "https://dopravniinfo.cz/",
+        "title": "Vážná nehoda kamionu a osobního vozu na dálnici D10 km 44 – Mladá Boleslav",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Mladá Boleslav",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-stc-kol-03",
+    "incident_code": "INC-STC-KOLIN-03",
+    "title": "Požár lakovny v průmyslovém areálu – Kolín",
+    "canonical_summary": "Vyhlášen II. stupeň požárního poplachu u Kolína, na místě zasahuje 7 jednotek HZS.",
+    "category": "požár",
+    "severity": "HIGH",
+    "region_code": "STC",
+    "municipality": "Kolín",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        15.2006,
+        50.0281
+      ],
+      "latitude": 50.0281,
+      "longitude": 15.2006
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.96,
+    "source_names": [
+      "POZARY_CR"
+    ],
+    "source_url": "https://www.pozary.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "STC",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POZARY_CR",
+        "source_id": "src_demo-inc-stc-kol-03",
+        "source_url": "https://www.pozary.cz/",
+        "title": "Požár lakovny v průmyslovém areálu – Kolín",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Kolín",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-stc-pri-04",
+    "incident_code": "INC-STC-PRIBRAM-04",
+    "title": "Pátrací akce PČR a nasazení vrtulníku u Příbrami",
+    "canonical_summary": "Policisté s podporou letecké služby propátrávají lesní masiv u Příbrami.",
+    "category": "kriminalita",
+    "severity": "MEDIUM",
+    "region_code": "STC",
+    "municipality": "Příbram",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.0104,
+        49.6899
+      ],
+      "latitude": 49.6899,
+      "longitude": 14.0104
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.91,
+    "source_names": [
+      "POLICIE_CR"
+    ],
+    "source_url": "https://tydenikpolicie.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "STC",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POLICIE_CR",
+        "source_id": "src_demo-inc-stc-pri-04",
+        "source_url": "https://tydenikpolicie.cz/",
+        "title": "Pátrací akce PČR a nasazení vrtulníku u Příbrami",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Příbram",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-stc-ben-05",
+    "incident_code": "INC-STC-D1-029",
+    "title": "Převrácený přívěs a kolona 4 km na D1 km 29 – Hvězdonice / Benešov",
+    "canonical_summary": "Komplikace v dopravě na dálnici D1 ve směru na Brno.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "STC",
+    "municipality": "Benešov",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.6869,
+        49.7819
+      ],
+      "latitude": 49.7819,
+      "longitude": 14.6869
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.94,
+    "source_names": [
+      "DATEX_II"
+    ],
+    "source_url": "https://dopravniinfo.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "STC",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "DATEX_II",
+        "source_id": "src_demo-inc-stc-ben-05",
+        "source_url": "https://dopravniinfo.cz/",
+        "title": "Převrácený přívěs a kolona 4 km na D1 km 29 – Hvězdonice / Benešov",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Benešov",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-jhc-tab-02",
+    "incident_code": "INC-JHC-TABOR-02",
+    "title": "Střet tří vozidel na dálnici D3 km 79 – Tábor",
+    "canonical_summary": "Zásah složek IZS Jihočeského kraje na dálnici D3 u Tábora, provoz sveden do jednoho pruhu.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "JHC",
+    "municipality": "Tábor",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.6578,
+        49.4144
+      ],
+      "latitude": 49.4144,
+      "longitude": 14.6578
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.96,
+    "source_names": [
+      "DATEX_II"
+    ],
+    "source_url": "https://dopravniinfo.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "JHC",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "DATEX_II",
+        "source_id": "src_demo-inc-jhc-tab-02",
+        "source_url": "https://dopravniinfo.cz/",
+        "title": "Střet tří vozidel na dálnici D3 km 79 – Tábor",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Tábor",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-jhc-pis-03",
+    "incident_code": "INC-JHC-PISEK-03",
+    "title": "Dopravně-bezpečnostní akce PČR a zadržení ujíždějícího vozidla – Písek",
+    "canonical_summary": "Hlídky PČR zastavily nebezpečně ujíždějící vozidlo na tahu I/20 u Písku.",
+    "category": "kriminalita",
+    "severity": "MEDIUM",
+    "region_code": "JHC",
+    "municipality": "Písek",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.1475,
+        49.3088
+      ],
+      "latitude": 49.3088,
+      "longitude": 14.1475
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.9,
+    "source_names": [
+      "POLICIE_CR"
+    ],
+    "source_url": "https://tydenikpolicie.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "JHC",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POLICIE_CR",
+        "source_id": "src_demo-inc-jhc-pis-03",
+        "source_url": "https://tydenikpolicie.cz/",
+        "title": "Dopravně-bezpečnostní akce PČR a zadržení ujíždějícího vozidla – Písek",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Písek",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-jhc-ck-04",
+    "incident_code": "INC-JHC-CK-04",
+    "title": "Výstraha ČHMÚ: Silný nárazový vítr a riziko pádu stromů – Šumava / Český Krumlov",
+    "canonical_summary": "Výstraha SIVS platná pro okresy Český Krumlov a Prachatice.",
+    "category": "počasí",
+    "severity": "MEDIUM",
+    "region_code": "JHC",
+    "municipality": "Český Krumlov",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.3152,
+        48.8109
+      ],
+      "latitude": 48.8109,
+      "longitude": 14.3152
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.94,
+    "source_names": [
+      "CHMU_CAP"
+    ],
+    "source_url": "https://www.chmi.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "JHC",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "CHMU_CAP",
+        "source_id": "src_demo-inc-jhc-ck-04",
+        "source_url": "https://www.chmi.cz/",
+        "title": "Výstraha ČHMÚ: Silný nárazový vítr a riziko pádu stromů – Šumava / Český Krumlov",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Český Krumlov",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-plk-d5-02",
+    "incident_code": "INC-PLK-D5-118",
+    "title": "Havárie kamionu na dálnici D5 km 118 směr Rozvadov – Tachov",
+    "canonical_summary": "Blokován jízdní pás dálnice D5 u Benešovic (okres Tachov), zasahují hasiči a PČR.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "PLK",
+    "municipality": "Tachov",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        12.6337,
+        49.7953
+      ],
+      "latitude": 49.7953,
+      "longitude": 12.6337
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.97,
+    "source_names": [
+      "DATEX_II"
+    ],
+    "source_url": "https://dopravniinfo.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "PLK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "DATEX_II",
+        "source_id": "src_demo-inc-plk-d5-02",
+        "source_url": "https://dopravniinfo.cz/",
+        "title": "Havárie kamionu na dálnici D5 km 118 směr Rozvadov – Tachov",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Tachov",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-plk-kla-03",
+    "incident_code": "INC-PLK-KLATOVY-03",
+    "title": "Požár zemědělského objektu a techniky – Klatovy",
+    "canonical_summary": "Čtyři jednotky HZS Plzeňského kraje zasahují u požáru stodoly na Klatovsku.",
+    "category": "požár",
+    "severity": "MEDIUM",
+    "region_code": "PLK",
+    "municipality": "Klatovy",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        13.295,
+        49.3955
+      ],
+      "latitude": 49.3955,
+      "longitude": 13.295
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.92,
+    "source_names": [
+      "POZARY_CR"
+    ],
+    "source_url": "https://www.pozary.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "PLK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POZARY_CR",
+        "source_id": "src_demo-inc-plk-kla-03",
+        "source_url": "https://www.pozary.cz/",
+        "title": "Požár zemědělského objektu a techniky – Klatovy",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Klatovy",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-plk-dom-04",
+    "incident_code": "INC-PLK-DOMAZLICE-04",
+    "title": "Zvýšený dohled PČR v příhraniční oblasti – Domažlice / Folmava",
+    "canonical_summary": "Společné hlídky české a německé policie v příhraničním úseku Domažlicka.",
+    "category": "kriminalita",
+    "severity": "MEDIUM",
+    "region_code": "PLK",
+    "municipality": "Domažlice",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        12.9298,
+        49.4406
+      ],
+      "latitude": 49.4406,
+      "longitude": 12.9298
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.89,
+    "source_names": [
+      "POLICIE_CR"
+    ],
+    "source_url": "https://tydenikpolicie.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "PLK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POLICIE_CR",
+        "source_id": "src_demo-inc-plk-dom-04",
+        "source_url": "https://tydenikpolicie.cz/",
+        "title": "Zvýšený dohled PČR v příhraniční oblasti – Domažlice / Folmava",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Domažlice",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-kvk-cheb-02",
+    "incident_code": "INC-KVK-CHEB-02",
+    "title": "Vážná dopravní nehoda na rychlostní silnici D6 / I/6 – Cheb",
+    "canonical_summary": "Uzavírka hlavního tahu u Chebu z důvodu střetu osobního a nákladního vozidla.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "KVK",
+    "municipality": "Cheb",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        12.3739,
+        50.0796
+      ],
+      "latitude": 50.0796,
+      "longitude": 12.3739
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.96,
+    "source_names": [
+      "DATEX_II"
+    ],
+    "source_url": "https://dopravniinfo.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "KVK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "DATEX_II",
+        "source_id": "src_demo-inc-kvk-cheb-02",
+        "source_url": "https://dopravniinfo.cz/",
+        "title": "Vážná dopravní nehoda na rychlostní silnici D6 / I/6 – Cheb",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Cheb",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-kvk-sok-03",
+    "incident_code": "INC-KVK-SOKOLOV-03",
+    "title": "Požár průmyslového dopravníku v areálu – Sokolov",
+    "canonical_summary": "Jednotky HZS Karlovarského kraje a podnikových hasičů likvidují zahoření technologie.",
+    "category": "požár",
+    "severity": "MEDIUM",
+    "region_code": "KVK",
+    "municipality": "Sokolov",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        12.6402,
+        50.1813
+      ],
+      "latitude": 50.1813,
+      "longitude": 12.6402
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.94,
+    "source_names": [
+      "POZARY_CR"
+    ],
+    "source_url": "https://www.pozary.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "KVK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POZARY_CR",
+        "source_id": "src_demo-inc-kvk-sok-03",
+        "source_url": "https://www.pozary.cz/",
+        "title": "Požár průmyslového dopravníku v areálu – Sokolov",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Sokolov",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-kvk-ml-04",
+    "incident_code": "INC-KVK-ML-04",
+    "title": "Pátrání PČR po odcizeném vozidle a kontrola komunikací – Mariánské Lázně",
+    "canonical_summary": "Policisté provádějí kontroly na výjezdech z Mariánských Lázní.",
+    "category": "kriminalita",
+    "severity": "LOW",
+    "region_code": "KVK",
+    "municipality": "Mariánské Lázně",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        12.7012,
+        49.9646
+      ],
+      "latitude": 49.9646,
+      "longitude": 12.7012
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.88,
+    "source_names": [
+      "POLICIE_CR"
+    ],
+    "source_url": "https://tydenikpolicie.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "KVK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POLICIE_CR",
+        "source_id": "src_demo-inc-kvk-ml-04",
+        "source_url": "https://tydenikpolicie.cz/",
+        "title": "Pátrání PČR po odcizeném vozidle a kontrola komunikací – Mariánské Lázně",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Mariánské Lázně",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-ulk-most-02",
+    "incident_code": "INC-ULK-MOST-02",
+    "title": "Mimořádná událost v chemickém areálu a zásah HZS – Most / Litvínov",
+    "canonical_summary": "Preventivní nasazení jednotek HZS u technologické závady v Záluží u Mostu.",
+    "category": "požár",
+    "severity": "HIGH",
+    "region_code": "ULK",
+    "municipality": "Most",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        13.6362,
+        50.503
+      ],
+      "latitude": 50.503,
+      "longitude": 13.6362
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.97,
+    "source_names": [
+      "POZARY_CR"
+    ],
+    "source_url": "https://www.pozary.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "ULK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POZARY_CR",
+        "source_id": "src_demo-inc-ulk-most-02",
+        "source_url": "https://www.pozary.cz/",
+        "title": "Mimořádná událost v chemickém areálu a zásah HZS – Most / Litvínov",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Most",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-ulk-dec-03",
+    "incident_code": "INC-ULK-DECIN-03",
+    "title": "Výstraha ČHMÚ: Silný vítr a omezení plavby na Labi – Děčín",
+    "canonical_summary": "Meteorologická výstraha pro okres Děčín a oblast Českosaského Švýcarska.",
+    "category": "počasí",
+    "severity": "MEDIUM",
+    "region_code": "ULK",
+    "municipality": "Děčín",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.2148,
+        50.7821
+      ],
+      "latitude": 50.7821,
+      "longitude": 14.2148
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.93,
+    "source_names": [
+      "CHMU_CAP"
+    ],
+    "source_url": "https://www.chmi.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "ULK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "CHMU_CAP",
+        "source_id": "src_demo-inc-ulk-dec-03",
+        "source_url": "https://www.chmi.cz/",
+        "title": "Výstraha ČHMÚ: Silný vítr a omezení plavby na Labi – Děčín",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Děčín",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-ulk-chom-04",
+    "incident_code": "INC-ULK-CHOMUTOV-04",
+    "title": "Dopravní nehoda a omezení na silnici I/13 – Chomutov / Klášterec",
+    "canonical_summary": "Provoz na hlavním podkrušnohorském tahu I/13 je řízen kyvadlově.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "ULK",
+    "municipality": "Chomutov",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        13.4178,
+        50.4605
+      ],
+      "latitude": 50.4605,
+      "longitude": 13.4178
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.92,
+    "source_names": [
+      "DATEX_II"
+    ],
+    "source_url": "https://dopravniinfo.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "ULK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "DATEX_II",
+        "source_id": "src_demo-inc-ulk-chom-04",
+        "source_url": "https://dopravniinfo.cz/",
+        "title": "Dopravní nehoda a omezení na silnici I/13 – Chomutov / Klášterec",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Chomutov",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-ulk-tep-05",
+    "incident_code": "INC-ULK-TEPLICE-05",
+    "title": "Hledaná osoba v celostátním pátrání PČR – Teplice",
+    "canonical_summary": "Aktivní pátrací relace PČR v okrese Teplice. Režim GDPR čl. 17: okamžitý výmaz po odvolání.",
+    "category": "pohřešovaní",
+    "severity": "HIGH",
+    "region_code": "ULK",
+    "municipality": "Teplice",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        13.8245,
+        50.6404
+      ],
+      "latitude": 50.6404,
+      "longitude": 13.8245
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.99,
+    "source_names": [
+      "PCR_PATRANI"
+    ],
+    "source_url": "https://policie.gov.cz/patrani-osoby/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "ULK",
+      "auto_delete_on_revoke": true,
+      "privacy_by_design_applied": true,
+      "portrait_type": "wanted_male",
+      "person_name": "Marek D. (ročník 1991, 35 let)",
+      "person_description": "Výška 184 cm, střední postava, krátké tmavé vlasy a strniště. Oblečen do černé bundy.",
+      "person_warning": "Hledaná osoba PČR – okres Teplice. Při spatření volejte linku 158.",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "PCR_PATRANI",
+        "source_id": "src_demo-inc-ulk-tep-05",
+        "source_url": "https://policie.gov.cz/patrani-osoby/",
+        "title": "Hledaná osoba v celostátním pátrání PČR – Teplice",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Teplice",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-lbk-jbc-02",
+    "incident_code": "INC-LBK-JBC-02",
+    "title": "Požár sklářské provozovny a zásah HZS – Jablonec nad Nisou",
+    "canonical_summary": "Hasiči likvidují požár u pece ve sklářské dílně na Jablonecku, bez zranění.",
+    "category": "požár",
+    "severity": "MEDIUM",
+    "region_code": "LBK",
+    "municipality": "Jablonec nad Nisou",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        15.1711,
+        50.7243
+      ],
+      "latitude": 50.7243,
+      "longitude": 15.1711
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.94,
+    "source_names": [
+      "POZARY_CR"
+    ],
+    "source_url": "https://www.pozary.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "LBK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POZARY_CR",
+        "source_id": "src_demo-inc-lbk-jbc-02",
+        "source_url": "https://www.pozary.cz/",
+        "title": "Požár sklářské provozovny a zásah HZS – Jablonec nad Nisou",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Jablonec nad Nisou",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-lbk-cl-03",
+    "incident_code": "INC-LBK-CL-03",
+    "title": "Střet nákladního a osobního vozu na silnici I/9 – Česká Lípa",
+    "canonical_summary": "Uzavírka komunikace I/9 u České Lípy, zřízena objízdná trasa.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "LBK",
+    "municipality": "Česká Lípa",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.5376,
+        50.6855
+      ],
+      "latitude": 50.6855,
+      "longitude": 14.5376
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.95,
+    "source_names": [
+      "DATEX_II"
+    ],
+    "source_url": "https://dopravniinfo.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "LBK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "DATEX_II",
+        "source_id": "src_demo-inc-lbk-cl-03",
+        "source_url": "https://dopravniinfo.cz/",
+        "title": "Střet nákladního a osobního vozu na silnici I/9 – Česká Lípa",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Česká Lípa",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-lbk-sem-04",
+    "incident_code": "INC-LBK-SEMILY-04",
+    "title": "Výstraha ČHMÚ: Vydatné srážky a vichřice na hřebenech – Turnov / Krkonoše",
+    "canonical_summary": "Výstraha SIVS ČHMÚ pro horské oblasti Libereckého kraje.",
+    "category": "počasí",
+    "severity": "MEDIUM",
+    "region_code": "LBK",
+    "municipality": "Turnov",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        15.1569,
+        50.5873
+      ],
+      "latitude": 50.5873,
+      "longitude": 15.1569
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.93,
+    "source_names": [
+      "CHMU_CAP"
+    ],
+    "source_url": "https://www.chmi.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "LBK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "CHMU_CAP",
+        "source_id": "src_demo-inc-lbk-sem-04",
+        "source_url": "https://www.chmi.cz/",
+        "title": "Výstraha ČHMÚ: Vydatné srážky a vichřice na hřebenech – Turnov / Krkonoše",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Turnov",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-hkk-tru-02",
+    "incident_code": "INC-HKK-TRUTNOV-02",
+    "title": "Zásah HZS a Horské služby v horském terénu – Trutnov / Pec pod Sněžkou",
+    "canonical_summary": "Technický zásah a záchrana osob v oblasti Trutnovska.",
+    "category": "požár",
+    "severity": "MEDIUM",
+    "region_code": "HKK",
+    "municipality": "Trutnov",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        15.9127,
+        50.561
+      ],
+      "latitude": 50.561,
+      "longitude": 15.9127
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.92,
+    "source_names": [
+      "POZARY_CR"
+    ],
+    "source_url": "https://www.pozary.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "HKK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POZARY_CR",
+        "source_id": "src_demo-inc-hkk-tru-02",
+        "source_url": "https://www.pozary.cz/",
+        "title": "Zásah HZS a Horské služby v horském terénu – Trutnov / Pec pod Sněžkou",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Trutnov",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-hkk-nac-03",
+    "incident_code": "INC-HKK-NACHOD-03",
+    "title": "Kolona kamionů a dopravní nehoda na mezinárodním tahu I/33 – Náchod",
+    "canonical_summary": "Vážné zdržení v nákladní i osobní dopravě před hraničním přechodem Náchod – Kudowa.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "HKK",
+    "municipality": "Náchod",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.1629,
+        50.4167
+      ],
+      "latitude": 50.4167,
+      "longitude": 16.1629
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.96,
+    "source_names": [
+      "DATEX_II"
+    ],
+    "source_url": "https://dopravniinfo.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "HKK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "DATEX_II",
+        "source_id": "src_demo-inc-hkk-nac-03",
+        "source_url": "https://dopravniinfo.cz/",
+        "title": "Kolona kamionů a dopravní nehoda na mezinárodním tahu I/33 – Náchod",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Náchod",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-hkk-jic-04",
+    "incident_code": "INC-HKK-JICIN-04",
+    "title": "Výstraha ČHMÚ: Bouřky a lokální přívalový déšť – Jičín / Český ráj",
+    "canonical_summary": "Meteorologická výstraha pro okres Jičín.",
+    "category": "počasí",
+    "severity": "LOW",
+    "region_code": "HKK",
+    "municipality": "Jičín",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        15.3516,
+        50.437
+      ],
+      "latitude": 50.437,
+      "longitude": 15.3516
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.91,
+    "source_names": [
+      "CHMU_CAP"
+    ],
+    "source_url": "https://www.chmi.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "HKK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "CHMU_CAP",
+        "source_id": "src_demo-inc-hkk-jic-04",
+        "source_url": "https://www.chmi.cz/",
+        "title": "Výstraha ČHMÚ: Bouřky a lokální přívalový déšť – Jičín / Český ráj",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Jičín",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-pak-chr-02",
+    "incident_code": "INC-PAK-CHRUDIM-02",
+    "title": "Požár dřevostavby a zásah 4 jednotek HZS – Chrudim",
+    "canonical_summary": "Lokalizace požáru střechy objektu v okrese Chrudim.",
+    "category": "požár",
+    "severity": "MEDIUM",
+    "region_code": "PAK",
+    "municipality": "Chrudim",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        15.7956,
+        49.9511
+      ],
+      "latitude": 49.9511,
+      "longitude": 15.7956
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.93,
+    "source_names": [
+      "POZARY_CR"
+    ],
+    "source_url": "https://www.pozary.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "PAK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POZARY_CR",
+        "source_id": "src_demo-inc-pak-chr-02",
+        "source_url": "https://www.pozary.cz/",
+        "title": "Požár dřevostavby a zásah 4 jednotek HZS – Chrudim",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Chrudim",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-pak-svi-03",
+    "incident_code": "INC-PAK-SVITAVY-03",
+    "title": "Vážná nehoda kamionu v tunelu Hřebeč na silnici I/35 – Svitavy",
+    "canonical_summary": "Hlavní tah I/35 mezi Svitavami a Moravskou Třebovou je dočasně uzavřen.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "PAK",
+    "municipality": "Svitavy",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.4683,
+        49.7559
+      ],
+      "latitude": 49.7559,
+      "longitude": 16.4683
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.98,
+    "source_names": [
+      "DATEX_II"
+    ],
+    "source_url": "https://dopravniinfo.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "PAK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "DATEX_II",
+        "source_id": "src_demo-inc-pak-svi-03",
+        "source_url": "https://dopravniinfo.cz/",
+        "title": "Vážná nehoda kamionu v tunelu Hřebeč na silnici I/35 – Svitavy",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Svitavy",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-pak-uo-04",
+    "incident_code": "INC-PAK-UO-04",
+    "title": "Zásah hlídek PČR u narušení veřejného pořádku na nádraží – Česká Třebová / Ústí n. O.",
+    "canonical_summary": "Policisté zajistili podezřelou osobu v železničním uzlu Česká Třebová.",
+    "category": "kriminalita",
+    "severity": "MEDIUM",
+    "region_code": "PAK",
+    "municipality": "Ústí nad Orlicí",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.3936,
+        49.9739
+      ],
+      "latitude": 49.9739,
+      "longitude": 16.3936
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.9,
+    "source_names": [
+      "POLICIE_CR"
+    ],
+    "source_url": "https://tydenikpolicie.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "PAK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POLICIE_CR",
+        "source_id": "src_demo-inc-pak-uo-04",
+        "source_url": "https://tydenikpolicie.cz/",
+        "title": "Zásah hlídek PČR u narušení veřejného pořádku na nádraží – Česká Třebová / Ústí n. O.",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Ústí nad Orlicí",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-vys-hum-02",
+    "incident_code": "INC-VYS-D1-090",
+    "title": "Střet 2 nákladních vozidel na dálnici D1 km 90 – Humpolec",
+    "canonical_summary": "Dálnice D1 u Humpolce ve směru na Prahu je průjezdná pouze levým pruhem.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "VYS",
+    "municipality": "Humpolec",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        15.3593,
+        49.5415
+      ],
+      "latitude": 49.5415,
+      "longitude": 15.3593
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 3,
+    "confidence_score": 0.98,
+    "source_names": [
+      "DATEX_II"
+    ],
+    "source_url": "https://dopravniinfo.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "VYS",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "DATEX_II",
+        "source_id": "src_demo-inc-vys-hum-02",
+        "source_url": "https://dopravniinfo.cz/",
+        "title": "Střet 2 nákladních vozidel na dálnici D1 km 90 – Humpolec",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Humpolec",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-vys-tre-03",
+    "incident_code": "INC-VYS-TREBIC-03",
+    "title": "Požár lesního porostu a hrabanky – Třebíčsko",
+    "canonical_summary": "Šest jednotek HZS Kraje Vysočina zasahuje u lesního požáru u Třebíče.",
+    "category": "požár",
+    "severity": "MEDIUM",
+    "region_code": "VYS",
+    "municipality": "Třebíč",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        15.8817,
+        49.2149
+      ],
+      "latitude": 49.2149,
+      "longitude": 15.8817
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.94,
+    "source_names": [
+      "POZARY_CR"
+    ],
+    "source_url": "https://www.pozary.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "VYS",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POZARY_CR",
+        "source_id": "src_demo-inc-vys-tre-03",
+        "source_url": "https://www.pozary.cz/",
+        "title": "Požár lesního porostu a hrabanky – Třebíčsko",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Třebíč",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-vys-zr-04",
+    "incident_code": "INC-VYS-ZDAR-04",
+    "title": "Výstraha ČHMÚ: Silný vítr na Českomoravské vrchovině – Žďár nad Sázavou",
+    "canonical_summary": "Nárazy větru kolem 70 km/h v oblasti Žďárských vrchů.",
+    "category": "počasí",
+    "severity": "MEDIUM",
+    "region_code": "VYS",
+    "municipality": "Žďár nad Sázavou",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        15.9392,
+        49.5626
+      ],
+      "latitude": 49.5626,
+      "longitude": 15.9392
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.92,
+    "source_names": [
+      "CHMU_CAP"
+    ],
+    "source_url": "https://www.chmi.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "VYS",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "CHMU_CAP",
+        "source_id": "src_demo-inc-vys-zr-04",
+        "source_url": "https://www.chmi.cz/",
+        "title": "Výstraha ČHMÚ: Silný vítr na Českomoravské vrchovině – Žďár nad Sázavou",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Žďár nad Sázavou",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-olk-pre-02",
+    "incident_code": "INC-OLK-PREROV-02",
+    "title": "Dopravní nehoda na ukončení dálnice D1 a kolona – Přerov",
+    "canonical_summary": "Střet osobního a nákladního vozu na průtahu Přerovem, zdržení až 25 minut.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "OLK",
+    "municipality": "Přerov",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        17.4509,
+        49.4551
+      ],
+      "latitude": 49.4551,
+      "longitude": 17.4509
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.96,
+    "source_names": [
+      "DATEX_II"
+    ],
+    "source_url": "https://dopravniinfo.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "OLK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "DATEX_II",
+        "source_id": "src_demo-inc-olk-pre-02",
+        "source_url": "https://dopravniinfo.cz/",
+        "title": "Dopravní nehoda na ukončení dálnice D1 a kolona – Přerov",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Přerov",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-olk-pv-03",
+    "incident_code": "INC-OLK-PROSTEJOV-03",
+    "title": "Havárie dodávky na dálnici D46 km 21 – Prostějov",
+    "canonical_summary": "Omezení v pravém jízdním pruhu dálnice D46 u Prostějova směr Olomouc.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "OLK",
+    "municipality": "Prostějov",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        17.1118,
+        49.4719
+      ],
+      "latitude": 49.4719,
+      "longitude": 17.1118
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.94,
+    "source_names": [
+      "DATEX_II"
+    ],
+    "source_url": "https://dopravniinfo.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "OLK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "DATEX_II",
+        "source_id": "src_demo-inc-olk-pv-03",
+        "source_url": "https://dopravniinfo.cz/",
+        "title": "Havárie dodávky na dálnici D46 km 21 – Prostějov",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Prostějov",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-olk-sum-04",
+    "incident_code": "INC-OLK-SUMPERK-04",
+    "title": "Technický zásah HZS u sesuvu svahu na komunikaci I/44 – Šumperk / Červenohorské sedlo",
+    "canonical_summary": "Jednotky HZS Olomouckého kraje odstraňují popadané stromy a zajišťují vozovku.",
+    "category": "požár",
+    "severity": "MEDIUM",
+    "region_code": "OLK",
+    "municipality": "Šumperk",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.9706,
+        49.9653
+      ],
+      "latitude": 49.9653,
+      "longitude": 16.9706
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.93,
+    "source_names": [
+      "POZARY_CR"
+    ],
+    "source_url": "https://www.pozary.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "OLK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POZARY_CR",
+        "source_id": "src_demo-inc-olk-sum-04",
+        "source_url": "https://www.pozary.cz/",
+        "title": "Technický zásah HZS u sesuvu svahu na komunikaci I/44 – Šumperk / Červenohorské sedlo",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Šumperk",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-olk-hra-05",
+    "incident_code": "INC-OLK-HRANICE-05",
+    "title": "Bezpečnostní akce PČR na dálničním tahu D1 – Hranice",
+    "canonical_summary": "Kontrola nákladní dopravy a pátrání po odcizených vozidlech u Hranic.",
+    "category": "kriminalita",
+    "severity": "MEDIUM",
+    "region_code": "OLK",
+    "municipality": "Hranice",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        17.7347,
+        49.548
+      ],
+      "latitude": 49.548,
+      "longitude": 17.7347
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.9,
+    "source_names": [
+      "POLICIE_CR"
+    ],
+    "source_url": "https://tydenikpolicie.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "OLK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POLICIE_CR",
+        "source_id": "src_demo-inc-olk-hra-05",
+        "source_url": "https://tydenikpolicie.cz/",
+        "title": "Bezpečnostní akce PČR na dálničním tahu D1 – Hranice",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Hranice",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-zlk-uh-02",
+    "incident_code": "INC-ZLK-UH-02",
+    "title": "Vážná dopravní nehoda na mezinárodním tahu I/50 (Buchlovské hory) – Uherské Hradiště",
+    "canonical_summary": "Fúze ŘSD DATEX II + HZS ZLK: Střet dvou vozidel v úseku Buchlovských hor, komunikace I/50 uzavřena.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "ZLK",
+    "municipality": "Uherské Hradiště",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        17.4597,
+        49.0697
+      ],
+      "latitude": 49.0697,
+      "longitude": 17.4597
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.98,
+    "source_names": [
+      "DATEX_II"
+    ],
+    "source_url": "https://dopravniinfo.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "ZLK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "DATEX_II",
+        "source_id": "src_demo-inc-zlk-uh-02",
+        "source_url": "https://dopravniinfo.cz/",
+        "title": "Vážná dopravní nehoda na mezinárodním tahu I/50 (Buchlovské hory) – Uherské Hradiště",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Uherské Hradiště",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-zlk-vse-03",
+    "incident_code": "INC-ZLK-VSETIN-03",
+    "title": "Výstraha ČHMÚ: Vydatné srážky a vzestup hladiny Vsetínské Bečvy – Vsetín",
+    "canonical_summary": "Hydrologická a meteorologická výstraha SIVS pro oblast Beskyd a Vsetínska.",
+    "category": "počasí",
+    "severity": "MEDIUM",
+    "region_code": "ZLK",
+    "municipality": "Vsetín",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        17.9962,
+        49.3387
+      ],
+      "latitude": 49.3387,
+      "longitude": 17.9962
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.95,
+    "source_names": [
+      "CHMU_CAP"
+    ],
+    "source_url": "https://www.chmi.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "ZLK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "CHMU_CAP",
+        "source_id": "src_demo-inc-zlk-vse-03",
+        "source_url": "https://www.chmi.cz/",
+        "title": "Výstraha ČHMÚ: Vydatné srážky a vzestup hladiny Vsetínské Bečvy – Vsetín",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Vsetín",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-zlk-km-04",
+    "incident_code": "INC-ZLK-KROMERIZ-04",
+    "title": "Zásah hlídek PČR u vloupání a uzávěra ulice – Kroměříž",
+    "canonical_summary": "Policisté Územního odboru Kroměříž zadrželi pachatele na místě činu.",
+    "category": "kriminalita",
+    "severity": "MEDIUM",
+    "region_code": "ZLK",
+    "municipality": "Kroměříž",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        17.3931,
+        49.2979
+      ],
+      "latitude": 49.2979,
+      "longitude": 17.3931
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.94,
+    "source_names": [
+      "POLICIE_CR"
+    ],
+    "source_url": "https://tydenikpolicie.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "ZLK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POLICIE_CR",
+        "source_id": "src_demo-inc-zlk-km-04",
+        "source_url": "https://tydenikpolicie.cz/",
+        "title": "Zásah hlídek PČR u vloupání a uzávěra ulice – Kroměříž",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Kroměříž",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-zlk-vm-05",
+    "incident_code": "INC-ZLK-VM-05",
+    "title": "Pohřešovaná osoba v ohrožení (Senior, 76 let) – Valašské Meziříčí (Zlínský kraj)",
+    "canonical_summary": "Aktivní relace PČR ve Zlínském kraji. Režim GDPR čl. 17: okamžitý výmaz po vypátrání.",
+    "category": "pohřešovaní",
+    "severity": "HIGH",
+    "region_code": "ZLK",
+    "municipality": "Valašské Meziříčí",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        17.9711,
+        49.4718
+      ],
+      "latitude": 49.4718,
+      "longitude": 17.9711
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.99,
+    "source_names": [
+      "PCR_PATRANI"
+    ],
+    "source_url": "https://policie.gov.cz/patrani-osoby/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "ZLK",
+      "auto_delete_on_revoke": true,
+      "privacy_by_design_applied": true,
+      "portrait_type": "senior_male",
+      "person_name": "František S. (ročník 1950, 76 let)",
+      "person_description": "Výška 175 cm, šedé vlasy, brýle, zelená bunda. Naposledy spatřen ve Valašském Meziříčí.",
+      "person_warning": "Senior v ohrožení života – Zlínský kraj.",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "PCR_PATRANI",
+        "source_id": "src_demo-inc-zlk-vm-05",
+        "source_url": "https://policie.gov.cz/patrani-osoby/",
+        "title": "Pohřešovaná osoba v ohrožení (Senior, 76 let) – Valašské Meziříčí (Zlínský kraj)",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Valašské Meziříčí",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-msk-fm-02",
+    "incident_code": "INC-MSK-FM-02",
+    "title": "Hromadná nehoda na dálničním obchvatu D48 – Frýdek-Místek",
+    "canonical_summary": "Zásah všech složek IZS MSK na dálnici D48 u Frýdku-Místku směr Český Těšín.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "MSK",
+    "municipality": "Frýdek-Místek",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        18.3484,
+        49.6819
+      ],
+      "latitude": 49.6819,
+      "longitude": 18.3484
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.97,
+    "source_names": [
+      "DATEX_II"
+    ],
+    "source_url": "https://dopravniinfo.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "MSK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "DATEX_II",
+        "source_id": "src_demo-inc-msk-fm-02",
+        "source_url": "https://dopravniinfo.cz/",
+        "title": "Hromadná nehoda na dálničním obchvatu D48 – Frýdek-Místek",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Frýdek-Místek",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-msk-opa-03",
+    "incident_code": "INC-MSK-OPAVA-03",
+    "title": "Požár průmyslové haly a nasazení pěti jednotek HZS – Opava",
+    "canonical_summary": "Hasiči likvidují požár skladovacího objektu na okraji Opavy.",
+    "category": "požár",
+    "severity": "HIGH",
+    "region_code": "MSK",
+    "municipality": "Opava",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        17.9026,
+        49.9387
+      ],
+      "latitude": 49.9387,
+      "longitude": 17.9026
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 2,
+    "confidence_score": 0.96,
+    "source_names": [
+      "POZARY_CR"
+    ],
+    "source_url": "https://www.pozary.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "MSK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "POZARY_CR",
+        "source_id": "src_demo-inc-msk-opa-03",
+        "source_url": "https://www.pozary.cz/",
+        "title": "Požár průmyslové haly a nasazení pěti jednotek HZS – Opava",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Opava",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-msk-kar-04",
+    "incident_code": "INC-MSK-KARVINA-04",
+    "title": "Dítě v ohrožení / Pohřešovaná mladistvá osoba – Karviná",
+    "canonical_summary": "Vyhlášeno pátrání v rámci NKM v Moravskoslezském kraji. Režim GDPR čl. 17.",
+    "category": "pohřešovaní",
+    "severity": "HIGH",
+    "region_code": "MSK",
+    "municipality": "Karviná",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        18.5417,
+        49.854
+      ],
+      "latitude": 49.854,
+      "longitude": 18.5417
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.99,
+    "source_names": [
+      "PCR_PATRANI"
+    ],
+    "source_url": "https://policie.gov.cz/patrani-osoby/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "MSK",
+      "auto_delete_on_revoke": true,
+      "privacy_by_design_applied": true,
+      "portrait_type": "youth_female",
+      "person_name": "Eliška P. (ročník 2012, 14 let)",
+      "person_description": "Výška 161 cm, delší hnědé vlasy, modrá mikina s kapucí a sportovní batoh.",
+      "person_warning": "Dítě v ohrožení (NKM) – okres Karviná.",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "PCR_PATRANI",
+        "source_id": "src_demo-inc-msk-kar-04",
+        "source_url": "https://policie.gov.cz/patrani-osoby/",
+        "title": "Dítě v ohrožení / Pohřešovaná mladistvá osoba – Karviná",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Karviná",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "demo-inc-msk-nj-05",
+    "incident_code": "INC-MSK-NJ-05",
+    "title": "Dopravní omezení a havárie na dálnici D48 u Nového Jičína",
+    "canonical_summary": "Provoz u exitu Nový Jičín je sveden do jednoho jízdního pruhu.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "MSK",
+    "municipality": "Nový Jičín",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        18.0103,
+        49.5944
+      ],
+      "latitude": 49.5944,
+      "longitude": 18.0103
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T22:08:38.854675+00:00",
+    "last_updated": "2026-12-28T22:08:38.854675+00:00",
+    "event_count": 1,
+    "confidence_score": 0.92,
+    "source_names": [
+      "DATEX_II"
+    ],
+    "source_url": "https://dopravniinfo.cz/",
+    "photo_url": null,
+    "metadata": {
+      "region_code": "MSK",
+      "is_seed_mock": true
+    },
+    "sources": [
+      {
+        "source_name": "DATEX_II",
+        "source_id": "src_demo-inc-msk-nj-05",
+        "source_url": "https://dopravniinfo.cz/",
+        "title": "Dopravní omezení a havárie na dálnici D48 u Nového Jičína",
+        "summary": null,
+        "published_at": "2026-12-28T22:08:38.854675Z",
+        "raw_location_text": "Nový Jičín",
+        "metadata": {}
+      }
+    ]
+  }
+]

@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "live-tydenik_policie-d925caaedbab",
+    "incident_code": "DZ-20261228-2105-62F2",
+    "title": "V pražských Letňanech byl u přechodu nalezen mrtvý člověk",
+    "canonical_summary": "V pondělí 28. prosince večer byl u přechodu pro chodce, u křižovatky ulic Kramolínská a Toužimská v pražských Letňanech, nalezen člověk bez známek života. Na místo vyjely nejbližší dostupné hlídky a také posádky ZZS HMP. Povolána byla jednotka HZS Praha ze stanice Březiněves. Kramolínská ulice byla v místě události uzavřena. Toužimská ulice byla s opatrností […] Zdroj",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "PHA",
+    "municipality": "Praha",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.43458,
+        50.07505
+      ],
+      "latitude": 50.07505,
+      "longitude": 14.43458
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T21:05:52+00:00",
+    "last_updated": "2026-12-28T21:05:52+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/v-prazskych-letnanech-byl-u-prechodu-nalezen-mrtvy-clovek/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542503",
+        "source_url": "https://tydenikpolicie.cz/v-prazskych-letnanech-byl-u-prechodu-nalezen-mrtvy-clovek/",
+        "title": "V pražských Letňanech byl u přechodu nalezen mrtvý člověk",
+        "published_at": "2026-12-28T21:05:52+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "PHA",
+      "detected_types": "úmrtí, nehoda",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-3990ff905e4b",
+    "incident_code": "DZ-20261228-1902-4A81",
+    "title": "Při srážce dvou škodovek na Olomoucku byli zraněni oba řidiči",
+    "canonical_summary": "V sobotu 26. prosince řešili olomoučtí dopravní policisté nehodu, která se stala na jedné z křižovatek v obci Tršice. Podle prvotních informací 19letý řidič vozidla Škoda Octavia pravděpodobně nedal přednost v jízdě dalšímu vozidlu Škoda Octavia, které jelo po hlavní pozemní komunikaci. Následně došlo ke střetu, po kterém jedno z vozidel skončilo mimo vozovku, přičemž […] Zdroj",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "OLK",
+    "municipality": "Olomouc",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        17.24988,
+        49.59466
+      ],
+      "latitude": 49.59466,
+      "longitude": 17.24988
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T19:02:33+00:00",
+    "last_updated": "2026-12-28T19:02:33+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/pri-srazce-dvou-skodovek-na-olomoucku-byli-zraneni-oba-ridici/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542474",
+        "source_url": "https://tydenikpolicie.cz/pri-srazce-dvou-skodovek-na-olomoucku-byli-zraneni-oba-ridici/",
+        "title": "Při srážce dvou škodovek na Olomoucku byli zraněni oba řidiči",
+        "published_at": "2026-12-28T19:02:33+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "OLK",
+      "detected_types": "zranění, nehoda",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-5318a47ed2ce",
+    "incident_code": "DZ-20261228-1835-11BB",
+    "title": "V Purkyňově ulici ve Vyškově došlo k dopravní nehodě dvou osobních automobilů.",
+    "canonical_summary": "V Purkyňově ulici ve Vyškově došlo k dopravní nehodě dvou osobních automobilů.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Vyškov",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        17.0024,
+        49.2804
+      ],
+      "latitude": 49.2804,
+      "longitude": 17.0024
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T18:35:00+00:00",
+    "last_updated": "2026-12-28T18:35:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311833-v-purkynove-ulici-ve-vyskove-doslo-k-dopravni-nehode-dvou/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311833-v-purkynove-ulici-ve-vyskove-doslo-k-dopravni-nehode-dvou/",
+        "source_url": "https://www.pozary.cz/clanek/311833-v-purkynove-ulici-ve-vyskove-doslo-k-dopravni-nehode-dvou/",
+        "title": "V Purkyňově ulici ve Vyškově došlo k dopravní nehodě dvou osobních automobilů.",
+        "published_at": "2026-12-28T18:35:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "nehoda",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-13cc69803125",
+    "incident_code": "DZ-20261228-1636-9DFC",
+    "title": "Hasiči na okraji Prahy vyprošťovali kamion blokující dopravu",
+    "canonical_summary": "V pondělí 28. prosince odpoledne došlo v Karlovarské ulici v Praze, ve směru ven z centra, poblíž nájezdu na Pražský okruh (D0), k havárii kamionu. Řidič ze zatím neznámých příčin naboural do svodidel na pravé straně komunikace a následně skončil s kamionem zlomeným do tvaru čísla jedna. Na místo bylo vysláno několik hlídek dopravních policistů, […] Zdroj",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "PHA",
+    "municipality": "Karlovy Vary",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        12.86742,
+        50.23066
+      ],
+      "latitude": 50.23066,
+      "longitude": 12.86742
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T16:36:18+00:00",
+    "last_updated": "2026-12-28T16:36:18+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/hasici-na-okraji-prahy-vyprostovali-kamion-blokujici-dopravu/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542485",
+        "source_url": "https://tydenikpolicie.cz/hasici-na-okraji-prahy-vyprostovali-kamion-blokujici-dopravu/",
+        "title": "Hasiči na okraji Prahy vyprošťovali kamion blokující dopravu",
+        "published_at": "2026-12-28T16:36:18+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "PHA",
+      "detected_types": "havárie",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-5b0ef61db36b",
+    "incident_code": "DZ-20261228-1604-5223",
+    "title": "V ulici Vlhká v Brně zasahují složky integrovaného záchranného systému u požáru několika stromů. V…",
+    "canonical_summary": "V ulici Vlhká v Brně zasahují složky integrovaného záchranného systému u požáru několika stromů. V místě události leží také padlý strom a odstavený osobní automobil.",
+    "category": "požár",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Brno",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60305,
+        49.19414
+      ],
+      "latitude": 49.19414,
+      "longitude": 16.60305
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T16:04:00+00:00",
+    "last_updated": "2026-12-28T16:04:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311815-v-ulici-vlhka-v-brne-zasahuji-slozky-integrovaneho-zachranneho/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311815-v-ulici-vlhka-v-brne-zasahuji-slozky-integrovaneho-zachranneho/",
+        "source_url": "https://www.pozary.cz/clanek/311815-v-ulici-vlhka-v-brne-zasahuji-slozky-integrovaneho-zachranneho/",
+        "title": "V ulici Vlhká v Brně zasahují složky integrovaného záchranného systému u požáru několika stromů. V…",
+        "published_at": "2026-12-28T16:04:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "požár, strom",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-8f30dba2e155",
+    "incident_code": "DZ-20261228-1451-92CE",
+    "title": "V Ostravě někdo platil kradenou platební kartou. Policisté pátrají po neznámém muži",
+    "canonical_summary": "Policisté z obvodního oddělení Ostrava-Poruba 2 prověřují od konce října tohoto roku okolnosti trestného činu neoprávněné opatření, padělání a pozměnění platebního prostředku. Neustanovený pachatel se měl zmocnit platební karty, a to za dosud nezjištěných okolností. Touto kartou následně byly provedeny opakované platby v různých prodejnách. Do současné doby se policistům nepodařilo ustanovit podezřelou osobu. Pro […] Zdroj",
+    "category": "pohřešovaní",
+    "severity": "MEDIUM",
+    "region_code": "MSK",
+    "municipality": "Ostrava",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        18.25894,
+        49.82459
+      ],
+      "latitude": 49.82459,
+      "longitude": 18.25894
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T14:51:42+00:00",
+    "last_updated": "2026-12-28T14:51:42+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/v-ostrave-nekdo-platil-kradenou-platebni-kartou-policiste-patraji-po-neznamem-muzi/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542480",
+        "source_url": "https://tydenikpolicie.cz/v-ostrave-nekdo-platil-kradenou-platebni-kartou-policiste-patraji-po-neznamem-muzi/",
+        "title": "V Ostravě někdo platil kradenou platební kartou. Policisté pátrají po neznámém muži",
+        "published_at": "2026-12-28T14:51:42+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "MSK",
+      "detected_types": "krádež",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-1b71b92ee59a",
+    "incident_code": "DZ-20261228-1428-5E1B",
+    "title": "Rodinné neshody skončily ve Žďáru nad Sázavou pobodáním",
+    "canonical_summary": "Rodinné neshody skončily bodným zraněním jednoho z mužů. V sobotu 26. prosince přijali policisté v odpoledních hodinách oznámení o konfliktu mezi příbuznými v rodinném domě ve Žďáru nad Sázavou. Na místo okamžitě vyjela policejní hlídka, která podezřelého třiapadesátiletého muže zadržela. Policisté šetřením zjistili, že majiteli domu se nelíbilo, že jeho o pět let starší příbuzný […] Zdroj",
+    "category": "kriminalita",
+    "severity": "HIGH",
+    "region_code": "VYS",
+    "municipality": "Žďár nad Sázavou",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        15.93768,
+        49.55866
+      ],
+      "latitude": 49.55866,
+      "longitude": 15.93768
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T14:28:17+00:00",
+    "last_updated": "2026-12-28T14:28:17+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/rodinne-neshody-skoncily-ve-zdaru-nad-sazavou-pobodanim/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542472",
+        "source_url": "https://tydenikpolicie.cz/rodinne-neshody-skoncily-ve-zdaru-nad-sazavou-pobodanim/",
+        "title": "Rodinné neshody skončily ve Žďáru nad Sázavou pobodáním",
+        "published_at": "2026-12-28T14:28:17+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "VYS",
+      "detected_types": "zranění",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-83fae1407dac",
+    "incident_code": "DZ-20261228-1425-469A",
+    "title": "Žena měla bez dovolení vzít auto svému bývalému příteli. Před policisty se schovala mezi balíky slámy",
+    "canonical_summary": "Policisté z obvodního oddělení Světlá nad Sázavou prověřují od brzkých ranních hodin pátku 25. prosince případ neoprávněného užívání cizí věci, ze kterého je podezřelá osmadvacetiletá žena z Prahy. Žena si vzala v bytě bez souhlasu svého bývalého přítele klíčky od jeho osobního vozidla značky Audi a s vozidlem následně z Ledče nad Sázavou odjela. Policejní […] Zdroj",
+    "category": "kriminalita",
+    "severity": "MEDIUM",
+    "region_code": "VYS",
+    "municipality": "Havlíčkův Brod",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        15.5826,
+        49.60418
+      ],
+      "latitude": 49.60418,
+      "longitude": 15.5826
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T14:25:04+00:00",
+    "last_updated": "2026-12-28T14:25:04+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/zena-mela-bez-dovoleni-vzit-auto-svemu-byvalemu-priteli-pred-policisty-se-schovala-mezi-baliky-slamy/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542470",
+        "source_url": "https://tydenikpolicie.cz/zena-mela-bez-dovoleni-vzit-auto-svemu-byvalemu-priteli-pred-policisty-se-schovala-mezi-baliky-slamy/",
+        "title": "Žena měla bez dovolení vzít auto svému bývalému příteli. Před policisty se schovala mezi balíky slámy",
+        "published_at": "2026-12-28T14:25:04+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "VYS",
+      "detected_types": "krádež",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-dc73cc92abbb",
+    "incident_code": "DZ-20261228-1422-EC19",
+    "title": "Cyklista se v Plzni snažil být na kole bez světel nenápadný tak moc, až byl nápadný",
+    "canonical_summary": "V sobotu ve 21:40 zaregistrovali strážníci Městské policie Plzeň v Těšínské ulici cyklistu, který se po vozovce pohyboval směrem k Jateční ulici. Tmavé oblečení, žádné osvětlení, zkrátka člověk aby ho na silnici pohledal. Hlídka cyklistu zastavila a během řešení dopravního přestupku se ukázalo, že další cesta tohoto jednadvacetiletého mladíka už nepovede po jeho vlastní ose, […] Zdroj",
+    "category": "kriminalita",
+    "severity": "HIGH",
+    "region_code": "PLK",
+    "municipality": "Plzeň",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        13.37484,
+        49.7397
+      ],
+      "latitude": 49.7397,
+      "longitude": 13.37484
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T14:22:15+00:00",
+    "last_updated": "2026-12-28T14:22:15+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/cyklista-se-v-plzni-snazil-byt-na-kole-bez-svetel-nenapadny-tak-moc-az-byl-napadny/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542466",
+        "source_url": "https://tydenikpolicie.cz/cyklista-se-v-plzni-snazil-byt-na-kole-bez-svetel-nenapadny-tak-moc-az-byl-napadny/",
+        "title": "Cyklista se v Plzni snažil být na kole bez světel nenápadný tak moc, až byl nápadný",
+        "published_at": "2026-12-28T14:22:15+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "PLK",
+      "detected_types": "pátrání, přestupek",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-eaad39a31e08",
+    "incident_code": "DZ-20261228-1415-2A84",
+    "title": "Náročný konec roku pro jihomoravské záchranáře. Na Štědrý den pomáhali u porodu",
+    "canonical_summary": "V posledních týdnech se jihomoravští záchranáři potýkají s nadprůměrným počtem událostí, ke kterým vyjíždí. Pokud je číslo 300 jejich celoročním průměrem, co se týče počtu událostí za 24 hodin, pak za uplynulých 14 dnů je průměr 350. Dne 21.prosince se dostali na hodnotu 417 událostí, což se velmi blíží jejich „rekordu“ z léta tohoto roku, […] Zdroj",
+    "category": "kriminalita",
+    "severity": "LOW",
+    "region_code": "JMK",
+    "municipality": "Jihomoravský kraj",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60895,
+        49.19192
+      ],
+      "latitude": 49.19192,
+      "longitude": 16.60895
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T14:15:36+00:00",
+    "last_updated": "2026-12-28T14:15:36+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/narocny-konec-roku-pro-jihomoravske-zachranare-na-stedry-den-pomahali-u-porodu/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542461",
+        "source_url": "https://tydenikpolicie.cz/narocny-konec-roku-pro-jihomoravske-zachranare-na-stedry-den-pomahali-u-porodu/",
+        "title": "Náročný konec roku pro jihomoravské záchranáře. Na Štědrý den pomáhali u porodu",
+        "published_at": "2026-12-28T14:15:36+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "JMK",
+      "detected_types": "jiné",
+      "severity_label": "Nízká (1)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-0b6fd55b0cb0",
+    "incident_code": "DZ-20261228-1352-85D3",
+    "title": "Mladík ve škodovce měl při předjíždění na Strakonicku srazit cyklistu. Ten na místě zemřel",
+    "canonical_summary": "K tragické dopravní nehodě došlo v pondělí, krátce před jednou hodinou odpoledne, u Katovic na Strakonicku. Podle prvotních informací z místa nehody měl dvaadvacetiletý řidič škodovky předjíždět kolonu vozidel a srazit cyklistu, který jel ve svém jízdním pruhu. Cyklista střet bohužel nepřežil. „Cyklista utrpěl po střetu s osobním automobilem vážná mnohočetná poranění neslučitelná se životem. […] Zdroj",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "JHC",
+    "municipality": "Strakonice",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        13.90163,
+        49.26383
+      ],
+      "latitude": 49.26383,
+      "longitude": 13.90163
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T13:52:55+00:00",
+    "last_updated": "2026-12-28T13:52:55+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/mladik-ve-skodovce-mel-pri-predjizdeni-na-strakonicku-srazit-cyklistu-ten-na-miste-zemrel/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542459",
+        "source_url": "https://tydenikpolicie.cz/mladik-ve-skodovce-mel-pri-predjizdeni-na-strakonicku-srazit-cyklistu-ten-na-miste-zemrel/",
+        "title": "Mladík ve škodovce měl při předjíždění na Strakonicku srazit cyklistu. Ten na místě zemřel",
+        "published_at": "2026-12-28T13:52:55+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "JHC",
+      "detected_types": "úmrtí, zranění, nehoda",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-82f2cfe24286",
+    "incident_code": "DZ-20261228-1313-489E",
+    "title": "Policisté v Olomouci pátrají po pohřešovaném muži. Naposledy byl viděn před Vánoci, když venčil psa",
+    "canonical_summary": "Policisté pátrají po Martinu Alkovi (nar. 1992), který byl naposledy viděn 23. prosince 2026, přibližně ve 20:20 hodin, u svého bydliště v ulici 17. listopadu v Olomouci. V té době měl u sebe psa plemene zlatý retrívr, kterého vedl na vodítku. Pohřešovaný se následujícího dne nedostavil na vánoční rodinné setkání, pro rodinu je nekontaktní a […] Zdroj",
+    "category": "pohřešovaní",
+    "severity": "HIGH",
+    "region_code": "OLK",
+    "municipality": "Olomouc",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        17.24954,
+        49.59278
+      ],
+      "latitude": 49.59278,
+      "longitude": 17.24954
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T13:13:21+00:00",
+    "last_updated": "2026-12-28T13:13:21+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/policiste-v-olomouci-patraji-po-pohresovanem-muzi-naposledy-byl-viden-pred-vanoci-kdyz-vencil-psa/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542455",
+        "source_url": "https://tydenikpolicie.cz/policiste-v-olomouci-patraji-po-pohresovanem-muzi-naposledy-byl-viden-pred-vanoci-kdyz-vencil-psa/",
+        "title": "Policisté v Olomouci pátrají po pohřešovaném muži. Naposledy byl viděn před Vánoci, když venčil psa",
+        "published_at": "2026-12-28T13:13:21+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "OLK",
+      "detected_types": "pátrání",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-6342133900b5",
+    "incident_code": "DZ-20261228-1122-F29D",
+    "title": "Na silnici číslo 418 u obce Újezd u Brna došlo k havárii osobního automobilu, který skončil…",
+    "canonical_summary": "Na silnici číslo 418 u obce Újezd u Brna došlo k havárii osobního automobilu, který skončil převrácený.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Újezd u Brna",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.75532,
+        49.10372
+      ],
+      "latitude": 49.10372,
+      "longitude": 16.75532
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T11:22:00+00:00",
+    "last_updated": "2026-12-28T11:22:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311802-na-silnici-cislo-418-u-obce-ujezd-u-brna-doslo-k-havarii/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311802-na-silnici-cislo-418-u-obce-ujezd-u-brna-doslo-k-havarii/",
+        "source_url": "https://www.pozary.cz/clanek/311802-na-silnici-cislo-418-u-obce-ujezd-u-brna-doslo-k-havarii/",
+        "title": "Na silnici číslo 418 u obce Újezd u Brna došlo k havárii osobního automobilu, který skončil…",
+        "published_at": "2026-12-28T11:22:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "havárie",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-ac713fc987a1",
+    "incident_code": "DZ-20261227-1427-548A",
+    "title": "Jednotka SDH Jedovnice vyjela k odstranění spadeného kamení u Jedovnic ve směru na Křtiny. Kamení…",
+    "canonical_summary": "Jednotka SDH Jedovnice vyjela k odstranění spadeného kamení u Jedovnic ve směru na Křtiny.",
+    "category": "nehoda",
+    "severity": "LOW",
+    "region_code": "JMK",
+    "municipality": "Jihomoravský kraj",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60493,
+        49.19521
+      ],
+      "latitude": 49.19521,
+      "longitude": 16.60493
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-27T14:27:00+00:00",
+    "last_updated": "2026-12-27T14:27:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311787-jednotka-sdh-jedovnice-vyjela-k-odstraneni-spadeneho-kameni-u/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311787-jednotka-sdh-jedovnice-vyjela-k-odstraneni-spadeneho-kameni-u/",
+        "source_url": "https://www.pozary.cz/clanek/311787-jednotka-sdh-jedovnice-vyjela-k-odstraneni-spadeneho-kameni-u/",
+        "title": "Jednotka SDH Jedovnice vyjela k odstranění spadeného kamení u Jedovnic ve směru na Křtiny. Kamení…",
+        "published_at": "2026-12-27T14:27:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "jiné",
+      "severity_label": "Nízká (1)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-90d25a6480b6",
+    "incident_code": "DZ-20261227-0914-8884",
+    "title": "Jednotka dobrovolných hasičů z Lednice vyjela k požáru přístřešku a udírny v obci. Foto: JSDH…",
+    "canonical_summary": "Jednotka dobrovolných hasičů z Lednice vyjela k požáru přístřešku a udírny v obci.",
+    "category": "požár",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Jihomoravský kraj",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60534,
+        49.19166
+      ],
+      "latitude": 49.19166,
+      "longitude": 16.60534
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-27T09:14:00+00:00",
+    "last_updated": "2026-12-27T09:14:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311775-jednotka-dobrovolnych-hasicu-z-lednice-vyjela-k-pozaru/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311775-jednotka-dobrovolnych-hasicu-z-lednice-vyjela-k-pozaru/",
+        "source_url": "https://www.pozary.cz/clanek/311775-jednotka-dobrovolnych-hasicu-z-lednice-vyjela-k-pozaru/",
+        "title": "Jednotka dobrovolných hasičů z Lednice vyjela k požáru přístřešku a udírny v obci. Foto: JSDH…",
+        "published_at": "2026-12-27T09:14:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "požár",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-0dc2699d96bb",
+    "incident_code": "DZ-20261227-0854-4E09",
+    "title": "Jihomoravští hasiči vyjeli o Vánocích k 90 událostem, dopravních nehod bylo víc než loni",
+    "canonical_summary": "Během tří vánočních svátků vyjeli jihomoravští hasiči celkem k 90 událostem, loni jich za stejné období evidovali 126. Požárů řešili jedenáct, tedy méně než loňských čtrnáct.",
+    "category": "požár",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Jihomoravský kraj",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60315,
+        49.19759
+      ],
+      "latitude": 49.19759,
+      "longitude": 16.60315
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-27T08:54:00+00:00",
+    "last_updated": "2026-12-27T08:54:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311763-jihomoravsti-hasici-vyjeli-o-vanocich-k-90-udalostem-dopravnich-nehod-bylo-vic-nez-loni/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311763-jihomoravsti-hasici-vyjeli-o-vanocich-k-90-udalostem-dopravnich-nehod-bylo-vic-nez-loni/",
+        "source_url": "https://www.pozary.cz/clanek/311763-jihomoravsti-hasici-vyjeli-o-vanocich-k-90-udalostem-dopravnich-nehod-bylo-vic-nez-loni/",
+        "title": "Jihomoravští hasiči vyjeli o Vánocích k 90 událostem, dopravních nehod bylo víc než loni",
+        "published_at": "2026-12-27T08:54:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "požár, nehoda",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-4b0e4afd8ed8",
+    "incident_code": "DZ-20261226-1500-3108",
+    "title": "V ulici Odbojářská v Brně došlo k dopravní nehodě osobního automobilu a cyklisty. Nehoda si…",
+    "canonical_summary": "V ulici Odbojářská v Brně došlo k dopravní nehodě osobního automobilu a cyklisty. Nehoda si vyžádala také zraněný osoby, kterou ošetřila zdravotnická záchranná služba.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "JMK",
+    "municipality": "Brno",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60857,
+        49.19119
+      ],
+      "latitude": 49.19119,
+      "longitude": 16.60857
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-26T15:00:00+00:00",
+    "last_updated": "2026-12-26T15:00:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311732-v-ulici-odbojarska-v-brne-doslo-k-dopravni-nehode-osobniho/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311732-v-ulici-odbojarska-v-brne-doslo-k-dopravni-nehode-osobniho/",
+        "source_url": "https://www.pozary.cz/clanek/311732-v-ulici-odbojarska-v-brne-doslo-k-dopravni-nehode-osobniho/",
+        "title": "V ulici Odbojářská v Brně došlo k dopravní nehodě osobního automobilu a cyklisty. Nehoda si…",
+        "published_at": "2026-12-26T15:00:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "zranění, nehoda",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-ac05d0b04581",
+    "incident_code": "DZ-20261226-1211-D63B",
+    "title": "Na 196. kilometru dálnice D1 v Brně zasahují profesionální hasiči u dopravní nehody tří osobních…",
+    "canonical_summary": "Na 196. kilometru dálnice D1 v Brně zasahují profesionální hasiči u dopravní nehody tří osobních automobilů. Dvě zraněné osoby si do své péče převzala zdravotnická záchranná služba.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "JMK",
+    "municipality": "Brno",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.61045,
+        49.19264
+      ],
+      "latitude": 49.19264,
+      "longitude": 16.61045
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-26T12:11:00+00:00",
+    "last_updated": "2026-12-26T12:11:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311726-na-196-kilometru-dalnice-d1-v-brne-zasahuji-profesionalni/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311726-na-196-kilometru-dalnice-d1-v-brne-zasahuji-profesionalni/",
+        "source_url": "https://www.pozary.cz/clanek/311726-na-196-kilometru-dalnice-d1-v-brne-zasahuji-profesionalni/",
+        "title": "Na 196. kilometru dálnice D1 v Brně zasahují profesionální hasiči u dopravní nehody tří osobních…",
+        "published_at": "2026-12-26T12:11:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "zranění, nehoda",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-b2b4629d8897",
+    "incident_code": "DZ-20261225-0444-0F31",
+    "title": "Na 204. kilometru dálnice D1 ve směru na Brno došlo k havárii nákladního vozidla, které narazilo do…",
+    "canonical_summary": "Na 204. kilometru dálnice D1 ve směru na Brno došlo k havárii nákladního vozidla, které narazilo do svodidel. Po nehodě zůstal neprůjezdný levý jízdní pruh. Na místo události zamířily složky integrovaného záchranného systému včetně hasičů, kteří zajistili místo nehody a provedli nezbytná opatření.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Brno",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60305,
+        49.19816
+      ],
+      "latitude": 49.19816,
+      "longitude": 16.60305
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-25T04:44:00+00:00",
+    "last_updated": "2026-12-25T04:44:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311684-na-204-kilometru-dalnice-d1-ve-smeru-na-brno-doslo-k-havarii/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311684-na-204-kilometru-dalnice-d1-ve-smeru-na-brno-doslo-k-havarii/",
+        "source_url": "https://www.pozary.cz/clanek/311684-na-204-kilometru-dalnice-d1-ve-smeru-na-brno-doslo-k-havarii/",
+        "title": "Na 204. kilometru dálnice D1 ve směru na Brno došlo k havárii nákladního vozidla, které narazilo do…",
+        "published_at": "2026-12-25T04:44:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "nehoda, havárie",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-67e7685eaf28",
+    "incident_code": "DZ-20261224-1610-263E",
+    "title": "V ulici Kociánka v Brně došlo k havárii osobního automobilu, který narazil do sloupu. Na místě…",
+    "canonical_summary": "V ulici Kociánka v Brně došlo k havárii osobního automobilu, který narazil do sloupu. Na místě události zasahují složky integrovaného záchranného systému, které provádějí záchranné a vyprošťovací práce.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Brno",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.6065,
+        49.19326
+      ],
+      "latitude": 49.19326,
+      "longitude": 16.6065
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-24T16:10:00+00:00",
+    "last_updated": "2026-12-24T16:10:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311676-v-ulici-kocianka-v-brne-doslo-k-havarii-osobniho-automobilu/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311676-v-ulici-kocianka-v-brne-doslo-k-havarii-osobniho-automobilu/",
+        "source_url": "https://www.pozary.cz/clanek/311676-v-ulici-kocianka-v-brne-doslo-k-havarii-osobniho-automobilu/",
+        "title": "V ulici Kociánka v Brně došlo k havárii osobního automobilu, který narazil do sloupu. Na místě…",
+        "published_at": "2026-12-24T16:10:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "havárie",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-647854d31863",
+    "incident_code": "DZ-20261224-1400-F55C",
+    "title": "Třicet jihomoravských hasičů uspělo u soudu, vedení sboru musí znovu posoudit jejich pohotovost",
+    "canonical_summary": "Krajský soud v Brně ve třech rozsudcích zrušil rozhodnutí ředitele Hasičského záchranného sboru Jihomoravského kraje i předcházející usnesení ředitelky jeho kanceláře a věci vrátil k dalšímu řízení. Týkají se celkem třiceti příslušníků, kteří se domáhali doplatků služebního příjmu v souvislosti se služební pohotovostí. První rozsudek soud vydal 20. října 2026, další dva 19. listopadu 2026.",
+    "category": "nehoda",
+    "severity": "LOW",
+    "region_code": "JMK",
+    "municipality": "Brno",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60308,
+        49.19267
+      ],
+      "latitude": 49.19267,
+      "longitude": 16.60308
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-24T14:00:00+00:00",
+    "last_updated": "2026-12-24T14:00:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311522-tricet-jihomoravskych-hasicu-uspelo-u-soudu-vedeni-sboru-musi-znovu-posoudit-jejich-pohotovost/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311522-tricet-jihomoravskych-hasicu-uspelo-u-soudu-vedeni-sboru-musi-znovu-posoudit-jejich-pohotovost/",
+        "source_url": "https://www.pozary.cz/clanek/311522-tricet-jihomoravskych-hasicu-uspelo-u-soudu-vedeni-sboru-musi-znovu-posoudit-jejich-pohotovost/",
+        "title": "Třicet jihomoravských hasičů uspělo u soudu, vedení sboru musí znovu posoudit jejich pohotovost",
+        "published_at": "2026-12-24T14:00:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "jiné",
+      "severity_label": "Nízká (1)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-ea24155a118f",
+    "incident_code": "DZ-20261224-1126-FC4E",
+    "title": "V ulici třída Komenského v Kyjově došlo ke střetu osobního automobilu s chodcem. Na místo vyjely…",
+    "canonical_summary": "V ulici třída Komenského v Kyjově došlo ke střetu osobního automobilu s chodcem. Na místo vyjely složky integrovaného záchranného systému.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Kyjov",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        17.11881,
+        49.01273
+      ],
+      "latitude": 49.01273,
+      "longitude": 17.11881
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-24T11:26:00+00:00",
+    "last_updated": "2026-12-24T11:26:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311666-v-ulici-trida-komenskeho-v-kyjove-doslo-ke-stretu-osobniho/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311666-v-ulici-trida-komenskeho-v-kyjove-doslo-ke-stretu-osobniho/",
+        "source_url": "https://www.pozary.cz/clanek/311666-v-ulici-trida-komenskeho-v-kyjove-doslo-ke-stretu-osobniho/",
+        "title": "V ulici třída Komenského v Kyjově došlo ke střetu osobního automobilu s chodcem. Na místo vyjely…",
+        "published_at": "2026-12-24T11:26:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "nehoda",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-af2e29beac89",
+    "incident_code": "DZ-20261224-0828-9D2E",
+    "title": "Na silnici číslo 380 u obce Sokolnice došlo okolo deváté hodiny k dopravní nehodě dvou vozidel. Na…",
+    "canonical_summary": "Na silnici číslo 380 u obce Sokolnice došlo okolo deváté hodiny k dopravní nehodě dvou vozidel. Na místo tak zamířily složky integrovaného záchranného systému.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Jihomoravský kraj",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60462,
+        49.19637
+      ],
+      "latitude": 49.19637,
+      "longitude": 16.60462
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-24T08:28:00+00:00",
+    "last_updated": "2026-12-24T08:28:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311656-na-silnici-cislo-380-u-obce-sokolnice-doslo-okolo-devate-hodiny/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311656-na-silnici-cislo-380-u-obce-sokolnice-doslo-okolo-devate-hodiny/",
+        "source_url": "https://www.pozary.cz/clanek/311656-na-silnici-cislo-380-u-obce-sokolnice-doslo-okolo-devate-hodiny/",
+        "title": "Na silnici číslo 380 u obce Sokolnice došlo okolo deváté hodiny k dopravní nehodě dvou vozidel. Na…",
+        "published_at": "2026-12-24T08:28:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "nehoda",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-fa72a1517e3a",
+    "incident_code": "DZ-20261224-0622-A85F",
+    "title": "Na 207. kilometru dálnice D1 ve směru na Ostravu došlo k dopravní nehodě osobního automobilu, který…",
+    "canonical_summary": "Na 207. kilometru dálnice D1 ve směru na Ostravu došlo k dopravní nehodě osobního automobilu, který narazil do svodidel. Na místo události vyjely složky integrovaného záchranného systému.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Ostrava",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        18.26365,
+        49.82437
+      ],
+      "latitude": 49.82437,
+      "longitude": 18.26365
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-24T06:22:00+00:00",
+    "last_updated": "2026-12-24T06:22:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311655-na-207-kilometru-dalnice-d1-ve-smeru-na-ostravu-doslo-k/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311655-na-207-kilometru-dalnice-d1-ve-smeru-na-ostravu-doslo-k/",
+        "source_url": "https://www.pozary.cz/clanek/311655-na-207-kilometru-dalnice-d1-ve-smeru-na-ostravu-doslo-k/",
+        "title": "Na 207. kilometru dálnice D1 ve směru na Ostravu došlo k dopravní nehodě osobního automobilu, který…",
+        "published_at": "2026-12-24T06:22:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "nehoda",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-948a50726cbf",
+    "incident_code": "DZ-20261223-0755-23F2",
+    "title": "Jeden milion korun je škoda po požáru sauny v Modřicích u Brna",
+    "canonical_summary": "Jednotky z prvního stupně požárního poplachu zasahovaly u požáru sauny v Modřicích u Brna. Ještě před příjezdem hasičů se z objektu bezpečně evakuovalo přes dvacet osob.",
+    "category": "požár",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Modřice",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.61498,
+        49.12805
+      ],
+      "latitude": 49.12805,
+      "longitude": 16.61498
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-23T07:55:00+00:00",
+    "last_updated": "2026-12-23T07:55:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311637-jeden-milion-korun-je-skoda-po-pozaru-sauny-v-modricich-u-brna/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311637-jeden-milion-korun-je-skoda-po-pozaru-sauny-v-modricich-u-brna/",
+        "source_url": "https://www.pozary.cz/clanek/311637-jeden-milion-korun-je-skoda-po-pozaru-sauny-v-modricich-u-brna/",
+        "title": "Jeden milion korun je škoda po požáru sauny v Modřicích u Brna",
+        "published_at": "2026-12-23T07:55:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "požár",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-2399b4ca1a06",
+    "incident_code": "DZ-20261222-1914-7DED",
+    "title": "Na silnici u Bílovic nad Svitavou havaroval osobní automobil mimo komunikaci. Na místě zasahují…",
+    "canonical_summary": "Na silnici u Bílovic nad Svitavou havaroval osobní automobil mimo komunikaci. Na místě zasahují hasiči a policisté, silnice je v místě nehody uzavřena.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Svitavy",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.46712,
+        49.75563
+      ],
+      "latitude": 49.75563,
+      "longitude": 16.46712
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-22T19:14:00+00:00",
+    "last_updated": "2026-12-22T19:14:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311628-na-silnici-u-bilovic-nad-svitavou-havaroval-osobni-automobil/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311628-na-silnici-u-bilovic-nad-svitavou-havaroval-osobni-automobil/",
+        "source_url": "https://www.pozary.cz/clanek/311628-na-silnici-u-bilovic-nad-svitavou-havaroval-osobni-automobil/",
+        "title": "Na silnici u Bílovic nad Svitavou havaroval osobní automobil mimo komunikaci. Na místě zasahují…",
+        "published_at": "2026-12-22T19:14:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "nehoda",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-02328114edda",
+    "incident_code": "DZ-20261221-2254-CB95",
+    "title": "Na silnici číslo 393 u obce Čučice došlo k havárii osobního automobilu, který skončil převrácený.…",
+    "canonical_summary": "Na silnici číslo 393 u obce Čučice došlo k havárii osobního automobilu, který skončil převrácený. Na místě zásahu pracují složky integrovaného záchranného systému, které provádějí záchranné a vyprošťovací práce.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Jihomoravský kraj",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60616,
+        49.19863
+      ],
+      "latitude": 49.19863,
+      "longitude": 16.60616
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-21T22:54:00+00:00",
+    "last_updated": "2026-12-21T22:54:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311606-na-silnici-cislo-393-u-obce-cucice-doslo-k-havarii-osobniho/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311606-na-silnici-cislo-393-u-obce-cucice-doslo-k-havarii-osobniho/",
+        "source_url": "https://www.pozary.cz/clanek/311606-na-silnici-cislo-393-u-obce-cucice-doslo-k-havarii-osobniho/",
+        "title": "Na silnici číslo 393 u obce Čučice došlo k havárii osobního automobilu, který skončil převrácený.…",
+        "published_at": "2026-12-21T22:54:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "havárie",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-48a657544a10",
+    "incident_code": "DZ-20261221-1822-3C12",
+    "title": "Ve Zbýšově zasahovala místní dobrovolná jednotka u vyvráceného stromu u cesty. Hasiči strom…",
+    "canonical_summary": "Ve Zbýšově zasahovala místní dobrovolná jednotka u vyvráceného stromu u cesty. Hasiči strom odstranili s cisternou CAS 20.",
+    "category": "počasí",
+    "severity": "LOW",
+    "region_code": "JMK",
+    "municipality": "Jihomoravský kraj",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60631,
+        49.19715
+      ],
+      "latitude": 49.19715,
+      "longitude": 16.60631
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-21T18:22:00+00:00",
+    "last_updated": "2026-12-21T18:22:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311593-ve-zbysove-zasahovala-mistni-dobrovolna-jednotka-u-vyvraceneho/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311593-ve-zbysove-zasahovala-mistni-dobrovolna-jednotka-u-vyvraceneho/",
+        "source_url": "https://www.pozary.cz/clanek/311593-ve-zbysove-zasahovala-mistni-dobrovolna-jednotka-u-vyvraceneho/",
+        "title": "Ve Zbýšově zasahovala místní dobrovolná jednotka u vyvráceného stromu u cesty. Hasiči strom…",
+        "published_at": "2026-12-21T18:22:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "strom",
+      "severity_label": "Nízká (1)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-7faad4bd63f5",
+    "incident_code": "DZ-20261221-1012-5A3C",
+    "title": "V Gellhornově ulici na okraji Blanska hasiči dnes dopoledne zasahovali u nehody dvou vozidel. Z…",
+    "canonical_summary": "V Gellhornově ulici na okraji Blanska hasiči dnes dopoledne zasahovali u nehody dvou vozidel. Z jednoho auta vyprostili osobu. Místo zajistili proti požáru, uniklé provozní kapaliny zasypali sorbentem a po vyšetření nehody pomohli obnovit provoz kyvadlově. Na místě zasahovaly dvě jednotky.",
+    "category": "požár",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Blansko",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.64574,
+        49.36437
+      ],
+      "latitude": 49.36437,
+      "longitude": 16.64574
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-21T10:12:00+00:00",
+    "last_updated": "2026-12-21T10:12:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311568-v-gellhornove-ulici-na-okraji-blanska-hasici-dnes-dopoledne/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311568-v-gellhornove-ulici-na-okraji-blanska-hasici-dnes-dopoledne/",
+        "source_url": "https://www.pozary.cz/clanek/311568-v-gellhornove-ulici-na-okraji-blanska-hasici-dnes-dopoledne/",
+        "title": "V Gellhornově ulici na okraji Blanska hasiči dnes dopoledne zasahovali u nehody dvou vozidel. Z…",
+        "published_at": "2026-12-21T10:12:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "požár, nehoda, únik",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-212e6de0130b",
+    "incident_code": "DZ-20261221-0655-3C1B",
+    "title": "Hasiči na jihu Moravy zachraňovali windsurfaře i psa uvázlého v rouře",
+    "canonical_summary": "V neděli 20. prosince kolem 15. hodiny vyjeli jihomoravští hasiči k záchraně windsurfaře, který se nedokázal vlastními silami vrátit na břeh dolní nádrže Nové Mlýny u Pavlova. Ve spolupráci s Vodní záchrannou službou jej pomocí člunu dopravili bezpečně na břeh. Na místo zamířil také policejní vrtulník s leteckými záchranáři, jejichž pomoc nakonec nebyla potřeba. Windsurfař vyvázl bez zranění.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "JMK",
+    "municipality": "Jihomoravský kraj",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60923,
+        49.19891
+      ],
+      "latitude": 49.19891,
+      "longitude": 16.60923
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-21T06:55:00+00:00",
+    "last_updated": "2026-12-21T06:55:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311555-hasici-na-jihu-moravy-zachranovali-windsurfare-i-psa-uvazleho-v-roure/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311555-hasici-na-jihu-moravy-zachranovali-windsurfare-i-psa-uvazleho-v-roure/",
+        "source_url": "https://www.pozary.cz/clanek/311555-hasici-na-jihu-moravy-zachranovali-windsurfare-i-psa-uvazleho-v-roure/",
+        "title": "Hasiči na jihu Moravy zachraňovali windsurfaře i psa uvázlého v rouře",
+        "published_at": "2026-12-21T06:55:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "zranění",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-024f0cd997b8",
+    "incident_code": "DZ-20261220-0600-B9D7",
+    "title": "Požár nákladního automobilu likvidovali hasiči v Černovické ulici v Brně, na místě zasahovali také…",
+    "canonical_summary": "Požár nákladního automobilu likvidovali hasiči v Černovické ulici v Brně, na místě zasahovali také policisté. Hořící vozidlo bránilo provozu.",
+    "category": "požár",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Brno",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60368,
+        49.1953
+      ],
+      "latitude": 49.1953,
+      "longitude": 16.60368
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-20T06:00:00+00:00",
+    "last_updated": "2026-12-20T06:00:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311519-pozar-nakladniho-automobilu-likvidovali-hasici-v-cernovicke/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311519-pozar-nakladniho-automobilu-likvidovali-hasici-v-cernovicke/",
+        "source_url": "https://www.pozary.cz/clanek/311519-pozar-nakladniho-automobilu-likvidovali-hasici-v-cernovicke/",
+        "title": "Požár nákladního automobilu likvidovali hasiči v Černovické ulici v Brně, na místě zasahovali také…",
+        "published_at": "2026-12-20T06:00:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "požár",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-0a57f85408a1",
+    "incident_code": "DZ-20261219-1114-B7F1",
+    "title": "V obci Žďár na silnici číslo 37724 zasahovaly krátce po poledni složky integrovaného záchranného…",
+    "canonical_summary": "V obci Žďár na silnici číslo 37724 zasahovaly krátce po poledni složky integrovaného záchranného systému u požáru motorové části nákladního automobilu.",
+    "category": "požár",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Jihomoravský kraj",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60299,
+        49.19192
+      ],
+      "latitude": 49.19192,
+      "longitude": 16.60299
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-19T11:14:00+00:00",
+    "last_updated": "2026-12-19T11:14:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311506-v-obci-zdar-na-silnici-cislo-37724-zasahovaly-kratce-po-poledni/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311506-v-obci-zdar-na-silnici-cislo-37724-zasahovaly-kratce-po-poledni/",
+        "source_url": "https://www.pozary.cz/clanek/311506-v-obci-zdar-na-silnici-cislo-37724-zasahovaly-kratce-po-poledni/",
+        "title": "V obci Žďár na silnici číslo 37724 zasahovaly krátce po poledni složky integrovaného záchranného…",
+        "published_at": "2026-12-19T11:14:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "požár",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-82d063982f23",
+    "incident_code": "DZ-20261218-1650-0427",
+    "title": "V ulici Dr. Milady Horákové ve Znojmě došlo ke střetu osobního automobilu s chodcem. Na místo…",
+    "canonical_summary": "V ulici Dr. Milady Horákové ve Znojmě došlo ke střetu osobního automobilu s chodcem. Na místo vyjeli zdravotníci a policisté, havarované vozidlo tvoří překážku na vozovce a místem je nutné projíždět se zvýšenou opatrností.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Znojmo",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.04675,
+        48.85445
+      ],
+      "latitude": 48.85445,
+      "longitude": 16.04675
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-18T16:50:00+00:00",
+    "last_updated": "2026-12-18T16:50:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311495-v-ulici-dr-milady-horakove-ve-znojme-doslo-ke-stretu-osobniho/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311495-v-ulici-dr-milady-horakove-ve-znojme-doslo-ke-stretu-osobniho/",
+        "source_url": "https://www.pozary.cz/clanek/311495-v-ulici-dr-milady-horakove-ve-znojme-doslo-ke-stretu-osobniho/",
+        "title": "V ulici Dr. Milady Horákové ve Znojmě došlo ke střetu osobního automobilu s chodcem. Na místo…",
+        "published_at": "2026-12-18T16:50:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "nehoda",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-be812c3e44e6",
+    "incident_code": "DZ-20261218-1610-96EC",
+    "title": "V Rybnické ulici v Brně došlo k požáru vozidla. Na místo vyjeli hasiči a policisté, hořící vozidlo…",
+    "canonical_summary": "V Rybnické ulici v Brně došlo k požáru vozidla. Na místo vyjeli hasiči a policisté, hořící vozidlo tvoří překážku na vozovce.",
+    "category": "požár",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Brno",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60465,
+        49.19402
+      ],
+      "latitude": 49.19402,
+      "longitude": 16.60465
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-18T16:10:00+00:00",
+    "last_updated": "2026-12-18T16:10:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311488-v-rybnicke-ulici-v-brne-doslo-k-pozaru-vozidla-na-misto-vyjeli/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311488-v-rybnicke-ulici-v-brne-doslo-k-pozaru-vozidla-na-misto-vyjeli/",
+        "source_url": "https://www.pozary.cz/clanek/311488-v-rybnicke-ulici-v-brne-doslo-k-pozaru-vozidla-na-misto-vyjeli/",
+        "title": "V Rybnické ulici v Brně došlo k požáru vozidla. Na místo vyjeli hasiči a policisté, hořící vozidlo…",
+        "published_at": "2026-12-18T16:10:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "požár",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-7630e1a28033",
+    "incident_code": "DZ-20261218-1530-ECC4",
+    "title": "Na dálnici D2 ve směru na Brno došlo k havárii dodávky. Nehoda si vyžádala zranění, na místo vyjely…",
+    "canonical_summary": "Na dálnici D2 ve směru na Brno došlo k havárii dodávky. Nehoda si vyžádala zranění, na místo vyjely složky integrovaného záchranného systému a havarované vozidlo tvoří překážku na vozovce.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "JMK",
+    "municipality": "Brno",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60609,
+        49.19521
+      ],
+      "latitude": 49.19521,
+      "longitude": 16.60609
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-18T15:30:00+00:00",
+    "last_updated": "2026-12-18T15:30:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311498-na-dalnici-d2-ve-smeru-na-brno-doslo-k-havarii-dodavky-nehoda/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311498-na-dalnici-d2-ve-smeru-na-brno-doslo-k-havarii-dodavky-nehoda/",
+        "source_url": "https://www.pozary.cz/clanek/311498-na-dalnici-d2-ve-smeru-na-brno-doslo-k-havarii-dodavky-nehoda/",
+        "title": "Na dálnici D2 ve směru na Brno došlo k havárii dodávky. Nehoda si vyžádala zranění, na místo vyjely…",
+        "published_at": "2026-12-18T15:30:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "zranění, nehoda, havárie",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-3caa6e26eafc",
+    "incident_code": "DZ-20261218-1154-0FEF",
+    "title": "V ulici Hlavní v Oslavanech došlo k dopravní nehodě osobního automobilu a chodce, při které byla…",
+    "canonical_summary": "V ulici Hlavní v Oslavanech došlo k dopravní nehodě osobního automobilu a chodce, při které byla zraněna jedna osoba.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "JMK",
+    "municipality": "Oslavany",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.33925,
+        49.12137
+      ],
+      "latitude": 49.12137,
+      "longitude": 16.33925
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-18T11:54:00+00:00",
+    "last_updated": "2026-12-18T11:54:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311475-v-ulici-hlavni-v-oslavanech-doslo-k-dopravni-nehode-osobniho/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311475-v-ulici-hlavni-v-oslavanech-doslo-k-dopravni-nehode-osobniho/",
+        "source_url": "https://www.pozary.cz/clanek/311475-v-ulici-hlavni-v-oslavanech-doslo-k-dopravni-nehode-osobniho/",
+        "title": "V ulici Hlavní v Oslavanech došlo k dopravní nehodě osobního automobilu a chodce, při které byla…",
+        "published_at": "2026-12-18T11:54:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "zranění, nehoda",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-49d6d2310d87",
+    "incident_code": "DZ-20261218-1152-02CA",
+    "title": "Na dálnici D1 na 172. km ve směru na Brno aktuálně zasahují složky IZS z důvodu dopravní nehody…",
+    "canonical_summary": "Na dálnici D1 na 172. km ve směru na Brno aktuálně zasahují složky IZS z důvodu dopravní nehody nákladního vozidla a dodávky. Dálnice je uzavřena. Policisté odklání dopravu na 168. km.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Brno",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60989,
+        49.19656
+      ],
+      "latitude": 49.19656,
+      "longitude": 16.60989
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-18T11:52:00+00:00",
+    "last_updated": "2026-12-18T11:52:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311474-na-dalnici-d1-na-172-km-ve-smeru-na-brno-aktualne-zasahuji/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311474-na-dalnici-d1-na-172-km-ve-smeru-na-brno-aktualne-zasahuji/",
+        "source_url": "https://www.pozary.cz/clanek/311474-na-dalnici-d1-na-172-km-ve-smeru-na-brno-aktualne-zasahuji/",
+        "title": "Na dálnici D1 na 172. km ve směru na Brno aktuálně zasahují složky IZS z důvodu dopravní nehody…",
+        "published_at": "2026-12-18T11:52:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "nehoda",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-83299db0f73d",
+    "incident_code": "DZ-20261218-1000-A065",
+    "title": "Na silnici číslo 52 u obce Mikulov došlo k dopravní nehodě dvou osobních automobilů, která se…",
+    "canonical_summary": "Na silnici číslo 52 u obce Mikulov došlo k dopravní nehodě dvou osobních automobilů, která se neobešla bez zranění. Havarovaná vozidla tvoří překážku na vozovce.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "JMK",
+    "municipality": "Mikulov",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.63625,
+        48.80245
+      ],
+      "latitude": 48.80245,
+      "longitude": 16.63625
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-18T10:00:00+00:00",
+    "last_updated": "2026-12-18T10:00:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311476-na-silnici-cislo-52-u-obce-mikulov-doslo-k-dopravni-nehode-dvou/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311476-na-silnici-cislo-52-u-obce-mikulov-doslo-k-dopravni-nehode-dvou/",
+        "source_url": "https://www.pozary.cz/clanek/311476-na-silnici-cislo-52-u-obce-mikulov-doslo-k-dopravni-nehode-dvou/",
+        "title": "Na silnici číslo 52 u obce Mikulov došlo k dopravní nehodě dvou osobních automobilů, která se…",
+        "published_at": "2026-12-18T10:00:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "zranění, nehoda",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-601711a9e6ce",
+    "incident_code": "DZ-20261218-0706-EE00",
+    "title": "V ulici Sportovní v Brně došlo k dopravní nehodě nákladního a osobního automobilu. Na místo…",
+    "canonical_summary": "V ulici Sportovní v Brně došlo k dopravní nehodě nákladního a osobního automobilu. Na místo události vyjely složky integrovaného záchranného systému.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Brno",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60487,
+        49.19719
+      ],
+      "latitude": 49.19719,
+      "longitude": 16.60487
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-18T07:06:00+00:00",
+    "last_updated": "2026-12-18T07:06:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311456-v-ulici-sportovni-v-brne-doslo-k-dopravni-nehode-nakladniho-a/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311456-v-ulici-sportovni-v-brne-doslo-k-dopravni-nehode-nakladniho-a/",
+        "source_url": "https://www.pozary.cz/clanek/311456-v-ulici-sportovni-v-brne-doslo-k-dopravni-nehode-nakladniho-a/",
+        "title": "V ulici Sportovní v Brně došlo k dopravní nehodě nákladního a osobního automobilu. Na místo…",
+        "published_at": "2026-12-18T07:06:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "nehoda",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-47c66dc096ca",
+    "incident_code": "DZ-20261217-1045-441B",
+    "title": "Hasiči z Nových Bránic mají po rozsáhlé opravě opět plně funkční Tatru 815, pomohly peníze z CSG Nadačního fondu i Jihomoravské­ho kraje",
+    "canonical_summary": "Obec Nové Bránice ve spolupráci s jednotkou sboru dobrovolných hasičů Nové Bránice úspěšně realizovala projekt „Oprava Tatry 815 6x6 CAS 24/8200/0 S3R“.",
+    "category": "nehoda",
+    "severity": "LOW",
+    "region_code": "JMK",
+    "municipality": "Nové Bránice",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.43168,
+        49.06976
+      ],
+      "latitude": 49.06976,
+      "longitude": 16.43168
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-17T10:45:00+00:00",
+    "last_updated": "2026-12-17T10:45:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311341-hasici-z-novych-branic-maji-po-rozsahle-oprave-opet-plne-funkcni-tatru-815-pomohly-penize-z-csg-nadacniho-fondu-i-jihomoravskeho-kraje/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311341-hasici-z-novych-branic-maji-po-rozsahle-oprave-opet-plne-funkcni-tatru-815-pomohly-penize-z-csg-nadacniho-fondu-i-jihomoravskeho-kraje/",
+        "source_url": "https://www.pozary.cz/clanek/311341-hasici-z-novych-branic-maji-po-rozsahle-oprave-opet-plne-funkcni-tatru-815-pomohly-penize-z-csg-nadacniho-fondu-i-jihomoravskeho-kraje/",
+        "title": "Hasiči z Nových Bránic mají po rozsáhlé opravě opět plně funkční Tatru 815, pomohly peníze z CSG Nadačního fondu i Jihomoravské­ho kraje",
+        "published_at": "2026-12-17T10:45:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "jiné",
+      "severity_label": "Nízká (1)"
+    }
+  }
+]

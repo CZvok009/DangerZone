@@ -1,0 +1,1110 @@
+/* ==========================================================================
+   DangerZone JMK – Vizuální skiny (pouze design komponent, žádná změna funkčnosti)
+   AKTUÁLNĚ AKTIVNÍ: Neo-Brutalismus (<html data-skin="brutal">)
+   Ostatní skiny (Glass Aurora, Tactical HUD, Minimal Pro) jsou níže dočasně zakomentovány.
+   Všechny prvky zachovávají univerzitní identitu UTB (#F37222) a FAI (#FECB00).
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   PŘEPÍNAČ SKINŮ (Odstraněn na žádost uživatele – aktivní pouze Neo-Brutal)
+   -------------------------------------------------------------------------- */
+.skin-switcher,
+.skin-switcher-toggle,
+.skin-switcher-panel {
+  display: none !important;
+}
+
+
+/* ==========================================================================
+   SKIN 3: NEO-BRUTAL – [AKTIVNÍ STYL]
+   Tlusté obrysy (3-4px), tvrdé posunuté stíny bez blur, nulový border-radius,
+   výrazné plochy UTB Oranžová (#F37222) a FAI Žlutá (#FECB00).
+   ========================================================================== */
+html[data-skin="brutal"] {
+  --bg-card: #1a1a1a;
+  --border-color: #ffffff;
+}
+
+html[data-skin="brutal"] *:not(.leaflet-container *) {
+  font-family: "Space Grotesk", "Arial Black", "Segoe UI", sans-serif;
+}
+
+html[data-skin="brutal"] body {
+  background: #0d0d0d;
+}
+
+/* Postranní panel DangerZone JMK */
+html[data-skin="brutal"] #sidebar {
+  background: #111;
+  border-left: 4px solid #000;
+  box-shadow: -8px 0 0 #F37222;
+}
+
+/* Mobilní úchyt sheetu */
+html[data-skin="brutal"] .mobile-sheet-handle {
+  background: #FECB00;
+  border-bottom: 3px solid #000;
+}
+html[data-skin="brutal"] .mobile-sheet-pill {
+  background: #000;
+  border-radius: 0;
+  height: 6px;
+  width: 44px;
+}
+
+/* Hlavička s UTB & FAI brandingem */
+html[data-skin="brutal"] .header {
+  background: #FECB00;
+  border-top: none;
+  border-image: none;
+  border-bottom: 4px solid #000;
+}
+html[data-skin="brutal"] .brand-title,
+html[data-skin="brutal"] .brand-sub {
+  color: #000 !important;
+}
+html[data-skin="brutal"] .brand-title {
+  font-weight: 900;
+  font-size: 1.15rem;
+  letter-spacing: -0.01em;
+}
+html[data-skin="brutal"] .brand-sub {
+  font-weight: 700;
+  font-size: 0.72rem;
+}
+html[data-skin="brutal"] .brand-icon {
+  background: #000;
+  border: none;
+  border-radius: 0;
+  color: #FECB00;
+  font-weight: 900;
+  box-shadow: 3px 3px 0 #F37222;
+}
+html[data-skin="brutal"] .utb-badge {
+  background: #000;
+  color: #FECB00;
+  border-radius: 0;
+  border: 2px solid #000;
+  font-weight: 900;
+  box-shadow: none;
+}
+html[data-skin="brutal"] .btn-mobile-sheet-toggle {
+  color: #000;
+  border-color: #000;
+  border-width: 2px;
+  font-weight: 900;
+}
+
+/* Navigační záložky - čisté uspořádání se samostatnými SVG ikonami a popisky */
+html[data-skin="brutal"] .nav-tabs {
+  background: #000;
+  border-bottom: 4px solid #000;
+  gap: 3px;
+  padding: 4px;
+  display: flex;
+}
+html[data-skin="brutal"] .nav-tab {
+  flex: 1;
+  min-width: 0;
+  background: #181818;
+  color: #fff;
+  border: 2px solid #fff;
+  border-bottom: 2px solid #fff;
+  font-weight: 900;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  border-radius: 0;
+  padding: 7px 2px 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  transition: all 0.1s ease;
+  line-height: 1.1;
+  cursor: pointer;
+}
+html[data-skin="brutal"] .nav-tab:hover {
+  background: #282828;
+  border-color: #FECB00;
+  color: #FECB00;
+}
+html[data-skin="brutal"] .nav-tab:hover .tab-icon svg {
+  stroke: #FECB00;
+}
+html[data-skin="brutal"] .nav-tab.active {
+  background: #F37222 !important;
+  color: #000 !important;
+  border-color: #fff !important;
+  box-shadow: 2px 2px 0 #fff !important;
+  text-shadow: none;
+}
+html[data-skin="brutal"] .nav-tab.active .tab-icon svg {
+  stroke: #000 !important;
+}
+html[data-skin="brutal"] .nav-tab .tab-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2px;
+}
+html[data-skin="brutal"] .nav-tab .tab-icon svg {
+  stroke: currentColor;
+  display: block;
+}
+html[data-skin="brutal"] .nav-tab .tab-label {
+  font-size: 0.63rem;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+html[data-skin="brutal"] .nav-tab .tab-sub {
+  font-size: 0.54rem;
+  font-weight: 700;
+  opacity: 0.85;
+  letter-spacing: 0;
+  text-transform: none;
+  white-space: nowrap;
+}
+html[data-skin="brutal"] .nav-tab .tab-badge-count {
+  background: #000;
+  color: #FECB00;
+  font-size: 0.60rem;
+  font-weight: 900;
+  padding: 0 4px;
+  border: 1px solid #000;
+  line-height: 1.2;
+}
+html[data-skin="brutal"] .nav-tab.active .tab-badge-count {
+  background: #000;
+  color: #fff;
+  border-color: #000;
+}
+
+/* Výběr území / kraje ČR */
+html[data-skin="brutal"] .region-selector-bar {
+  background: #181818;
+  border: 3px solid #fff;
+  border-radius: 0;
+  box-shadow: 5px 5px 0 #FECB00;
+  padding: 10px;
+  margin-bottom: 12px;
+}
+html[data-skin="brutal"] .region-select-group label {
+  color: #FECB00;
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+}
+html[data-skin="brutal"] .region-filter-banner {
+  background: #111;
+  border: 3px solid #F37222;
+  border-radius: 0;
+  box-shadow: 4px 4px 0 #000;
+}
+
+/* Karty událostí, modulů a sekcí */
+html[data-skin="brutal"] .incident-card,
+html[data-skin="brutal"] .geofence-controls,
+html[data-skin="brutal"] .eval-card,
+html[data-skin="brutal"] .stats-panel-card,
+html[data-skin="brutal"] .stats-section-box,
+html[data-skin="brutal"] .stats-kpi-box,
+html[data-skin="brutal"] .metric-box,
+html[data-skin="brutal"] .mo-card,
+html[data-skin="brutal"] .registry-result-card,
+html[data-skin="brutal"] .registry-legal-card,
+html[data-skin="brutal"] .missing-person-detail-card,
+html[data-skin="brutal"] .admin-box {
+  background: #181818 !important;
+  border: 3px solid #ffffff !important;
+  border-radius: 0 !important;
+  box-shadow: 6px 6px 0 #F37222 !important;
+}
+
+html[data-skin="brutal"] .stats-kpi-box,
+html[data-skin="brutal"] .metric-box {
+  box-shadow: 4px 4px 0 #FECB00 !important;
+}
+
+html[data-skin="brutal"] .incident-card {
+  padding-left: 22px;
+  margin-bottom: 16px;
+  margin-right: 6px;
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+html[data-skin="brutal"] .incident-card::before {
+  width: 10px;
+  border-radius: 0;
+}
+html[data-skin="brutal"] .incident-card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 9px 9px 0 #FECB00 !important;
+}
+html[data-skin="brutal"] .card-title {
+  font-weight: 900;
+  font-size: 0.94rem;
+  letter-spacing: -0.01em;
+}
+
+/* Fotografie pohřešovaných osob a jejich náhledy */
+html[data-skin="brutal"] .missing-person-photo {
+  border: 3px solid #000 !important;
+  border-radius: 0 !important;
+  box-shadow: 5px 5px 0 #FECB00 !important;
+}
+html[data-skin="brutal"] .card-missing-thumb {
+  border: 2px solid #000 !important;
+  border-radius: 0 !important;
+  box-shadow: 2px 2px 0 #fff !important;
+}
+html[data-skin="brutal"] .missing-person-header-tag {
+  border-radius: 0;
+  border: 2px solid #000;
+  font-weight: 900;
+}
+
+/* Závažnosti a štítky */
+html[data-skin="brutal"] .badge {
+  border-radius: 0 !important;
+  border: 2px solid #000 !important;
+  color: #000 !important;
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: 0.68rem;
+  box-shadow: 2px 2px 0 #fff;
+}
+html[data-skin="brutal"] .badge-high   { background: #ef4444; }
+html[data-skin="brutal"] .badge-medium { background: #F37222; }
+html[data-skin="brutal"] .badge-low    { background: #38bdf8; }
+html[data-skin="brutal"] .source-tag {
+  border-radius: 0;
+  border: 1px solid #fff;
+  background: transparent;
+  font-weight: 700;
+}
+
+/* Filtry kategorií událostí - wrap do 2 řad bez horizontálního scrollbaru */
+html[data-skin="brutal"] .filter-bar,
+.filter-bar {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 6px !important;
+  overflow-x: visible !important;
+  padding: 7px 6px !important;
+  background: #000 !important;
+  border: 2px solid #fff !important;
+}
+html[data-skin="brutal"] .filter-chip {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 5px !important;
+  border-radius: 0 !important;
+  border: 2px solid #fff !important;
+  background: #1a1a1a !important;
+  color: #fff !important;
+  font-weight: 800 !important;
+  font-size: 0.72rem !important;
+  padding: 6px 10px !important;
+  box-shadow: 2px 2px 0 #000 !important;
+  white-space: nowrap !important;
+  cursor: pointer !important;
+  transition: all 0.1s ease !important;
+}
+html[data-skin="brutal"] .filter-chip svg {
+  stroke: currentColor;
+  flex-shrink: 0;
+}
+html[data-skin="brutal"] .filter-chip.active {
+  background: #FECB00 !important;
+  color: #000 !important;
+  border-color: #000 !important;
+  box-shadow: 3px 3px 0 #fff !important;
+}
+html[data-skin="brutal"] .filter-chip.active svg {
+  stroke: #000 !important;
+}
+html[data-skin="brutal"] .btn-preset {
+  border-radius: 0 !important;
+  border: 2px solid #fff !important;
+  background: #1a1a1a;
+  color: #fff;
+  font-weight: 800;
+  opacity: 1;
+  box-shadow: 2px 2px 0 #000;
+}
+html[data-skin="brutal"] .filter-chip:not(.active) {
+  color: #cbd5e1 !important;
+  border-color: #666 !important;
+  text-decoration: line-through;
+  box-shadow: none;
+  opacity: 0.85;
+}
+html[data-skin="brutal"] .filter-chip.active {
+  background: #FECB00;
+  color: #000;
+  border-color: #000 !important;
+  box-shadow: 3px 3px 0 #fff;
+}
+html[data-skin="brutal"] .filter-chip.active::before {
+  color: #000;
+}
+
+/* Tlačítka a plovoucí ovládací prvky */
+html[data-skin="brutal"] .btn,
+html[data-skin="brutal"] .btn-sm,
+html[data-skin="brutal"] .badge-region {
+  border-radius: 0 !important;
+  border: 3px solid #000 !important;
+  font-weight: 900;
+  text-transform: uppercase;
+  box-shadow: 4px 4px 0 #000;
+  backdrop-filter: none;
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+html[data-skin="brutal"] .btn:hover,
+html[data-skin="brutal"] .btn-sm:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 #F37222;
+}
+html[data-skin="brutal"] .btn:active,
+html[data-skin="brutal"] .btn-sm:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 #000;
+}
+
+html[data-skin="brutal"] .btn-sm,
+html[data-skin="brutal"] .badge-region {
+  background: #fff;
+  color: #000;
+  font-size: 0.72rem;
+}
+html[data-skin="brutal"] .badge-region strong {
+  color: #F37222;
+}
+html[data-skin="brutal"] .btn-simulate {
+  background: #ef4444;
+  color: #000;
+}
+html[data-skin="brutal"] .btn-admin {
+  background: #FECB00;
+  color: #000;
+}
+html[data-skin="brutal"] .btn-search-registry {
+  background: #38bdf8;
+  color: #000;
+}
+html[data-skin="brutal"] .btn-boundary.active {
+  background: #a3e635;
+  color: #000;
+}
+html[data-skin="brutal"] .btn-primary {
+  background: #F37222 !important;
+  color: #000 !important;
+  border-color: #fff !important;
+  box-shadow: 4px 4px 0 #fff;
+}
+html[data-skin="brutal"] .btn-outline {
+  border-color: #fff !important;
+  box-shadow: 4px 4px 0 #F37222;
+}
+
+/* Formulářové prvky a vyhledávací pole */
+html[data-skin="brutal"] .form-input,
+html[data-skin="brutal"] .region-select {
+  border-radius: 0 !important;
+  border: 3px solid #fff;
+  background: #000;
+  color: #fff;
+  font-weight: 700;
+}
+html[data-skin="brutal"] .form-input:focus,
+html[data-skin="brutal"] .region-select:focus {
+  outline: none;
+  border-color: #FECB00;
+  box-shadow: 4px 4px 0 #FECB00;
+}
+
+/* Vyhledávání v registrech (odcizená vozidla & spisy MSp) */
+html[data-skin="brutal"] .registry-search-wrap {
+  margin-bottom: 14px;
+}
+html[data-skin="brutal"] .registry-input-group {
+  border: 3px solid #000;
+  border-radius: 0;
+  box-shadow: 5px 5px 0 #38bdf8;
+  background: #000;
+}
+html[data-skin="brutal"] .registry-input {
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+html[data-skin="brutal"] #btn-registry-search {
+  border-radius: 0 !important;
+  border-left: 3px solid #000 !important;
+  background: #38bdf8 !important;
+  color: #000 !important;
+  font-weight: 900;
+  box-shadow: none;
+}
+html[data-skin="brutal"] .registry-preset-btn {
+  font-size: 0.7rem;
+  padding: 4px 8px;
+}
+html[data-skin="brutal"] .registry-preset-btn:hover {
+  background: #FECB00;
+  color: #000;
+  border-color: #000 !important;
+}
+html[data-skin="brutal"] .registry-card-stolen {
+  background: #2a0e0e !important;
+  border: 3px solid #ef4444 !important;
+  box-shadow: 6px 6px 0 #ef4444 !important;
+}
+html[data-skin="brutal"] .registry-card-clean {
+  background: #0e2a1e !important;
+  border: 3px solid #10b981 !important;
+  box-shadow: 6px 6px 0 #10b981 !important;
+}
+html[data-skin="brutal"] .registry-card-justice {
+  background: #2a220e !important;
+  border: 3px solid #f59e0b !important;
+  box-shadow: 6px 6px 0 #f59e0b !important;
+}
+html[data-skin="brutal"] .registry-badge-stolen,
+html[data-skin="brutal"] .registry-badge-clean,
+html[data-skin="brutal"] .registry-badge-justice {
+  border-radius: 0 !important;
+  border: 2px solid #000 !important;
+  font-weight: 900;
+  color: #000 !important;
+}
+html[data-skin="brutal"] .registry-badge-stolen  { background: #ef4444; }
+html[data-skin="brutal"] .registry-badge-clean   { background: #10b981; }
+html[data-skin="brutal"] .registry-badge-justice { background: #f59e0b; }
+
+/* Statistiky a Modus Operandi */
+html[data-skin="brutal"] .stats-period-switcher {
+  border-radius: 0;
+  background: #000;
+  border: 2px solid #fff;
+  padding: 3px;
+  gap: 3px;
+}
+html[data-skin="brutal"] .stats-period-btn {
+  border-radius: 0;
+  border: 2px solid transparent;
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: 0.68rem;
+}
+html[data-skin="brutal"] .stats-period-btn.active {
+  background: #F37222;
+  color: #000;
+  border-color: #000;
+  box-shadow: 3px 3px 0 #fff;
+}
+html[data-skin="brutal"] .stats-kpi-val {
+  font-weight: 900;
+  font-size: 1.6rem;
+}
+html[data-skin="brutal"] .stats-mini-badge {
+  border-radius: 0;
+  border: 1px solid #fff;
+  background: #000;
+  color: #FECB00;
+  font-weight: 800;
+}
+html[data-skin="brutal"] .stats-bar-fill,
+html[data-skin="brutal"] .stats-cat-fill {
+  border-radius: 0 !important;
+  border: 2px solid #000;
+}
+html[data-skin="brutal"] .stats-cat-track {
+  border-radius: 0;
+  border: 2px solid #fff;
+  height: 12px;
+  background: #000;
+}
+html[data-skin="brutal"] .mo-header-badge {
+  border-radius: 0;
+  border: 1px solid #000;
+  font-weight: 900;
+}
+
+/* Modální okna a notifikace */
+html[data-skin="brutal"] .modal {
+  border-radius: 0;
+  border: 4px solid #fff;
+  box-shadow: 12px 12px 0 #F37222;
+  background: #111;
+}
+html[data-skin="brutal"] .push-toast {
+  border-radius: 0;
+  border: 3px solid #000;
+  background: #FECB00;
+  box-shadow: 6px 6px 0 #000;
+}
+html[data-skin="brutal"] .push-toast * {
+  color: #000 !important;
+}
+
+/* Leaflet Mapové prvky */
+html[data-skin="brutal"] .leaflet-tile-pane {
+  filter: contrast(1.22) saturate(0.65);
+}
+html[data-skin="brutal"] .leaflet-popup-content-wrapper {
+  border-radius: 0 !important;
+  border: 3px solid #000 !important;
+  box-shadow: 6px 6px 0 #F37222 !important;
+  background: #111 !important;
+  color: #ffffff !important;
+}
+html[data-skin="brutal"] .leaflet-popup-content {
+  color: #ffffff !important;
+  margin: 14px 16px !important;
+  line-height: 1.4 !important;
+}
+html[data-skin="brutal"] .leaflet-popup-content * {
+  /* Zabraňuje zobrazení tmavého textu na černém pozadí popupu */
+}
+html[data-skin="brutal"] .leaflet-popup-content strong {
+  color: #FECB00 !important;
+}
+html[data-skin="brutal"] .leaflet-popup-close-button {
+  color: #ffffff !important;
+  font-size: 1.25rem !important;
+  font-weight: 900 !important;
+  padding: 6px 8px !important;
+  top: 4px !important;
+  right: 4px !important;
+}
+html[data-skin="brutal"] .leaflet-popup-close-button:hover {
+  color: #FECB00 !important;
+}
+html[data-skin="brutal"] .leaflet-popup-tip {
+  display: none;
+}
+html[data-skin="brutal"] .leaflet-tooltip {
+  background: #111 !important;
+  color: #ffffff !important;
+  border: 2px solid #fff !important;
+  border-radius: 0 !important;
+  box-shadow: 3px 3px 0 #F37222 !important;
+  font-weight: 800 !important;
+  font-size: 0.76rem !important;
+}
+html[data-skin="brutal"] .leaflet-bar a {
+  border-radius: 0 !important;
+  border: 2px solid #000 !important;
+  box-shadow: 2px 2px 0 #000;
+  font-weight: 900;
+}
+
+
+/* ==========================================================================
+   [DOČASNĚ ZAKOMENTOVÁNO] OSTATNÍ VIZUÁLNÍ STYLY
+   Dle požadavku uživatele je zachován pouze Neo-Brutal výše. Níže uvedené
+   styly (Skin 1: Glass, Skin 2: HUD, Skin 4: Minimal) jsou dočasně
+   vyřazeny a připraveny pro případnou budoucí reaktivaci.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   SKIN 1: GLASS AURORA (DOČASNĚ ZAKOMENTOVÁNO)
+   --------------------------------------------------------------------------
+html[data-skin="glass"] {
+  --bg-card: rgba(255, 255, 255, 0.055);
+  --border-color: rgba(255, 255, 255, 0.12);
+}
+
+html[data-skin="glass"] body {
+  background:
+    radial-gradient(1200px 600px at 110% -10%, rgba(243, 114, 34, 0.35), transparent 60%),
+    radial-gradient(900px 600px at 80% 120%, rgba(109, 40, 217, 0.35), transparent 60%),
+    #070a12;
+}
+
+html[data-skin="glass"] #sidebar {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.09) 0%, rgba(255, 255, 255, 0.025) 100%), rgba(10, 12, 22, 0.55);
+  backdrop-filter: blur(22px) saturate(160%);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  border-left: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+@media (min-width: 901px) {
+  html[data-skin="glass"] #sidebar {
+    margin: 12px 12px 12px 0;
+    height: calc(100% - 24px);
+    border-radius: 22px;
+    overflow: hidden;
+  }
+}
+
+html[data-skin="glass"] .header {
+  background: transparent;
+  border-top: none;
+  border-image: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+html[data-skin="glass"] .brand-icon {
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(243, 114, 34, 0.18), 0 0 24px rgba(243, 114, 34, 0.7);
+}
+
+html[data-skin="glass"] .nav-tabs {
+  background: rgba(255, 255, 255, 0.04);
+  margin: 10px 12px 0;
+  padding: 4px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  gap: 4px;
+}
+html[data-skin="glass"] .nav-tab {
+  border-bottom: none;
+  border-radius: 10px;
+  font-size: 0.72rem;
+  padding: 8px 4px;
+}
+html[data-skin="glass"] .nav-tab.active {
+  color: #fff;
+  background: linear-gradient(135deg, rgba(243, 114, 34, 0.85), rgba(254, 203, 0, 0.55));
+  box-shadow: 0 6px 18px rgba(243, 114, 34, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  text-shadow: none;
+}
+
+html[data-skin="glass"] .incident-card,
+html[data-skin="glass"] .geofence-controls,
+html[data-skin="glass"] .eval-card,
+html[data-skin="glass"] .stats-panel-card,
+html[data-skin="glass"] .stats-section-box,
+html[data-skin="glass"] .stats-kpi-box,
+html[data-skin="glass"] .metric-box,
+html[data-skin="glass"] .mo-card,
+html[data-skin="glass"] .registry-result-card,
+html[data-skin="glass"] .region-filter-banner {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02)) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 16px !important;
+  backdrop-filter: blur(12px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+html[data-skin="glass"] .incident-card::before {
+  width: auto;
+  height: 3px;
+  right: 0;
+  bottom: auto;
+  border-radius: 16px 16px 0 0;
+  filter: blur(0.3px);
+  box-shadow: 0 0 14px currentColor;
+}
+html[data-skin="glass"] .incident-card:hover {
+  transform: translateY(-3px) scale(1.01);
+  box-shadow: 0 14px 34px rgba(243, 114, 34, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+html[data-skin="glass"] .badge { border-radius: 999px; padding: 2px 9px; backdrop-filter: blur(6px); }
+html[data-skin="glass"] .source-tag { border-radius: 999px; padding: 2px 8px; }
+
+html[data-skin="glass"] .filter-chip {
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+html[data-skin="glass"] .filter-chip.active {
+  background: linear-gradient(135deg, rgba(243, 114, 34, 0.55), rgba(254, 203, 0, 0.3));
+  box-shadow: 0 0 18px rgba(243, 114, 34, 0.45);
+}
+
+html[data-skin="glass"] .btn-sm,
+html[data-skin="glass"] .badge-region,
+html[data-skin="glass"] .skin-switcher-toggle {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(16px) saturate(170%);
+  color: #fff;
+}
+html[data-skin="glass"] .btn-simulate { background: linear-gradient(135deg, rgba(243, 114, 34, 0.9), rgba(220, 38, 38, 0.85)); }
+html[data-skin="glass"] .btn-admin { background: linear-gradient(135deg, rgba(254, 203, 0, 0.95), rgba(245, 165, 0, 0.9)); color: #14161B; }
+
+html[data-skin="glass"] .btn { border-radius: 12px; }
+html[data-skin="glass"] .btn-primary {
+  background: linear-gradient(135deg, #F37222, #FECB00) !important;
+  color: #14161B;
+  box-shadow: 0 8px 22px rgba(243, 114, 34, 0.4);
+}
+html[data-skin="glass"] .form-input,
+html[data-skin="glass"] .region-select {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+}
+html[data-skin="glass"] .stats-bar-fill,
+html[data-skin="glass"] .stats-cat-fill {
+  border-radius: 999px;
+  box-shadow: 0 0 12px rgba(243, 114, 34, 0.55);
+}
+html[data-skin="glass"] .modal {
+  background: rgba(20, 22, 34, 0.7);
+  backdrop-filter: blur(24px);
+  border-radius: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+html[data-skin="glass"] .push-toast { border-radius: 18px; border-width: 1px; backdrop-filter: blur(20px); background: rgba(20, 22, 34, 0.7); }
+html[data-skin="glass"] .leaflet-tile-pane { filter: saturate(0.8) brightness(0.9) hue-rotate(-8deg); }
+-------------------------------------------------------------------------- */
+
+
+/* --------------------------------------------------------------------------
+   SKIN 2: TACTICAL HUD (DOČASNĚ ZAKOMENTOVÁNO)
+   --------------------------------------------------------------------------
+html[data-skin="hud"] {
+  --hud-cyan: #22d3ee;
+  --hud-line: rgba(34, 211, 238, 0.35);
+  --bg-card: rgba(2, 14, 20, 0.85);
+  --border-color: rgba(34, 211, 238, 0.25);
+}
+
+html[data-skin="hud"] *:not(.leaflet-container *) {
+  font-family: "JetBrains Mono", "Cascadia Mono", Consolas, "Courier New", monospace;
+}
+
+html[data-skin="hud"] body { background: #010608; }
+
+html[data-skin="hud"] #sidebar {
+  background:
+    repeating-linear-gradient(0deg, rgba(34, 211, 238, 0.035) 0 1px, transparent 1px 3px),
+    linear-gradient(180deg, #03121a 0%, #010608 100%);
+  border-left: 1px solid var(--hud-line);
+  box-shadow: -10px 0 40px rgba(34, 211, 238, 0.08);
+}
+
+html[data-skin="hud"] .header {
+  background: transparent;
+  border-top: 2px solid var(--utb-orange);
+  border-image: none;
+  border-bottom: 1px dashed var(--hud-line);
+}
+html[data-skin="hud"] .brand-icon {
+  border-radius: 0;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  background: var(--utb-orange);
+  box-shadow: none;
+  border: none;
+  padding-top: 8px;
+}
+html[data-skin="hud"] .brand-title { text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.95rem; }
+html[data-skin="hud"] .brand-sub { color: var(--hud-cyan); letter-spacing: 0.04em; }
+html[data-skin="hud"] .brand-sub::before { content: "▮ SYS ONLINE · "; color: #4ade80; }
+html[data-skin="hud"] .utb-badge { border-radius: 0; background: transparent; color: var(--utb-fai-yellow); border: 1px solid var(--utb-fai-yellow); box-shadow: none; }
+
+html[data-skin="hud"] .nav-tabs { background: transparent; border-bottom: 1px solid var(--hud-line); }
+html[data-skin="hud"] .nav-tab {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.66rem;
+  color: rgba(34, 211, 238, 0.55);
+  border-bottom: 2px solid transparent;
+}
+html[data-skin="hud"] .nav-tab.active {
+  color: var(--hud-cyan);
+  background: linear-gradient(180deg, transparent, rgba(34, 211, 238, 0.12));
+  border-bottom-color: var(--hud-cyan);
+  text-shadow: 0 0 8px rgba(34, 211, 238, 0.8);
+}
+html[data-skin="hud"] .nav-tab.active::before { content: "[ "; }
+html[data-skin="hud"] .nav-tab.active::after { content: " ]"; }
+
+// Rohové závorky na panelech
+html[data-skin="hud"] .incident-card,
+html[data-skin="hud"] .geofence-controls,
+html[data-skin="hud"] .eval-card,
+html[data-skin="hud"] .stats-panel-card,
+html[data-skin="hud"] .stats-section-box,
+html[data-skin="hud"] .stats-kpi-box,
+html[data-skin="hud"] .metric-box,
+html[data-skin="hud"] .mo-card,
+html[data-skin="hud"] .registry-result-card,
+html[data-skin="hud"] .region-filter-banner {
+  border-radius: 0 !important;
+  background:
+    linear-gradient(var(--hud-cyan), var(--hud-cyan)) top left / 10px 1px no-repeat,
+    linear-gradient(var(--hud-cyan), var(--hud-cyan)) top left / 1px 10px no-repeat,
+    linear-gradient(var(--hud-cyan), var(--hud-cyan)) bottom right / 10px 1px no-repeat,
+    linear-gradient(var(--hud-cyan), var(--hud-cyan)) bottom right / 1px 10px no-repeat,
+    rgba(2, 14, 20, 0.85) !important;
+  border: 1px solid rgba(34, 211, 238, 0.18) !important;
+  box-shadow: none;
+}
+
+html[data-skin="hud"] .incident-card::before { width: 3px; box-shadow: 0 0 10px currentColor; }
+html[data-skin="hud"] .card-high::before { color: #ef4444; }
+html[data-skin="hud"] .card-medium::before { color: #F37222; }
+html[data-skin="hud"] .card-low::before { color: #3b82f6; }
+html[data-skin="hud"] .incident-card:hover {
+  transform: none;
+  border-color: var(--hud-cyan) !important;
+  box-shadow: 0 0 0 1px var(--hud-cyan), 0 0 22px rgba(34, 211, 238, 0.2);
+}
+html[data-skin="hud"] .card-title { text-transform: uppercase; font-size: 0.8rem; letter-spacing: 0.02em; }
+
+html[data-skin="hud"] .badge,
+html[data-skin="hud"] .source-tag {
+  border-radius: 0;
+  letter-spacing: 0.08em;
+}
+html[data-skin="hud"] .badge-high { background: transparent; box-shadow: 0 0 8px rgba(239, 68, 68, 0.6); animation: hudBlink 1.6s steps(2) infinite; }
+@keyframes hudBlink { 50% { opacity: 0.55; } }
+
+html[data-skin="hud"] .filter-chip,
+html[data-skin="hud"] .btn-preset,
+html[data-skin="hud"] .btn,
+html[data-skin="hud"] .btn-sm,
+html[data-skin="hud"] .badge-region,
+html[data-skin="hud"] .skin-switcher-toggle,
+html[data-skin="hud"] .form-input,
+html[data-skin="hud"] .region-select {
+  border-radius: 0 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+html[data-skin="hud"] .filter-chip { background: transparent; border-color: var(--hud-line); color: rgba(34, 211, 238, 0.7); font-size: 0.66rem; }
+html[data-skin="hud"] .filter-chip.active {
+  background: rgba(34, 211, 238, 0.12);
+  border-color: var(--hud-cyan);
+  color: var(--hud-cyan);
+  box-shadow: inset 0 0 12px rgba(34, 211, 238, 0.25);
+}
+html[data-skin="hud"] .filter-chip.active::before { content: "■ "; color: var(--hud-cyan); }
+
+html[data-skin="hud"] .btn-sm,
+html[data-skin="hud"] .badge-region,
+html[data-skin="hud"] .skin-switcher-toggle {
+  background: rgba(1, 8, 12, 0.92);
+  border: 1px solid var(--hud-line);
+  color: var(--hud-cyan);
+  font-size: 0.7rem;
+  box-shadow: 0 0 14px rgba(34, 211, 238, 0.12);
+}
+html[data-skin="hud"] .btn-simulate { border-color: #F37222; color: #F37222; background: rgba(243, 114, 34, 0.08); }
+html[data-skin="hud"] .btn-admin { border-color: #FECB00; color: #FECB00; background: rgba(254, 203, 0, 0.06); }
+html[data-skin="hud"] .btn-primary {
+  background: transparent !important;
+  border: 1px solid #F37222 !important;
+  color: #F37222 !important;
+}
+html[data-skin="hud"] .btn-primary:hover { background: rgba(243, 114, 34, 0.15) !important; box-shadow: 0 0 18px rgba(243, 114, 34, 0.35); }
+html[data-skin="hud"] .form-input,
+html[data-skin="hud"] .region-select { background: #010608; border-color: var(--hud-line); color: var(--hud-cyan); }
+
+html[data-skin="hud"] .stats-kpi-val,
+html[data-skin="hud"] .metric-value { color: var(--hud-cyan) !important; text-shadow: 0 0 10px rgba(34, 211, 238, 0.6); }
+html[data-skin="hud"] .stats-kpi-label { text-transform: uppercase; letter-spacing: 0.08em; }
+html[data-skin="hud"] .stats-bar-fill,
+html[data-skin="hud"] .stats-cat-fill {
+  border-radius: 0 !important;
+  background: repeating-linear-gradient(90deg, var(--hud-cyan) 0 4px, transparent 4px 6px) !important;
+  box-shadow: 0 0 8px rgba(34, 211, 238, 0.5);
+}
+html[data-skin="hud"] .stats-bar-fill { background: repeating-linear-gradient(0deg, var(--hud-cyan) 0 3px, transparent 3px 5px) !important; }
+
+html[data-skin="hud"] .modal { border-radius: 0; border: 1px solid var(--hud-cyan); background: #020d12; box-shadow: 0 0 40px rgba(34, 211, 238, 0.2); }
+html[data-skin="hud"] .push-toast { border-radius: 0; background: #020d12; }
+html[data-skin="hud"] .live-dot { border-radius: 0; background: #4ade80; box-shadow: 0 0 8px #4ade80; }
+
+html[data-skin="hud"] .leaflet-tile-pane { filter: grayscale(1) sepia(1) hue-rotate(150deg) saturate(2.2) brightness(0.65) contrast(1.15); }
+html[data-skin="hud"] #map::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 400;
+  background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.18) 0 1px, transparent 1px 3px);
+}
+-------------------------------------------------------------------------- */
+
+
+/* --------------------------------------------------------------------------
+   SKIN 4: MINIMAL PRO (DOČASNĚ ZAKOMENTOVÁNO)
+   --------------------------------------------------------------------------
+html[data-skin="minimal"] {
+  --bg-card: #15171c;
+  --border-color: #23262e;
+  --text-muted: #8b8f98;
+}
+html[data-skin="minimal"] *:not(.leaflet-container *) {
+  font-family: "Inter", "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+}
+html[data-skin="minimal"] body { background: #0b0c0f; }
+
+html[data-skin="minimal"] #sidebar {
+  background: #0f1115;
+  border-left: 1px solid #1f2229;
+  box-shadow: none;
+}
+@media (min-width: 901px) {
+  html[data-skin="minimal"] #sidebar { width: 440px; }
+}
+html[data-skin="minimal"] .header {
+  background: #0f1115;
+  border-top: none;
+  border-image: none;
+  border-bottom: 1px solid #1f2229;
+  padding: 18px 20px;
+}
+html[data-skin="minimal"] .brand-icon {
+  width: 30px; height: 30px;
+  border-radius: 8px;
+  background: #F37222;
+  border: none;
+  box-shadow: none;
+  font-size: 15px;
+}
+html[data-skin="minimal"] .brand-title { font-weight: 650; letter-spacing: -0.02em; }
+html[data-skin="minimal"] .utb-badge { background: #1d2027; color: #FECB00; box-shadow: none; border: 1px solid #2a2e37; }
+
+html[data-skin="minimal"] .nav-tabs {
+  background: transparent;
+  border-bottom: 1px solid #1f2229;
+  padding: 0 12px;
+  gap: 2px;
+}
+html[data-skin="minimal"] .nav-tab {
+  flex: 0 1 auto;
+  padding: 12px 10px;
+  font-weight: 500;
+  font-size: 0.74rem;
+  color: #8b8f98;
+  border-bottom: 2px solid transparent;
+}
+html[data-skin="minimal"] .nav-tab:hover { background: transparent; color: #e5e7eb; border-bottom-color: transparent; }
+html[data-skin="minimal"] .nav-tab.active {
+  background: transparent;
+  color: #fff;
+  border-bottom-color: #F37222;
+  text-shadow: none;
+}
+
+html[data-skin="minimal"] .tab-content { padding: 20px; }
+
+html[data-skin="minimal"] .incident-card,
+html[data-skin="minimal"] .geofence-controls,
+html[data-skin="minimal"] .eval-card,
+html[data-skin="minimal"] .stats-panel-card,
+html[data-skin="minimal"] .stats-section-box,
+html[data-skin="minimal"] .stats-kpi-box,
+html[data-skin="minimal"] .metric-box,
+html[data-skin="minimal"] .mo-card,
+html[data-skin="minimal"] .registry-result-card,
+html[data-skin="minimal"] .region-filter-banner {
+  background: #15171c !important;
+  border: 1px solid #23262e !important;
+  border-radius: 12px !important;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+html[data-skin="minimal"] .stats-panel-card { background: transparent !important; border: none !important; box-shadow: none; padding: 0; }
+
+html[data-skin="minimal"] .incident-card { padding: 14px 16px 14px 18px; }
+html[data-skin="minimal"] .incident-card::before {
+  width: 6px; height: 6px;
+  top: 19px; left: 8px; bottom: auto;
+  border-radius: 50%;
+}
+html[data-skin="minimal"] .incident-card:hover {
+  transform: none;
+  border-color: #3a3f4b !important;
+  background: #191b21 !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+html[data-skin="minimal"] .card-title { font-weight: 550; color: #f3f4f6; }
+
+html[data-skin="minimal"] .badge {
+  border-radius: 6px;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+  border: none !important;
+}
+html[data-skin="minimal"] .badge-high { background: rgba(239, 68, 68, 0.12); color: #f87171; }
+html[data-skin="minimal"] .badge-medium { background: rgba(243, 114, 34, 0.12); color: #fb923c; }
+html[data-skin="minimal"] .badge-low { background: rgba(59, 130, 246, 0.12); color: #60a5fa; }
+html[data-skin="minimal"] .source-tag { background: #1d2027; color: #a1a5ae; border-radius: 6px; }
+
+// Segmentovaný ovladač pro filtry
+html[data-skin="minimal"] .filter-bar {
+  background: #15171c;
+  border: 1px solid #23262e;
+  border-radius: 10px;
+  padding: 3px;
+  gap: 2px;
+}
+html[data-skin="minimal"] .filter-chip {
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: #8b8f98;
+  font-weight: 500;
+  opacity: 1;
+}
+html[data-skin="minimal"] .filter-chip:hover { background: #1d2027; color: #e5e7eb; }
+html[data-skin="minimal"] .filter-chip.active {
+  background: #262a33;
+  color: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  font-weight: 600;
+}
+html[data-skin="minimal"] .filter-chip.active::before { color: #F37222; }
+html[data-skin="minimal"] .filter-toggle-hint { border-left: none; background: transparent; padding-left: 2px; margin-top: 6px; }
+
+html[data-skin="minimal"] .btn-sm,
+html[data-skin="minimal"] .badge-region,
+html[data-skin="minimal"] .skin-switcher-toggle {
+  background: rgba(15, 17, 21, 0.92);
+  border: 1px solid #2a2e37;
+  border-radius: 10px;
+  color: #e5e7eb;
+  font-weight: 500;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+html[data-skin="minimal"] .badge-region { border-left: 1px solid #2a2e37; }
+html[data-skin="minimal"] .btn-simulate,
+html[data-skin="minimal"] .btn-admin { background: #F37222; color: #fff; border-color: #F37222; }
+html[data-skin="minimal"] .btn { border-radius: 10px; font-weight: 550; }
+html[data-skin="minimal"] .btn-primary { background: #f3f4f6 !important; color: #0b0c0f !important; }
+html[data-skin="minimal"] .btn-primary:hover { background: #ffffff !important; }
+html[data-skin="minimal"] .btn-preset { border-radius: 8px; background: #15171c; border-color: #2a2e37; }
+
+html[data-skin="minimal"] .form-input,
+html[data-skin="minimal"] .region-select {
+  background: #0b0c0f;
+  border: 1px solid #2a2e37;
+  border-radius: 10px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+html[data-skin="minimal"] .form-input:focus,
+html[data-skin="minimal"] .region-select:focus {
+  outline: none;
+  border-color: #F37222;
+  box-shadow: 0 0 0 3px rgba(243, 114, 34, 0.18);
+}
+
+html[data-skin="minimal"] .stats-kpi-label { text-transform: none; letter-spacing: 0; font-weight: 500; }
+html[data-skin="minimal"] .stats-kpi-val { font-weight: 650; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+html[data-skin="minimal"] .stats-bar-fill { border-radius: 4px 4px 0 0 !important; background: #F37222 !important; opacity: 0.85; }
+html[data-skin="minimal"] .stats-bar-fill:hover { opacity: 1; }
+html[data-skin="minimal"] .stats-cat-track { height: 6px; border-radius: 999px; background: #1d2027; }
+html[data-skin="minimal"] .stats-cat-fill { border-radius: 999px; }
+
+html[data-skin="minimal"] .incident-category-header { border-left: none !important; padding-left: 0; background: transparent; text-transform: uppercase; font-size: 0.68rem; letter-spacing: 0.08em; color: #8b8f98; }
+
+html[data-skin="minimal"] .modal { border-radius: 16px; background: #0f1115; border: 1px solid #23262e; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7); }
+html[data-skin="minimal"] .push-toast { border-radius: 12px; border: 1px solid #2a2e37; border-left: 3px solid var(--accent-red); background: #0f1115; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6); }
+html[data-skin="minimal"] .live-dot { box-shadow: 0 0 0 3px rgba(243, 114, 34, 0.25); animation: none; }
+html[data-skin="minimal"] .leaflet-tile-pane { filter: grayscale(0.85) brightness(0.85); }
+-------------------------------------------------------------------------- */
+
+@media (max-width: 900px) {
+  .skin-switcher { bottom: auto; top: 70px; }
+}
