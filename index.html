@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DangerZone – Přehled incidentů</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-hover: #263449;
+      --border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --high-bg: rgba(239, 68, 68, 0.16);
+      --high-text: #fca5a5;
+      --high-border: rgba(239, 68, 68, 0.4);
+      --med-bg: rgba(245, 158, 11, 0.16);
+      --med-text: #fcd34d;
+      --med-border: rgba(245, 158, 11, 0.4);
+      --low-bg: rgba(34, 197, 94, 0.16);
+      --low-text: #86efac;
+      --low-border: rgba(34, 197, 94, 0.4);
+      --accent: #38bdf8;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.75rem;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .stat-label {
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .stat-value {
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+
+    .stat-high .stat-value { color: var(--high-text); }
+    .stat-med .stat-value { color: var(--med-text); }
+    .stat-low .stat-value { color: var(--low-text); }
+
+    .filters {
+      display: grid;
+      grid-template-columns: 2fr repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    @media (max-width: 768px) {
+      .filters { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 480px) {
+      .filters { grid-template-columns: 1fr; }
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.9rem;
+    }
+
+    input:focus, select:focus {
+      outline: 2px solid var(--accent);
+      outline-offset: -1px;
+    }
+
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      padding: 12px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      background: rgba(15, 23, 42, 0.5);
+      white-space: nowrap;
+    }
+
+    tbody tr:hover {
+      background: var(--surface-hover);
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      white-space: nowrap;
+      border: 1px solid transparent;
+    }
+
+    .badge-high { background: var(--high-bg); color: var(--high-text); border-color: var(--high-border); }
+    .badge-med  { background: var(--med-bg);  color: var(--med-text);  border-color: var(--med-border); }
+    .badge-low  { background: var(--low-bg);  color: var(--low-text);  border-color: var(--low-border); }
+
+    .time-cell {
+      white-space: nowrap;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .empty {
+      text-align: center;
+      padding: 32px;
+      color: var(--muted);
+    }
+
+    tr.highlight-high {
+      background: rgba(239, 68, 68, 0.08);
+    }
+
+    .hidden { display: none !important; }
+
+    /* Admin panel & modal */
+    .admin-panel {
+      background: var(--surface);
+      border: 1px solid var(--accent);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 20px;
+    }
+
+    .admin-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .admin-header h2 {
+      margin: 0;
+      font-size: 1rem;
+      color: var(--accent);
+    }
+
+    .admin-toggles {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+    }
+
+    .toggle-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    .toggle-item input[type="checkbox"] {
+      width: auto;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    .btn {
+      padding: 7px 14px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+
+    .btn:hover { border-color: var(--accent); }
+    .btn-primary { background: var(--accent); color: #0f172a; border-color: var(--accent); font-weight: 600; }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.78);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+    }
+
+    .modal {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      width: 100%;
+      max-width: 340px;
+    }
+
+    .modal h3 { margin: 0 0 12px; font-size: 1.1rem; }
+    .modal-field { margin-bottom: 10px; }
+    .modal-error { color: var(--high-text); font-size: 0.82rem; min-height: 1.2em; margin-bottom: 8px; }
+    .modal-actions { display: flex; justify-content: flex-end; gap: 8px; }
+
+    footer {
+      margin-top: 32px;
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .secret-trigger {
+      cursor: default;
+      user-select: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1 id="app-title" class="secret-trigger">DangerZone</h1>
+      <div class="subtitle" id="status">Načítání dat…</div>
+    </header>
+
+    <section id="admin-panel" class="admin-panel hidden">
+      <div class="admin-header">
+        <h2>Administrace funkcí</h2>
+        <button class="btn" id="admin-logout">Odhlásit se</button>
+      </div>
+      <div class="admin-toggles">
+        <label class="toggle-item"><input type="checkbox" id="opt-stats" /> Zobrazit statistiky</label>
+        <label class="toggle-item"><input type="checkbox" id="opt-filters" /> Zobrazit vyhledávání a filtry</label>
+        <label class="toggle-item"><input type="checkbox" id="opt-source" /> Zobrazit sloupec Zdroj</label>
+        <label class="toggle-item"><input type="checkbox" id="opt-jmk-only" /> Pouze Jihomoravský kraj</label>
+        <label class="toggle-item"><input type="checkbox" id="opt-highlight" /> Zvýraznit vysoké nebezpečí</label>
+      </div>
+    </section>
+
+    <section class="stats" id="stats-section">
+      <div class="stat-card">
+        <div class="stat-label">Celkem zobrazeno</div>
+        <div class="stat-value" id="stat-total">0</div>
+      </div>
+      <div class="stat-card stat-high">
+        <div class="stat-label">Vysoká (3)</div>
+        <div class="stat-value" id="stat-high">0</div>
+      </div>
+      <div class="stat-card stat-med">
+        <div class="stat-label">Střední (2)</div>
+        <div class="stat-value" id="stat-med">0</div>
+      </div>
+      <div class="stat-card stat-low">
+        <div class="stat-label">Nízká (1)</div>
+        <div class="stat-value" id="stat-low">0</div>
+      </div>
+    </section>
+
+    <section class="filters" id="filters-section">
+      <input type="search" id="search" placeholder="Hledat v názvu, městě nebo typu…" />
+      <select id="filter-region"><option value="">Všechny kraje</option></select>
+      <select id="filter-severity">
+        <option value="">Všechny úrovně</option>
+        <option value="Vysoká (3)">Vysoká (3)</option>
+        <option value="Střední (2)">Střední (2)</option>
+        <option value="Nízká (1)">Nízká (1)</option>
+      </select>
+      <select id="filter-source"><option value="">Všechny zdroje</option></select>
+    </section>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Čas</th>
+            <th>Úroveň</th>
+            <th>Událost</th>
+            <th>Kraj</th>
+            <th>Město / Okres</th>
+            <th>Typ</th>
+            <th class="col-source">Zdroj</th>
+          </tr>
+        </thead>
+        <tbody id="table-body">
+          <tr><td colspan="7" class="empty">Načítání incidentů…</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <footer>
+      DangerZone <span id="secret-dot" class="secret-trigger">•</span> Přehled událostí
+    </footer>
+  </div>
+
+  <div id="login-modal" class="modal-backdrop hidden">
+    <form id="login-form" class="modal">
+      <h3>Přihlášení administrátora</h3>
+      <div class="modal-field">
+        <input type="text" id="login-user" placeholder="Uživatelské jméno" autocomplete="username" required />
+      </div>
+      <div class="modal-field">
+        <input type="password" id="login-pass" placeholder="Heslo" autocomplete="current-password" required />
+      </div>
+      <div id="login-error" class="modal-error"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn" id="login-cancel">Zrušit</button>
+        <button type="submit" class="btn btn-primary">Přihlásit</button>
+      </div>
+    </form>
+  </div>
+
+  <script>
+    let allIncidents = [];
+
+    const DEFAULT_CONFIG = {
+      showStats: true,
+      showFilters: true,
+      showSource: true,
+      jmkOnly: false,
+      highlightHigh: true,
+    };
+
+    let config = loadConfig();
+    let isAdmin = sessionStorage.getItem("dz_admin") === "1";
+
+    function loadConfig() {
+      try {
+        return { ...DEFAULT_CONFIG, ...JSON.parse(localStorage.getItem("dz_config") || "{}") };
+      } catch {
+        return { ...DEFAULT_CONFIG };
+      }
+    }
+
+    function saveConfig() {
+      localStorage.setItem("dz_config", JSON.stringify(config));
+    }
+
+    function applyConfig() {
+      document.getElementById("stats-section").classList.toggle("hidden", !config.showStats);
+      document.getElementById("filters-section").classList.toggle("hidden", !config.showFilters);
+      document.querySelectorAll(".col-source").forEach((el) =>
+        el.classList.toggle("hidden", !config.showSource)
+      );
+      document.getElementById("admin-panel").classList.toggle("hidden", !isAdmin);
+
+      document.getElementById("opt-stats").checked = config.showStats;
+      document.getElementById("opt-filters").checked = config.showFilters;
+      document.getElementById("opt-source").checked = config.showSource;
+      document.getElementById("opt-jmk-only").checked = config.jmkOnly;
+      document.getElementById("opt-highlight").checked = config.highlightHigh;
+    }
+
+    async function sha256(text) {
+      const data = new TextEncoder().encode(text);
+      const hash = await crypto.subtle.digest("SHA-256", data);
+      return [...new Uint8Array(hash)].map((b) => b.toString(16).padStart(2, "0")).join("");
+    }
+
+    // SHA-256("admin:admin")
+    const ADMIN_HASH = "8da193366e1554c08b2870c50f737b9587c3372b656151c4a96028af26f51334";
+
+    function openLoginModal() {
+      if (isAdmin) return;
+      document.getElementById("login-error").textContent = "";
+      document.getElementById("login-user").value = "";
+      document.getElementById("login-pass").value = "";
+      document.getElementById("login-modal").classList.remove("hidden");
+      document.getElementById("login-user").focus();
+    }
+
+    function closeLoginModal() {
+      document.getElementById("login-modal").classList.add("hidden");
+    }
+
+    function parseSemicolonCSV(text) {
+      // Remove UTF-8 BOM if present
+      const clean = text.replace(/^\uFEFF/, "").trim();
+      if (!clean) return [];
+
+      const rows = [];
+      let row = [];
+      let cell = "";
+      let inQuotes = false;
+
+      for (let i = 0; i < clean.length; i++) {
+        const ch = clean[i];
+        const next = clean[i + 1];
+
+        if (ch === '"') {
+          if (inQuotes && next === '"') {
+            cell += '"';
+            i++;
+          } else {
+            inQuotes = !inQuotes;
+          }
+        } else if (ch === ";" && !inQuotes) {
+          row.push(cell.trim());
+          cell = "";
+        } else if ((ch === "\n" || ch === "\r") && !inQuotes) {
+          if (ch === "\r" && next === "\n") i++;
+          row.push(cell.trim());
+          if (row.some((v) => v !== "")) rows.push(row);
+          row = [];
+          cell = "";
+        } else {
+          cell += ch;
+        }
+      }
+      if (cell.length > 0 || row.length > 0) {
+        row.push(cell.trim());
+        if (row.some((v) => v !== "")) rows.push(row);
+      }
+
+      if (rows.length < 2) return [];
+      const headers = rows[0];
+      return rows.slice(1).map((cols) => {
+        const obj = {};
+        headers.forEach((h, idx) => {
+          obj[h] = cols[idx] ?? "";
+        });
+        return obj;
+      });
+    }
+
+    function severityClass(sev) {
+      if (sev.includes("(3)")) return "badge-high";
+      if (sev.includes("(2)")) return "badge-med";
+      return "badge-low";
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function populateSelect(id, values) {
+      const select = document.getElementById(id);
+      const unique = [...new Set(values.filter(Boolean))].sort((a, b) =>
+        a.localeCompare(b, "cs")
+      );
+      unique.forEach((val) => {
+        const opt = document.createElement("option");
+        opt.value = val;
+        opt.textContent = val;
+        select.appendChild(opt);
+      });
+    }
+
+    function render() {
+      const q = document.getElementById("search").value.toLowerCase().trim();
+      const region = document.getElementById("filter-region").value;
+      const severity = document.getElementById("filter-severity").value;
+      const source = document.getElementById("filter-source").value;
+
+      const filtered = allIncidents.filter((item) => {
+        if (config.jmkOnly && item["KRAJ"] !== "Jihomoravský kraj") return false;
+        if (region && item["KRAJ"] !== region) return false;
+        if (severity && item["ÚROVEŇ NEBEZPEČÍ"] !== severity) return false;
+        if (source && item["ZDROJ"] !== source) return false;
+        if (q) {
+          const hay = `${item["NÁZEV"]} ${item["MĚSTO / OKRES"]} ${item["TYP PŘESTUPKU"]} ${item["KRAJ"]}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      document.getElementById("stat-total").textContent = filtered.length;
+      document.getElementById("stat-high").textContent = filtered.filter((i) =>
+        (i["ÚROVEŇ NEBEZPEČÍ"] || "").includes("(3)")
+      ).length;
+      document.getElementById("stat-med").textContent = filtered.filter((i) =>
+        (i["ÚROVEŇ NEBEZPEČÍ"] || "").includes("(2)")
+      ).length;
+      document.getElementById("stat-low").textContent = filtered.filter((i) =>
+        (i["ÚROVEŇ NEBEZPEČÍ"] || "").includes("(1)")
+      ).length;
+
+      const tbody = document.getElementById("table-body");
+      if (filtered.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="7" class="empty">Žádné odpovídající záznamy.</td></tr>';
+        return;
+      }
+
+      tbody.innerHTML = filtered
+        .map((item) => {
+          const isHigh = (item["ÚROVEŇ NEBEZPEČÍ"] || "").includes("(3)");
+          const rowClass = config.highlightHigh && isHigh ? ' class="highlight-high"' : "";
+          const sourceClass = config.showSource ? "col-source" : "col-source hidden";
+          return `
+        <tr${rowClass}>
+          <td class="time-cell">${escapeHtml(item["ČAS"])}</td>
+          <td><span class="badge ${severityClass(item["ÚROVEŇ NEBEZPEČÍ"] || "")}">${escapeHtml(item["ÚROVEŇ NEBEZPEČÍ"])}</span></td>
+          <td>${escapeHtml(item["NÁZEV"])}</td>
+          <td>${escapeHtml(item["KRAJ"])}</td>
+          <td>${escapeHtml(item["MĚSTO / OKRES"])}</td>
+          <td>${escapeHtml(item["TYP PŘESTUPKU"])}</td>
+          <td class="${sourceClass}">${escapeHtml(item["ZDROJ"])}</td>
+        </tr>`;
+        })
+        .join("");
+    }
+
+    async function init() {
+      try {
+        const res = await fetch(`incidents.csv?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const text = await res.text();
+        allIncidents = parseSemicolonCSV(text).sort((a, b) =>
+          (b["ČAS"] || "").localeCompare(a["ČAS"] || "")
+        );
+
+        populateSelect("filter-region", allIncidents.map((i) => i["KRAJ"]));
+        populateSelect("filter-source", allIncidents.map((i) => i["ZDROJ"]));
+
+        document.getElementById("status").textContent =
+          `Načteno ${allIncidents.length} událostí z incidents.csv`;
+        render();
+      } catch (err) {
+        document.getElementById("status").textContent = "Chyba při načítání incidents.csv";
+        document.getElementById("table-body").innerHTML =
+          `<tr><td colspan="7" class="empty">Nepodařilo se načíst data (${escapeHtml(err.message)}). Pokud soubor otevíráš lokálně přes file://, spusť ho přes GitHub Pages nebo lokální web server.</td></tr>`;
+      }
+    }
+
+    ["search", "filter-region", "filter-severity", "filter-source"].forEach((id) => {
+      document.getElementById(id).addEventListener("input", render);
+      document.getElementById(id).addEventListener("change", render);
+    });
+
+    // Skryté spuštění přihlášení: 3x klik na nadpis "DangerZone", 3x klik na tečku v patičce, nebo Ctrl+Shift+A
+    let clickCount = 0;
+    let clickTimer = null;
+    function handleSecretClick() {
+      clickCount++;
+      clearTimeout(clickTimer);
+      clickTimer = setTimeout(() => (clickCount = 0), 700);
+      if (clickCount >= 3) {
+        clickCount = 0;
+        openLoginModal();
+      }
+    }
+    document.getElementById("app-title").addEventListener("click", handleSecretClick);
+    document.getElementById("secret-dot").addEventListener("click", handleSecretClick);
+    document.addEventListener("keydown", (e) => {
+      if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === "a") {
+        e.preventDefault();
+        openLoginModal();
+      }
+    });
+
+    document.getElementById("login-cancel").addEventListener("click", closeLoginModal);
+    document.getElementById("login-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const user = document.getElementById("login-user").value.trim();
+      const pass = document.getElementById("login-pass").value;
+      const hash = await sha256(`${user}:${pass}`);
+      if (hash === ADMIN_HASH) {
+        isAdmin = true;
+        sessionStorage.setItem("dz_admin", "1");
+        closeLoginModal();
+        applyConfig();
+      } else {
+        document.getElementById("login-error").textContent = "Neplatné přihlašovací údaje.";
+      }
+    });
+
+    document.getElementById("admin-logout").addEventListener("click", () => {
+      isAdmin = false;
+      sessionStorage.removeItem("dz_admin");
+      applyConfig();
+    });
+
+    const toggleMap = {
+      "opt-stats": "showStats",
+      "opt-filters": "showFilters",
+      "opt-source": "showSource",
+      "opt-jmk-only": "jmkOnly",
+      "opt-highlight": "highlightHigh",
+    };
+    Object.entries(toggleMap).forEach(([id, key]) => {
+      document.getElementById(id).addEventListener("change", (e) => {
+        config[key] = e.target.checked;
+        saveConfig();
+        applyConfig();
+        render();
+      });
+    });
+
+    applyConfig();
+    init();
+  </script>
+</body>
+</html>
