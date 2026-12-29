@@ -1,5 +1,93 @@
 [
   {
+    "id": "live-tydenik_policie-0cc2bf0ec317",
+    "incident_code": "DZ-20261229-0302-7EDB",
+    "title": "Mladý řidič dostal na Šumpersku smyk a se škodovkou se převrátil přes střechu",
+    "canonical_summary": "V pátek 25. prosince odpoledne vyjížděli dopravní policisté k nehodě nahlášené v katastru obce Lukavice. Mladý řidič vozidla Škoda Roomster jel po silnici č. I/44, ve směru od obce Libivá, směrem na Zábřeh. Při projíždění ostré táhlé pravotočivé zatáčky pravděpodobně nepřizpůsobil rychlost jízdy daným okolnostem a na mokrém povrchu vozovky dostal smyk, vyjel vpravo mimo […] Zdroj",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "OLK",
+    "municipality": "Šumperk",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.96729,
+        49.96494
+      ],
+      "latitude": 49.96494,
+      "longitude": 16.96729
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-29T03:02:32+00:00",
+    "last_updated": "2026-12-29T03:02:32+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/mlady-ridic-dostal-na-sumpersku-smyk-a-se-skodovkou-se-prevratil-pres-strechu/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542423",
+        "source_url": "https://tydenikpolicie.cz/mlady-ridic-dostal-na-sumpersku-smyk-a-se-skodovkou-se-prevratil-pres-strechu/",
+        "title": "Mladý řidič dostal na Šumpersku smyk a se škodovkou se převrátil přes střechu",
+        "published_at": "2026-12-29T03:02:32+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "OLK",
+      "detected_types": "nehoda, havárie",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-a727dca39f8b",
+    "incident_code": "DZ-20261228-2302-EC92",
+    "title": "Senior v hyundaii naboural v Prostějově do všeho, co mu stálo v cestě",
+    "canonical_summary": "V neděli dopoledne jel řidič s osobním vozidlem značky Hyundai po ulici Plumlovská v Prostějově, ve směru z centra města. Z dosud nezjištěných příčin vyjel vpravo mimo komunikaci na travnatý pás a přilehlou cyklostezku. Po ujetí několika desítek metrů vjel na kruhový objezd, kde narazil do sloupu veřejného osvětlení, který porazil. Poté s vozidlem pokračoval […] Zdroj",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "OLK",
+    "municipality": "Prostějov",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        17.11498,
+        49.46903
+      ],
+      "latitude": 49.46903,
+      "longitude": 17.11498
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-28T23:02:00+00:00",
+    "last_updated": "2026-12-28T23:02:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/senior-v-hyundaii-naboural-v-prostejove-do-vseho-co-mu-stalo-v-ceste/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542429",
+        "source_url": "https://tydenikpolicie.cz/senior-v-hyundaii-naboural-v-prostejove-do-vseho-co-mu-stalo-v-ceste/",
+        "title": "Senior v hyundaii naboural v Prostějově do všeho, co mu stálo v cestě",
+        "published_at": "2026-12-28T23:02:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "OLK",
+      "detected_types": "nehoda, havárie",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
     "id": "live-tydenik_policie-d925caaedbab",
     "incident_code": "DZ-20261228-2105-62F2",
     "title": "V pražských Letňanech byl u přechodu nalezen mrtvý člověk",
@@ -437,94 +525,6 @@
       "region_code": "JMK",
       "detected_types": "jiné",
       "severity_label": "Nízká (1)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-0b6fd55b0cb0",
-    "incident_code": "DZ-20261228-1352-85D3",
-    "title": "Mladík ve škodovce měl při předjíždění na Strakonicku srazit cyklistu. Ten na místě zemřel",
-    "canonical_summary": "K tragické dopravní nehodě došlo v pondělí, krátce před jednou hodinou odpoledne, u Katovic na Strakonicku. Podle prvotních informací z místa nehody měl dvaadvacetiletý řidič škodovky předjíždět kolonu vozidel a srazit cyklistu, který jel ve svém jízdním pruhu. Cyklista střet bohužel nepřežil. „Cyklista utrpěl po střetu s osobním automobilem vážná mnohočetná poranění neslučitelná se životem. […] Zdroj",
-    "category": "nehoda",
-    "severity": "HIGH",
-    "region_code": "JHC",
-    "municipality": "Strakonice",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        13.90163,
-        49.26383
-      ],
-      "latitude": 49.26383,
-      "longitude": 13.90163
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-28T13:52:55+00:00",
-    "last_updated": "2026-12-28T13:52:55+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/mladik-ve-skodovce-mel-pri-predjizdeni-na-strakonicku-srazit-cyklistu-ten-na-miste-zemrel/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542459",
-        "source_url": "https://tydenikpolicie.cz/mladik-ve-skodovce-mel-pri-predjizdeni-na-strakonicku-srazit-cyklistu-ten-na-miste-zemrel/",
-        "title": "Mladík ve škodovce měl při předjíždění na Strakonicku srazit cyklistu. Ten na místě zemřel",
-        "published_at": "2026-12-28T13:52:55+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "JHC",
-      "detected_types": "úmrtí, zranění, nehoda",
-      "severity_label": "Vysoká (3)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-82f2cfe24286",
-    "incident_code": "DZ-20261228-1313-489E",
-    "title": "Policisté v Olomouci pátrají po pohřešovaném muži. Naposledy byl viděn před Vánoci, když venčil psa",
-    "canonical_summary": "Policisté pátrají po Martinu Alkovi (nar. 1992), který byl naposledy viděn 23. prosince 2026, přibližně ve 20:20 hodin, u svého bydliště v ulici 17. listopadu v Olomouci. V té době měl u sebe psa plemene zlatý retrívr, kterého vedl na vodítku. Pohřešovaný se následujícího dne nedostavil na vánoční rodinné setkání, pro rodinu je nekontaktní a […] Zdroj",
-    "category": "pohřešovaní",
-    "severity": "HIGH",
-    "region_code": "OLK",
-    "municipality": "Olomouc",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        17.24954,
-        49.59278
-      ],
-      "latitude": 49.59278,
-      "longitude": 17.24954
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-28T13:13:21+00:00",
-    "last_updated": "2026-12-28T13:13:21+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/policiste-v-olomouci-patraji-po-pohresovanem-muzi-naposledy-byl-viden-pred-vanoci-kdyz-vencil-psa/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542455",
-        "source_url": "https://tydenikpolicie.cz/policiste-v-olomouci-patraji-po-pohresovanem-muzi-naposledy-byl-viden-pred-vanoci-kdyz-vencil-psa/",
-        "title": "Policisté v Olomouci pátrají po pohřešovaném muži. Naposledy byl viděn před Vánoci, když venčil psa",
-        "published_at": "2026-12-28T13:13:21+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "OLK",
-      "detected_types": "pátrání",
-      "severity_label": "Vysoká (3)"
     }
   },
   {
