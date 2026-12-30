@@ -1,5 +1,49 @@
 [
   {
+    "id": "live-tydenik_policie-279fc3ea051a",
+    "incident_code": "DZ-20261230-0302-D636",
+    "title": "Celníci na mezinárodní poště v Praze zajistili neschválené léky ze zahraničí",
+    "canonical_summary": "Pracovníci Celního úřadu v Praze zaznamenali v období od ledna do listopadu letošního roku na mezinárodní poště 677 případů dovozu léčivých přípravků, které nesplňovaly podmínky pro propuštění do volného oběhu. Z tohoto počtu obsahovalo 376 zásilek humánní léčivé přípravky a dalších 301 zásilek veterinární léčivé přípravky. Podezřelý obsah zásilek je zpravidla odhalen při rentgenové kontrole. […] Zdroj",
+    "category": "kriminalita",
+    "severity": "LOW",
+    "region_code": "PHA",
+    "municipality": "Praha",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.44105,
+        50.07467
+      ],
+      "latitude": 50.07467,
+      "longitude": 14.44105
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-30T03:02:34+00:00",
+    "last_updated": "2026-12-30T03:02:34+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/celnici-na-mezinarodni-poste-v-praze-zajistili-neschvalene-leky-ze-zahranici/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542609",
+        "source_url": "https://tydenikpolicie.cz/celnici-na-mezinarodni-poste-v-praze-zajistili-neschvalene-leky-ze-zahranici/",
+        "title": "Celníci na mezinárodní poště v Praze zajistili neschválené léky ze zahraničí",
+        "published_at": "2026-12-30T03:02:34+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "PHA",
+      "detected_types": "jiné",
+      "severity_label": "Nízká (1)"
+    }
+  },
+  {
     "id": "live-tydenik_policie-6d24704d4e24",
     "incident_code": "DZ-20261229-2302-4352",
     "title": "Policisté na Plzeňsku museli i během Vánoc řešit další případy podvodů",
@@ -613,50 +657,6 @@
       "region_code": "HKK",
       "detected_types": "vražda, zranění",
       "severity_label": "Vysoká (3)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-675fd7ef062f",
-    "incident_code": "DZ-20261229-0746-9E28",
-    "title": "Řecký řidič bulharského kamionu vjel ve Vamberku do zákazu. Zpátky pak couval tři hodiny",
-    "canonical_summary": "Před několika dny řešila Městská policie Vamberk poměrně neobvyklou situaci na Podřezově. Řidič kamionu, občan Řecka, nerespektoval zákaz vjezdu, přestože je doplněn dodatkovou tabulkou ve čtyřech jazycích. S kamionem se dostal až do nejužšího místa obce, kde uvázl. Jeho další cestu zastavili místní občané, kteří na situaci upozornili. Na místo dorazila hlídka Městské policie Vamberk, […] Zdroj",
-    "category": "kriminalita",
-    "severity": "LOW",
-    "region_code": "HKK",
-    "municipality": "Rychnovsko",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        15.82933,
-        50.2105
-      ],
-      "latitude": 50.2105,
-      "longitude": 15.82933
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-29T07:46:06+00:00",
-    "last_updated": "2026-12-29T07:46:06+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/recky-ridic-bulharskeho-kamionu-vjel-ve-vamberku-do-zakazu-zpatky-pak-couval-tri-hodiny/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542559",
-        "source_url": "https://tydenikpolicie.cz/recky-ridic-bulharskeho-kamionu-vjel-ve-vamberku-do-zakazu-zpatky-pak-couval-tri-hodiny/",
-        "title": "Řecký řidič bulharského kamionu vjel ve Vamberku do zákazu. Zpátky pak couval tři hodiny",
-        "published_at": "2026-12-29T07:46:06+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "HKK",
-      "detected_types": "jiné",
-      "severity_label": "Nízká (1)"
     }
   },
   {
