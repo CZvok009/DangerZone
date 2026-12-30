@@ -1,5 +1,93 @@
 [
   {
+    "id": "live-tydenik_policie-6d24704d4e24",
+    "incident_code": "DZ-20261229-2302-4352",
+    "title": "Policisté na Plzeňsku museli i během Vánoc řešit další případy podvodů",
+    "canonical_summary": "Vánoční svátky jsou pro tento rok za námi a plzeňští policisté bohužel i letos v tomto čase přijali několik oznámení o nevítané nadílce. Jednalo se o internetové podvody, jenž proběhly pod legendami, které se pravidelně opakují, jako např. legenda o potomkovi, který je v nouzi a potřebuje rychle peníze nebo neodeslané zboží, které již kupující […] Zdroj",
+    "category": "kriminalita",
+    "severity": "LOW",
+    "region_code": "PLK",
+    "municipality": "Plzeň",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        13.37324,
+        49.7398
+      ],
+      "latitude": 49.7398,
+      "longitude": 13.37324
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-29T23:02:51+00:00",
+    "last_updated": "2026-12-29T23:02:51+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/policiste-na-plzensku-museli-i-behem-vanoc-resit-dalsi-pripady-podvodu/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542617",
+        "source_url": "https://tydenikpolicie.cz/policiste-na-plzensku-museli-i-behem-vanoc-resit-dalsi-pripady-podvodu/",
+        "title": "Policisté na Plzeňsku museli i během Vánoc řešit další případy podvodů",
+        "published_at": "2026-12-29T23:02:51+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "PLK",
+      "detected_types": "podvod",
+      "severity_label": "Nízká (1)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-a54d3ac73d42",
+    "incident_code": "DZ-20261229-2044-B56E",
+    "title": "Na silnici číslo 42120 u Mikulova došlo k havárii osobního automobilu, který narazil do stromu.…",
+    "canonical_summary": "Na silnici číslo 42120 u Mikulova došlo k havárii osobního automobilu, který narazil do stromu. Dopravní nehoda si vyžádala také zranění osob, na místo tak vyjely všechny základní složky IZS.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "JMK",
+    "municipality": "Mikulov",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.64007,
+        48.80226
+      ],
+      "latitude": 48.80226,
+      "longitude": 16.64007
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-29T20:44:00+00:00",
+    "last_updated": "2026-12-29T20:44:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311878-na-silnici-cislo-42120-u-mikulova-doslo-k-havarii-osobniho/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311878-na-silnici-cislo-42120-u-mikulova-doslo-k-havarii-osobniho/",
+        "source_url": "https://www.pozary.cz/clanek/311878-na-silnici-cislo-42120-u-mikulova-doslo-k-havarii-osobniho/",
+        "title": "Na silnici číslo 42120 u Mikulova došlo k havárii osobního automobilu, který narazil do stromu.…",
+        "published_at": "2026-12-29T20:44:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "zranění, nehoda, havárie, strom",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
     "id": "live-pozary_jmk-202259296b96",
     "incident_code": "DZ-20261229-1844-3899",
     "title": "V ulici Veselská ve Strážnici došlo k dopravní nehodě osobního automobilu a cyklisty. Na místo…",
@@ -569,50 +657,6 @@
       "region_code": "HKK",
       "detected_types": "jiné",
       "severity_label": "Nízká (1)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-6f9397d0ceed",
-    "incident_code": "DZ-20261229-0730-26B9",
-    "title": "Záchranáři na Opavsku resuscitovali seniora po pádu z výšky. I přes jejich veškerou snahu zemřel při transportu do nemocnice",
-    "canonical_summary": "V pondělí 28. prosince zasahovaly týmy ZZS MSK na Opavsku u muže po pádu z výšky. Událost byla operačnímu středisku nahlášena po osmé hodině ranní z obce Skrochovice. K zásahu byl vyslán krnovský tým rychlé zdravotnické pomoci a vrtulník LZS z Ostravy. Třiaosmdesátiletý muž měl spadnout ze střechy, z výšky okolo sedmi metrů. Po události […] Zdroj",
-    "category": "kriminalita",
-    "severity": "HIGH",
-    "region_code": "MSK",
-    "municipality": "Opava",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        17.90418,
-        49.94022
-      ],
-      "latitude": 49.94022,
-      "longitude": 17.90418
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-29T07:30:29+00:00",
-    "last_updated": "2026-12-29T07:30:29+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/zachranari-na-opavsku-resuscitovali-seniora-po-padu-z-vysky-i-pres-jejich-veskerou-snahu-zemrel-pri-transportu-do-nemocnice/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542551",
-        "source_url": "https://tydenikpolicie.cz/zachranari-na-opavsku-resuscitovali-seniora-po-padu-z-vysky-i-pres-jejich-veskerou-snahu-zemrel-pri-transportu-do-nemocnice/",
-        "title": "Záchranáři na Opavsku resuscitovali seniora po pádu z výšky. I přes jejich veškerou snahu zemřel při transportu do nemocnice",
-        "published_at": "2026-12-29T07:30:29+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "MSK",
-      "detected_types": "úmrtí, zástava oběhu",
-      "severity_label": "Vysoká (3)"
     }
   },
   {
@@ -1713,50 +1757,6 @@
       "region_code": "JMK",
       "detected_types": "požár",
       "severity_label": "Střední (2)"
-    }
-  },
-  {
-    "id": "live-pozary_jmk-7630e1a28033",
-    "incident_code": "DZ-20261218-1530-ECC4",
-    "title": "Na dálnici D2 ve směru na Brno došlo k havárii dodávky. Nehoda si vyžádala zranění, na místo vyjely…",
-    "canonical_summary": "Na dálnici D2 ve směru na Brno došlo k havárii dodávky. Nehoda si vyžádala zranění, na místo vyjely složky integrovaného záchranného systému a havarované vozidlo tvoří překážku na vozovce.",
-    "category": "nehoda",
-    "severity": "HIGH",
-    "region_code": "JMK",
-    "municipality": "Brno",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        16.60609,
-        49.19521
-      ],
-      "latitude": 49.19521,
-      "longitude": 16.60609
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-18T15:30:00+00:00",
-    "last_updated": "2026-12-18T15:30:00+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "POZARY_JMK"
-    ],
-    "source_url": "https://www.pozary.cz/clanek/311498-na-dalnici-d2-ve-smeru-na-brno-doslo-k-havarii-dodavky-nehoda/",
-    "sources": [
-      {
-        "source_name": "POZARY_JMK",
-        "source_id": "https://www.pozary.cz/clanek/311498-na-dalnici-d2-ve-smeru-na-brno-doslo-k-havarii-dodavky-nehoda/",
-        "source_url": "https://www.pozary.cz/clanek/311498-na-dalnici-d2-ve-smeru-na-brno-doslo-k-havarii-dodavky-nehoda/",
-        "title": "Na dálnici D2 ve směru na Brno došlo k havárii dodávky. Nehoda si vyžádala zranění, na místo vyjely…",
-        "published_at": "2026-12-18T15:30:00+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Požáry.cz (JMK)",
-      "region_code": "JMK",
-      "detected_types": "zranění, nehoda, havárie",
-      "severity_label": "Vysoká (3)"
     }
   }
 ]
