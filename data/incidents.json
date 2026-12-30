@@ -1,9 +1,405 @@
 [
   {
-    "id": "live-tydenik_policie-279fc3ea051a",
-    "incident_code": "DZ-20261230-0302-D636",
-    "title": "Celníci na mezinárodní poště v Praze zajistili neschválené léky ze zahraničí",
-    "canonical_summary": "Pracovníci Celního úřadu v Praze zaznamenali v období od ledna do listopadu letošního roku na mezinárodní poště 677 případů dovozu léčivých přípravků, které nesplňovaly podmínky pro propuštění do volného oběhu. Z tohoto počtu obsahovalo 376 zásilek humánní léčivé přípravky a dalších 301 zásilek veterinární léčivé přípravky. Podezřelý obsah zásilek je zpravidla odhalen při rentgenové kontrole. […] Zdroj",
+    "id": "live-tydenik_policie-aa1a5c6c1a17",
+    "incident_code": "DZ-20261230-1502-1B8F",
+    "title": "Podvod za milion korun tentokrát falešným policistům a bankéřovi nevyšel",
+    "canonical_summary": "V úterý se na liberecké policisty obrátila žena středního věku z Českolipska potom, co pojala podezření, že se stala obětí podvodu. Díky tomu, že ho včas prohlédla, nevznikla jí žádná škoda. Vše začalo téhož dne ráno, když jí po telefonu kontaktovala falešná policistka a sdělila jí, že si jistý muž na plnou moc oznamovatelky vzal […] Zdroj",
+    "category": "kriminalita",
+    "severity": "LOW",
+    "region_code": "LBK",
+    "municipality": "Českolipsko",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        15.053,
+        50.77005
+      ],
+      "latitude": 50.77005,
+      "longitude": 15.053
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-30T15:02:31+00:00",
+    "last_updated": "2026-12-30T15:02:31+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/podvod-za-milion-korun-tentokrat-falesnym-policistum-a-bankerovi-nevysel/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542681",
+        "source_url": "https://tydenikpolicie.cz/podvod-za-milion-korun-tentokrat-falesnym-policistum-a-bankerovi-nevysel/",
+        "title": "Podvod za milion korun tentokrát falešným policistům a bankéřovi nevyšel",
+        "published_at": "2026-12-30T15:02:31+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "LBK",
+      "detected_types": "podvod",
+      "severity_label": "Nízká (1)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-e4833a915cb9",
+    "incident_code": "DZ-20261230-1405-827B",
+    "title": "Policisté hledají svědky dvou nehod, ke kterým došlo na dálnici D3",
+    "canonical_summary": "K první nehodě došlo dne 12. prosince, v čase 15:12 – 15:40 hodin, na dálnici D3, na 124. kilometru, ve směru jízdy na České Budějovice, konkrétně v zadní části parkoviště benzinové čerpací stanice MOL. Dosud nezjištěný řidič v neznámém vozidle pravděpodobně při parkování do vyznačeného parkovacího stání poškodil levou část zde zaparkovaného osobního automobilu značky […] Zdroj",
+    "category": "kriminalita",
+    "severity": "MEDIUM",
+    "region_code": "JHC",
+    "municipality": "České Budějovice",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.4714,
+        48.97568
+      ],
+      "latitude": 48.97568,
+      "longitude": 14.4714
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-30T14:05:50+00:00",
+    "last_updated": "2026-12-30T14:05:50+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/policiste-hledaji-svedky-dvou-nehod-ke-kterym-doslo-na-dalnici-d3/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542683",
+        "source_url": "https://tydenikpolicie.cz/policiste-hledaji-svedky-dvou-nehod-ke-kterym-doslo-na-dalnici-d3/",
+        "title": "Policisté hledají svědky dvou nehod, ke kterým došlo na dálnici D3",
+        "published_at": "2026-12-30T14:05:50+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "JHC",
+      "detected_types": "nehoda, vandalismus",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-ab73cce165a6",
+    "incident_code": "DZ-20261230-1356-C2AA",
+    "title": "Při rozepři měl zbraní mířit na hlavu jinému muži. Podezřelého vypátrali chomutovští strážníci",
+    "canonical_summary": "Oznámení o rozepři mezi dvěma muži, při níž měl jeden z nich vytáhnout střelnou zbraň, přijalo operační středisko městské policie v Chomutově. Na místo okamžitě vyrazilo několik hlídek. Muži se zde již nenacházeli, jejich pohyb však zaznamenala obsluha městského kamerového dohlížecího systému. Díky spolupráci s kamerovým systémem a informaci od kolemjdoucího se strážníkům podařilo jednoho […] Zdroj",
+    "category": "kriminalita",
+    "severity": "LOW",
+    "region_code": "ULK",
+    "municipality": "Chomutov",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        13.41725,
+        50.45813
+      ],
+      "latitude": 50.45813,
+      "longitude": 13.41725
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-30T13:56:05+00:00",
+    "last_updated": "2026-12-30T13:56:05+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/pri-rozepri-mel-zbrani-mirit-na-hlavu-jinemu-muzi-podezreleho-vypatrali-chomutovsti-straznici/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542670",
+        "source_url": "https://tydenikpolicie.cz/pri-rozepri-mel-zbrani-mirit-na-hlavu-jinemu-muzi-podezreleho-vypatrali-chomutovsti-straznici/",
+        "title": "Při rozepři měl zbraní mířit na hlavu jinému muži. Podezřelého vypátrali chomutovští strážníci",
+        "published_at": "2026-12-30T13:56:05+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "ULK",
+      "detected_types": "jiné",
+      "severity_label": "Nízká (1)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-bd19cbe99921",
+    "incident_code": "DZ-20261230-1352-0AEE",
+    "title": "Řidič passatu problikl šoféra před sebou, aby ho upozornil na zbytečně rozsvícenou mlhovku. Ten ho za to vytáhl z auta a zbil ho",
+    "canonical_summary": "Policisté z obvodního oddělení v Boršově nad Vltavou se zabývají případem napadení, ke kterému došlo dne 16. prosince, kolem 19:20 hodin, na silnici č. 155 ve směru od Českého Krumlova na České Budějovice. Konkrétně poblíž rybníka Štilec jela za sebou dvě vozidla. Řidič jedoucí vpředu byl zezadu jedoucím řidičem, který řídil automobil zn. VW Passat […] Zdroj",
+    "category": "kriminalita",
+    "severity": "HIGH",
+    "region_code": "JHC",
+    "municipality": "České Budějovice",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.47268,
+        48.97448
+      ],
+      "latitude": 48.97448,
+      "longitude": 14.47268
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-30T13:52:53+00:00",
+    "last_updated": "2026-12-30T13:52:53+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/ridic-passatu-problikl-sofera-pred-sebou-aby-ho-upozornil-na-zbytecne-rozsvicenou-mlhovku-ten-ho-za-to-vytahl-z-auta-a-zbil-ho/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542668",
+        "source_url": "https://tydenikpolicie.cz/ridic-passatu-problikl-sofera-pred-sebou-aby-ho-upozornil-na-zbytecne-rozsvicenou-mlhovku-ten-ho-za-to-vytahl-z-auta-a-zbil-ho/",
+        "title": "Řidič passatu problikl šoféra před sebou, aby ho upozornil na zbytečně rozsvícenou mlhovku. Ten ho za to vytáhl z auta a zbil ho",
+        "published_at": "2026-12-30T13:52:53+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "JHC",
+      "detected_types": "pátrání",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-f8451424c548",
+    "incident_code": "DZ-20261230-1344-03A5",
+    "title": "Pražští policisté pátrají po dvou dívkách, které se nevrátily z vycházky",
+    "canonical_summary": "Policisté pátrají po dvou mladých dívkách, které se nevrátily z povolené vycházky z výchovného zařízení. U jedné z nich hrozí, že by mohla chtít spáchat sebevraždu. Pohřešované dívky Nella Frühbauerová (7. 10. 2013) a Adéla Pavlíková (14. 8. 2012) odešly z výchovného zařízení v ulici U Michelského lesa v Praze 4 v úterý, po třetí […] Zdroj",
+    "category": "pohřešovaní",
+    "severity": "HIGH",
+    "region_code": "PHA",
+    "municipality": "Praha",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.43982,
+        50.07417
+      ],
+      "latitude": 50.07417,
+      "longitude": 14.43982
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-30T13:44:50+00:00",
+    "last_updated": "2026-12-30T13:44:50+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/prazsti-policiste-patraji-po-dvou-divkach-ktere-se-nevratily-z-vychazky/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542664",
+        "source_url": "https://tydenikpolicie.cz/prazsti-policiste-patraji-po-dvou-divkach-ktere-se-nevratily-z-vychazky/",
+        "title": "Pražští policisté pátrají po dvou dívkách, které se nevrátily z vycházky",
+        "published_at": "2026-12-30T13:44:50+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "PHA",
+      "detected_types": "pátrání",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-9b79628e14a3",
+    "incident_code": "DZ-20261230-1343-F1E0",
+    "title": "Policisté v Plzni vyjížděli k muži, který zvracel z okna. Na místě zjistili, že je celostátně hledaný",
+    "canonical_summary": "Na tísňové lince 158 přijali policisté v úterý dopoledne oznámení, že na chodbě 7. patra bytového domu v ulici Heyrovského v Plzni z okna zvrací muž, který v tomto domě nebydlí. Na místo vyjela hlídka policistů speciální pořádkové jednotky. Vzhledem k mužově stálé zdravotní indispozici přivolali policisté zdravotnickou záchrannou službu. Mezitím ho ztotožnili a z […] Zdroj",
+    "category": "pohřešovaní",
+    "severity": "LOW",
+    "region_code": "PLK",
+    "municipality": "Plzeň",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        13.37421,
+        49.74127
+      ],
+      "latitude": 49.74127,
+      "longitude": 13.37421
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-30T13:43:12+00:00",
+    "last_updated": "2026-12-30T13:43:12+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/policiste-v-plzni-vyjizdeli-k-muzi-ktery-zvracel-z-okna-na-miste-zjistili-ze-je-celostatne-hledany/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542662",
+        "source_url": "https://tydenikpolicie.cz/policiste-v-plzni-vyjizdeli-k-muzi-ktery-zvracel-z-okna-na-miste-zjistili-ze-je-celostatne-hledany/",
+        "title": "Policisté v Plzni vyjížděli k muži, který zvracel z okna. Na místě zjistili, že je celostátně hledaný",
+        "published_at": "2026-12-30T13:43:12+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "PLK",
+      "detected_types": "jiné",
+      "severity_label": "Nízká (1)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-9ee023b5e847",
+    "incident_code": "DZ-20261230-1036-34EE",
+    "title": "V ulici Bubeníčkova v Brně došlo k nehodě osobního automobilu a chodce. Na místě zasahují složky…",
+    "canonical_summary": "V ulici Bubeníčkova v Brně došlo k nehodě osobního automobilu a chodce. Na místě zasahují složky integrovaného záchranného systému, které provádějí záchranné a vyprošťovací práce.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Brno",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60424,
+        49.19549
+      ],
+      "latitude": 49.19549,
+      "longitude": 16.60424
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-30T10:36:00+00:00",
+    "last_updated": "2026-12-30T10:36:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311897-v-ulici-bubenickova-v-brne-doslo-k-nehode-osobniho-automobilu-a/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311897-v-ulici-bubenickova-v-brne-doslo-k-nehode-osobniho-automobilu-a/",
+        "source_url": "https://www.pozary.cz/clanek/311897-v-ulici-bubenickova-v-brne-doslo-k-nehode-osobniho-automobilu-a/",
+        "title": "V ulici Bubeníčkova v Brně došlo k nehodě osobního automobilu a chodce. Na místě zasahují složky…",
+        "published_at": "2026-12-30T10:36:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "nehoda",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-f4bf4f22a16f",
+    "incident_code": "DZ-20261230-1030-C99D",
+    "title": "Muž na nádraží v Havířově střílel z nelegálně držené zbraně",
+    "canonical_summary": "Krajští kriminalisté i nadále prověřují souvislosti případu úterní střelby na nádraží v Havířově. Vytěžují další svědky a pracují s veškerými informacemi. Zabývají se také okolnostmi, které této tragické události předcházely. Kriminalisté již v úterý zahájili úkony trestního řízení pro podezření ze zvlášť závažného zločinu vraždy ve stadiu pokusu, přibylo podezření z přečinu nedovoleného ozbrojování. Bylo […] Zdroj",
+    "category": "kriminalita",
+    "severity": "HIGH",
+    "region_code": "MSK",
+    "municipality": "Havířov",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        18.43437,
+        49.77718
+      ],
+      "latitude": 49.77718,
+      "longitude": 18.43437
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-30T10:30:48+00:00",
+    "last_updated": "2026-12-30T10:30:48+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/muz-na-nadrazi-v-havirove-strilel-z-nelegalne-drzene-zbrane/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542654",
+        "source_url": "https://tydenikpolicie.cz/muz-na-nadrazi-v-havirove-strilel-z-nelegalne-drzene-zbrane/",
+        "title": "Muž na nádraží v Havířově střílel z nelegálně držené zbraně",
+        "published_at": "2026-12-30T10:30:48+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "MSK",
+      "detected_types": "vražda, střelba",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-4f50b3acc9c4",
+    "incident_code": "DZ-20261230-0958-8D53",
+    "title": "Na Stádleckém mostě někdo naboural a ujel. Policisté hledají svědky",
+    "canonical_summary": "Táborští dopravní policisté se od pondělí 28. prosince zabývají dopravní nehodou, která se stala v přesně nezjištěné době na Stádleckém mostě. Správce komunikace policisty upozornil právě v pondělí na to, že je most poškozen. Policisté nyní zjišťují veškeré okolnosti, jak k poškození došlo. Dosud nezjištěný řidič s neznámým vozidlem narazil do mostní kovové konstrukce, kterou […] Zdroj",
+    "category": "kriminalita",
+    "severity": "MEDIUM",
+    "region_code": "JHC",
+    "municipality": "Most",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        13.6332,
+        50.50327
+      ],
+      "latitude": 50.50327,
+      "longitude": 13.6332
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-30T09:58:27+00:00",
+    "last_updated": "2026-12-30T09:58:27+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/na-stadleckem-moste-nekdo-naboural-a-ujel-policiste-hledaji-svedky/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542643",
+        "source_url": "https://tydenikpolicie.cz/na-stadleckem-moste-nekdo-naboural-a-ujel-policiste-hledaji-svedky/",
+        "title": "Na Stádleckém mostě někdo naboural a ujel. Policisté hledají svědky",
+        "published_at": "2026-12-30T09:58:27+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "JHC",
+      "detected_types": "nehoda, vandalismus",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-833958d3901f",
+    "incident_code": "DZ-20261230-0950-1796",
+    "title": "Pražští policisté připravují na Silvestr již tradiční bezpečnostní opatření",
+    "canonical_summary": "V souvislosti se silvestrovskými oslavami a příchodem nového roku připravují pražští policisté rozsáhlá bezpečnostní opatření kvůli zajištění bezpečnosti a veřejného pořádku. Opatření se zúčastní několik stovek policistů ze služby pořádkové policie, služby kriminální policie a vyšetřování a samozřejmě také dopravní a cizinečtí policisté. Společnými silami budou dohlížet nejen v centru města na klidný a bezpečný […] Zdroj",
     "category": "kriminalita",
     "severity": "LOW",
     "region_code": "PHA",
@@ -11,28 +407,28 @@
     "spatial": {
       "type": "Point",
       "coordinates": [
-        14.44105,
-        50.07467
+        14.43916,
+        50.07878
       ],
-      "latitude": 50.07467,
-      "longitude": 14.44105
+      "latitude": 50.07878,
+      "longitude": 14.43916
     },
     "status": "ACTIVE",
-    "first_seen": "2026-12-30T03:02:34+00:00",
-    "last_updated": "2026-12-30T03:02:34+00:00",
+    "first_seen": "2026-12-30T09:50:52+00:00",
+    "last_updated": "2026-12-30T09:50:52+00:00",
     "event_count": 1,
     "confidence_score": 0.85,
     "source_names": [
       "TYDENIK_POLICIE"
     ],
-    "source_url": "https://tydenikpolicie.cz/celnici-na-mezinarodni-poste-v-praze-zajistili-neschvalene-leky-ze-zahranici/",
+    "source_url": "https://tydenikpolicie.cz/prazsti-policiste-pripravuji-na-silvestr-jiz-tradicni-bezpecnostni-opatreni/",
     "sources": [
       {
         "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542609",
-        "source_url": "https://tydenikpolicie.cz/celnici-na-mezinarodni-poste-v-praze-zajistili-neschvalene-leky-ze-zahranici/",
-        "title": "Celníci na mezinárodní poště v Praze zajistili neschválené léky ze zahraničí",
-        "published_at": "2026-12-30T03:02:34+00:00"
+        "source_id": "https://tydenikpolicie.cz/?p=542641",
+        "source_url": "https://tydenikpolicie.cz/prazsti-policiste-pripravuji-na-silvestr-jiz-tradicni-bezpecnostni-opatreni/",
+        "title": "Pražští policisté připravují na Silvestr již tradiční bezpečnostní opatření",
+        "published_at": "2026-12-30T09:50:52+00:00"
       }
     ],
     "metadata": {
@@ -44,47 +440,91 @@
     }
   },
   {
-    "id": "live-tydenik_policie-6d24704d4e24",
-    "incident_code": "DZ-20261229-2302-4352",
-    "title": "Policisté na Plzeňsku museli i během Vánoc řešit další případy podvodů",
-    "canonical_summary": "Vánoční svátky jsou pro tento rok za námi a plzeňští policisté bohužel i letos v tomto čase přijali několik oznámení o nevítané nadílce. Jednalo se o internetové podvody, jenž proběhly pod legendami, které se pravidelně opakují, jako např. legenda o potomkovi, který je v nouzi a potřebuje rychle peníze nebo neodeslané zboží, které již kupující […] Zdroj",
+    "id": "live-tydenik_policie-397c9489cb00",
+    "incident_code": "DZ-20261230-0933-98B7",
+    "title": "Muž přistižený při krádeži v kanceláři brněnského autoservisu vytratil na útěku peněženku s doklady",
+    "canonical_summary": "Na poslední chvíli se zřejmě rozhodl zachránit vánoční nadílku muž středního věku, který si den před Štědrým dnem vyhlédl kancelář autoservisu v Brně, kde se pokusil opatřit finanční hotovost. Přímo při činu ho ale překvapil majitel firmy. Přistižený muž začal hlasitě zapírat, že by něco kradl, a majitele prosil, aby ho nechal odejít, protože jsou […] Zdroj",
     "category": "kriminalita",
-    "severity": "LOW",
-    "region_code": "PLK",
-    "municipality": "Plzeň",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Brno-venkov",
     "spatial": {
       "type": "Point",
       "coordinates": [
-        13.37324,
-        49.7398
+        16.52375,
+        49.15574
       ],
-      "latitude": 49.7398,
-      "longitude": 13.37324
+      "latitude": 49.15574,
+      "longitude": 16.52375
     },
     "status": "ACTIVE",
-    "first_seen": "2026-12-29T23:02:51+00:00",
-    "last_updated": "2026-12-29T23:02:51+00:00",
+    "first_seen": "2026-12-30T09:33:24+00:00",
+    "last_updated": "2026-12-30T09:33:24+00:00",
     "event_count": 1,
     "confidence_score": 0.85,
     "source_names": [
       "TYDENIK_POLICIE"
     ],
-    "source_url": "https://tydenikpolicie.cz/policiste-na-plzensku-museli-i-behem-vanoc-resit-dalsi-pripady-podvodu/",
+    "source_url": "https://tydenikpolicie.cz/muz-pristizeny-pri-kradezi-v-kancelari-brnenskeho-autoservisu-vytratil-na-uteku-penezenku-s-doklady/",
     "sources": [
       {
         "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542617",
-        "source_url": "https://tydenikpolicie.cz/policiste-na-plzensku-museli-i-behem-vanoc-resit-dalsi-pripady-podvodu/",
-        "title": "Policisté na Plzeňsku museli i během Vánoc řešit další případy podvodů",
-        "published_at": "2026-12-29T23:02:51+00:00"
+        "source_id": "https://tydenikpolicie.cz/?p=542638",
+        "source_url": "https://tydenikpolicie.cz/muz-pristizeny-pri-kradezi-v-kancelari-brnenskeho-autoservisu-vytratil-na-uteku-penezenku-s-doklady/",
+        "title": "Muž přistižený při krádeži v kanceláři brněnského autoservisu vytratil na útěku peněženku s doklady",
+        "published_at": "2026-12-30T09:33:24+00:00"
       }
     ],
     "metadata": {
       "is_live": true,
       "source_label": "Týdeník Policie",
-      "region_code": "PLK",
-      "detected_types": "podvod",
-      "severity_label": "Nízká (1)"
+      "region_code": "JMK",
+      "detected_types": "krádež",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-3d03a58da561",
+    "incident_code": "DZ-20261230-0540-FAE5",
+    "title": "Na silnici číslo 425 v obci Židlochovice došlo k dopravní nehodě dvou osobních automobilů. Na…",
+    "canonical_summary": "Na silnici číslo 425 v obci Židlochovice došlo k dopravní nehodě dvou osobních automobilů.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Židlochovice",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.61989,
+        49.03334
+      ],
+      "latitude": 49.03334,
+      "longitude": 16.61989
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-30T05:40:00+00:00",
+    "last_updated": "2026-12-30T05:40:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311880-na-silnici-cislo-425-v-obci-zidlochovice-doslo-k-dopravni-nehode/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311880-na-silnici-cislo-425-v-obci-zidlochovice-doslo-k-dopravni-nehode/",
+        "source_url": "https://www.pozary.cz/clanek/311880-na-silnici-cislo-425-v-obci-zidlochovice-doslo-k-dopravni-nehode/",
+        "title": "Na silnici číslo 425 v obci Židlochovice došlo k dopravní nehodě dvou osobních automobilů. Na…",
+        "published_at": "2026-12-30T05:40:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "nehoda",
+      "severity_label": "Střední (2)"
     }
   },
   {
@@ -220,50 +660,6 @@
     }
   },
   {
-    "id": "live-tydenik_policie-73c6ccc8d804",
-    "incident_code": "DZ-20261229-1512-070F",
-    "title": "Řidič volva naboural v Otrokovicích do parovodu",
-    "canonical_summary": "V úterý 29. prosince, ve 13:03, přijalo krajské operační a informační středisko informaci o dopravní nehodě osobního automobilu v Otrokovicích, nedaleko čerpací stanice. Podle prvotních informací se na místě nacházely dvě zraněné a zaklíněné osoby. K události proto okamžitě vyjela jednotka profesionálních hasičů ze stanice Otrokovice se dvěma cisternami. Po příjezdu na místo hasiči zjistili, […] Zdroj",
-    "category": "nehoda",
-    "severity": "HIGH",
-    "region_code": "ZLK",
-    "municipality": "Zlínský kraj",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        17.6625,
-        49.22316
-      ],
-      "latitude": 49.22316,
-      "longitude": 17.6625
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-29T15:12:31+00:00",
-    "last_updated": "2026-12-29T15:12:31+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/ridic-volva-naboural-v-otrokovicich-do-parovodu/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542603",
-        "source_url": "https://tydenikpolicie.cz/ridic-volva-naboural-v-otrokovicich-do-parovodu/",
-        "title": "Řidič volva naboural v Otrokovicích do parovodu",
-        "published_at": "2026-12-29T15:12:31+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "ZLK",
-      "detected_types": "zranění, nehoda",
-      "severity_label": "Vysoká (3)"
-    }
-  },
-  {
     "id": "live-pozary_jmk-9f788e891b31",
     "incident_code": "DZ-20261229-1510-DAC9",
     "title": "Hasiči u obce Hrádek zachraňovali jezevčíka uvízlého v noře, k nalezení zvířete využili štěrbinovou kameru",
@@ -308,270 +704,6 @@
     }
   },
   {
-    "id": "live-tydenik_policie-851f4729c36c",
-    "incident_code": "DZ-20261229-1330-9129",
-    "title": "Muž ukradl z auta v Praze vzácnou bibli. Od mladé dívky ji koupila policistka v civilu",
-    "canonical_summary": "Pětačtyřicetiletý muž odcizil z vozidla vzácnou Velislavovu bibli, a to, že boží mlýny opravdu melou, zjistil poté, co si pro něho přišli kriminalisté z 8. oddělení Prahy I. Koncem listopadu došlo kolem osmé hodiny večerní na Puškinově náměstí v Praze 6 ke krádeži, kdy neznámý pachatel využil chvilkové nepozornosti poškozené, přistoupil k zavazadlovému prostoru u […] Zdroj",
-    "category": "kriminalita",
-    "severity": "MEDIUM",
-    "region_code": "PHA",
-    "municipality": "Praha",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        14.43493,
-        50.07448
-      ],
-      "latitude": 50.07448,
-      "longitude": 14.43493
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-29T13:30:13+00:00",
-    "last_updated": "2026-12-29T13:30:13+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/muz-ukradl-z-auta-v-praze-vzacnou-bibli-od-mlade-divky-ji-koupila-policistka-v-civilu/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542598",
-        "source_url": "https://tydenikpolicie.cz/muz-ukradl-z-auta-v-praze-vzacnou-bibli-od-mlade-divky-ji-koupila-policistka-v-civilu/",
-        "title": "Muž ukradl z auta v Praze vzácnou bibli. Od mladé dívky ji koupila policistka v civilu",
-        "published_at": "2026-12-29T13:30:13+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "PHA",
-      "detected_types": "krádež, vandalismus",
-      "severity_label": "Střední (2)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-24cc99f5a95d",
-    "incident_code": "DZ-20261229-1257-CD8F",
-    "title": "Muže v pražských Letňanech srazil podle všeho autobus. Řidič o tom nevěděl",
-    "canonical_summary": "Na základě dosud zjištěných informací při odbočování autobusu linky 158, jedoucího z konečné zastávky Sídliště Letňany, došlo pravděpodobně v křižovatce ulic Tupolevova a Beranových v Praze ke střetu chodce s bokem autobusu, o kterém řidič s největší pravděpodobností nevěděl a pokračoval dál v jízdě. V této souvislosti by chtěli kriminalisté poprosit cestující, kteří v pondělí […] Zdroj",
-    "category": "nehoda",
-    "severity": "MEDIUM",
-    "region_code": "PHA",
-    "municipality": "Praha",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        14.44133,
-        50.07219
-      ],
-      "latitude": 50.07219,
-      "longitude": 14.44133
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-29T12:57:18+00:00",
-    "last_updated": "2026-12-29T12:57:18+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/muze-v-prazskych-letnanech-srazil-podle-vseho-autobus-ridic-o-tom-nevedel/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542595",
-        "source_url": "https://tydenikpolicie.cz/muze-v-prazskych-letnanech-srazil-podle-vseho-autobus-ridic-o-tom-nevedel/",
-        "title": "Muže v pražských Letňanech srazil podle všeho autobus. Řidič o tom nevěděl",
-        "published_at": "2026-12-29T12:57:18+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "PHA",
-      "detected_types": "nehoda",
-      "severity_label": "Střední (2)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-357079fdc8e8",
-    "incident_code": "DZ-20261229-1159-FEAB",
-    "title": "Muž na nádraží v Havířově postřelil po hádce svou manželku, poté obrátil zbraň proti sobě",
-    "canonical_summary": "V úterý, kolem půl šesté ranní, přišel do prostoru nádraží v Havířově manželský pár. Dle dosud zjištěných informací mělo mezi nimi dojít k vzájemné slovní rozepři. 58letý muž měl následně svou o několik let mladší ženu postřelit a poté obrátit zbraň proti sobě. Útočník podlehl zraněním na místě. Zraněnou paní si převzali do své péče […] Zdroj",
-    "category": "kriminalita",
-    "severity": "HIGH",
-    "region_code": "MSK",
-    "municipality": "Havířov",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        18.44081,
-        49.78126
-      ],
-      "latitude": 49.78126,
-      "longitude": 18.44081
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-29T11:59:37+00:00",
-    "last_updated": "2026-12-29T11:59:37+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/muz-na-nadrazi-v-havirove-postrelil-po-hadce-svou-manzelku-pote-obratil-zbran-proti-sobe/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542581",
-        "source_url": "https://tydenikpolicie.cz/muz-na-nadrazi-v-havirove-postrelil-po-hadce-svou-manzelku-pote-obratil-zbran-proti-sobe/",
-        "title": "Muž na nádraží v Havířově postřelil po hádce svou manželku, poté obrátil zbraň proti sobě",
-        "published_at": "2026-12-29T11:59:37+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "MSK",
-      "detected_types": "střelba, zranění",
-      "severity_label": "Vysoká (3)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-f211d7013e88",
-    "incident_code": "DZ-20261229-0958-F92D",
-    "title": "Muže nalezeného mrtvého na silnici v Letňanech pravděpodobně srazilo auto. Kriminalisté prosí o pomoc případné svědky",
-    "canonical_summary": "V pondělí 28. prosince, krátce po devatenácté hodině večerní, přijali policisté na linku tísňového volání oznámení o nálezu osoby ležící u přechodu pro chodce v ulici Toužimská v pražských Letňanech. Podle dosud zjištěných informací a provedeného šetření došlo s největší pravděpodobností ke střetu chodce a neznámého vozidla na přesně nezjištěném místě. Dosud neztotožněný muž bohužel […] Zdroj",
-    "category": "nehoda",
-    "severity": "MEDIUM",
-    "region_code": "PHA",
-    "municipality": "Praha",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        14.43575,
-        50.07392
-      ],
-      "latitude": 50.07392,
-      "longitude": 14.43575
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-29T09:58:34+00:00",
-    "last_updated": "2026-12-29T09:58:34+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/muze-nalezeneho-mrtveho-na-silnici-v-letnanech-pravdepodobne-srazilo-auto-kriminaliste-prosi-o-pomoc-pripadne-svedky/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542579",
-        "source_url": "https://tydenikpolicie.cz/muze-nalezeneho-mrtveho-na-silnici-v-letnanech-pravdepodobne-srazilo-auto-kriminaliste-prosi-o-pomoc-pripadne-svedky/",
-        "title": "Muže nalezeného mrtvého na silnici v Letňanech pravděpodobně srazilo auto. Kriminalisté prosí o pomoc případné svědky",
-        "published_at": "2026-12-29T09:58:34+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "PHA",
-      "detected_types": "nehoda",
-      "severity_label": "Střední (2)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-86c554a49128",
-    "incident_code": "DZ-20261229-0937-92BE",
-    "title": "V rybníce na Táborsku bylo nalezeno kradené auto. Uvnitř nikdo nebyl",
-    "canonical_summary": "V rybníce v Turovci na Táborsku byl v úterý dopoledne nalezen havarovaný automobil. Na místo vyjeli policisté, hasiči i záchranáři. Policisté po příjezdu na místo zjistili, že vozidlo značky Ford sjelo ze zatím nezjištěných příčin do rybníka. Kdy se tak stalo není zatím jasné. „Ve vozidle nikdo nebyl. Policisté zjišťují veškeré okolnosti nehody, včetně toho, […] Zdroj",
-    "category": "kriminalita",
-    "severity": "MEDIUM",
-    "region_code": "JHC",
-    "municipality": "Tábor",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        14.65647,
-        49.41777
-      ],
-      "latitude": 49.41777,
-      "longitude": 14.65647
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-29T09:37:16+00:00",
-    "last_updated": "2026-12-29T09:37:16+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/v-rybnice-na-taborsku-bylo-nalezeno-auto-uvnitr-nikdo-nebyl/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542572",
-        "source_url": "https://tydenikpolicie.cz/v-rybnice-na-taborsku-bylo-nalezeno-auto-uvnitr-nikdo-nebyl/",
-        "title": "V rybníce na Táborsku bylo nalezeno kradené auto. Uvnitř nikdo nebyl",
-        "published_at": "2026-12-29T09:37:16+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "JHC",
-      "detected_types": "nehoda, havárie, krádež",
-      "severity_label": "Střední (2)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-2d991f2859e4",
-    "incident_code": "DZ-20261229-0905-5F7B",
-    "title": "Pražští policisté z bytu, ve kterém hořel vánoční stromeček, zachránili tři lidi",
-    "canonical_summary": "Dramatické chvíle zažila 27. prosince v podvečer rodina, které začal v bytě hořet vánoční stromeček. Oheň se rychle rozšířil a několika lidem odřízl únikovou cestu. Na pomoc jim přispěchali policisté, kteří požár uhasili a tři osoby vyvedli ze zakouřeného bytu. Policisté pohotovostní motorizované jednotky po příjezdu do Nademlejnské ulice v Praze 9 viděli hustý černý […] Zdroj",
-    "category": "požár",
-    "severity": "MEDIUM",
-    "region_code": "PHA",
-    "municipality": "Praha",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        14.43791,
-        50.07542
-      ],
-      "latitude": 50.07542,
-      "longitude": 14.43791
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-29T09:05:22+00:00",
-    "last_updated": "2026-12-29T09:05:22+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/prazsti-policiste-z-bytu-ve-kterem-horel-vanocni-stromecek-zachranili-tri-lidi/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542568",
-        "source_url": "https://tydenikpolicie.cz/prazsti-policiste-z-bytu-ve-kterem-horel-vanocni-stromecek-zachranili-tri-lidi/",
-        "title": "Pražští policisté z bytu, ve kterém hořel vánoční stromeček, zachránili tři lidi",
-        "published_at": "2026-12-29T09:05:22+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "PHA",
-      "detected_types": "požár, únik, strom",
-      "severity_label": "Střední (2)"
-    }
-  },
-  {
     "id": "live-pozary_jmk-1412b170175b",
     "incident_code": "DZ-20261229-0836-6C63",
     "title": "Na silnici číslo 54 u obce Kobeřice u Brna došlo k havárii osobního automobilu, který narazil do…",
@@ -613,50 +745,6 @@
       "region_code": "JMK",
       "detected_types": "nehoda, havárie, strom",
       "severity_label": "Střední (2)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-9a2c3a3b770a",
-    "incident_code": "DZ-20261229-0749-BCC5",
-    "title": "Vrah měl ve valdické věznici zavraždit svého spoluvězně",
-    "canonical_summary": "Ve Valdicích na Jičínsku měl 31letý odsouzený opakovaně napadat a rdousit spoluvězně, který následkům zranění podlehl. Královéhradečtí krajští kriminalisté muže nyní obvinili z vraždy. Přitom si už odpykává sedmnáctiletý trest za stejný zločin. Tím ale případ nekončí. Kriminalisté zjistili, že obviněný měl už dříve několik měsíců týrat dalšího spoluvězně. Opakovaně ho bil, ponižoval, poléval vodou […] Zdroj",
-    "category": "kriminalita",
-    "severity": "HIGH",
-    "region_code": "HKK",
-    "municipality": "Jičín",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        15.34964,
-        50.44023
-      ],
-      "latitude": 50.44023,
-      "longitude": 15.34964
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-29T07:49:08+00:00",
-    "last_updated": "2026-12-29T07:49:08+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/vrah-mel-ve-valdicke-veznici-zavrazdit-sveho-spoluvezne/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542564",
-        "source_url": "https://tydenikpolicie.cz/vrah-mel-ve-valdicke-veznici-zavrazdit-sveho-spoluvezne/",
-        "title": "Vrah měl ve valdické věznici zavraždit svého spoluvězně",
-        "published_at": "2026-12-29T07:49:08+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "HKK",
-      "detected_types": "vražda, zranění",
-      "severity_label": "Vysoká (3)"
     }
   },
   {
@@ -1661,94 +1749,6 @@
         "source_url": "https://www.pozary.cz/clanek/311506-v-obci-zdar-na-silnici-cislo-37724-zasahovaly-kratce-po-poledni/",
         "title": "V obci Žďár na silnici číslo 37724 zasahovaly krátce po poledni složky integrovaného záchranného…",
         "published_at": "2026-12-19T11:14:00+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Požáry.cz (JMK)",
-      "region_code": "JMK",
-      "detected_types": "požár",
-      "severity_label": "Střední (2)"
-    }
-  },
-  {
-    "id": "live-pozary_jmk-82d063982f23",
-    "incident_code": "DZ-20261218-1650-0427",
-    "title": "V ulici Dr. Milady Horákové ve Znojmě došlo ke střetu osobního automobilu s chodcem. Na místo…",
-    "canonical_summary": "V ulici Dr. Milady Horákové ve Znojmě došlo ke střetu osobního automobilu s chodcem. Na místo vyjeli zdravotníci a policisté, havarované vozidlo tvoří překážku na vozovce a místem je nutné projíždět se zvýšenou opatrností.",
-    "category": "nehoda",
-    "severity": "MEDIUM",
-    "region_code": "JMK",
-    "municipality": "Znojmo",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        16.04675,
-        48.85445
-      ],
-      "latitude": 48.85445,
-      "longitude": 16.04675
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-18T16:50:00+00:00",
-    "last_updated": "2026-12-18T16:50:00+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "POZARY_JMK"
-    ],
-    "source_url": "https://www.pozary.cz/clanek/311495-v-ulici-dr-milady-horakove-ve-znojme-doslo-ke-stretu-osobniho/",
-    "sources": [
-      {
-        "source_name": "POZARY_JMK",
-        "source_id": "https://www.pozary.cz/clanek/311495-v-ulici-dr-milady-horakove-ve-znojme-doslo-ke-stretu-osobniho/",
-        "source_url": "https://www.pozary.cz/clanek/311495-v-ulici-dr-milady-horakove-ve-znojme-doslo-ke-stretu-osobniho/",
-        "title": "V ulici Dr. Milady Horákové ve Znojmě došlo ke střetu osobního automobilu s chodcem. Na místo…",
-        "published_at": "2026-12-18T16:50:00+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Požáry.cz (JMK)",
-      "region_code": "JMK",
-      "detected_types": "nehoda",
-      "severity_label": "Střední (2)"
-    }
-  },
-  {
-    "id": "live-pozary_jmk-be812c3e44e6",
-    "incident_code": "DZ-20261218-1610-96EC",
-    "title": "V Rybnické ulici v Brně došlo k požáru vozidla. Na místo vyjeli hasiči a policisté, hořící vozidlo…",
-    "canonical_summary": "V Rybnické ulici v Brně došlo k požáru vozidla. Na místo vyjeli hasiči a policisté, hořící vozidlo tvoří překážku na vozovce.",
-    "category": "požár",
-    "severity": "MEDIUM",
-    "region_code": "JMK",
-    "municipality": "Brno",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        16.60465,
-        49.19402
-      ],
-      "latitude": 49.19402,
-      "longitude": 16.60465
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-18T16:10:00+00:00",
-    "last_updated": "2026-12-18T16:10:00+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "POZARY_JMK"
-    ],
-    "source_url": "https://www.pozary.cz/clanek/311488-v-rybnicke-ulici-v-brne-doslo-k-pozaru-vozidla-na-misto-vyjeli/",
-    "sources": [
-      {
-        "source_name": "POZARY_JMK",
-        "source_id": "https://www.pozary.cz/clanek/311488-v-rybnicke-ulici-v-brne-doslo-k-pozaru-vozidla-na-misto-vyjeli/",
-        "source_url": "https://www.pozary.cz/clanek/311488-v-rybnicke-ulici-v-brne-doslo-k-pozaru-vozidla-na-misto-vyjeli/",
-        "title": "V Rybnické ulici v Brně došlo k požáru vozidla. Na místo vyjeli hasiči a policisté, hořící vozidlo…",
-        "published_at": "2026-12-18T16:10:00+00:00"
       }
     ],
     "metadata": {
