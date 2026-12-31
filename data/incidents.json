@@ -1,5 +1,225 @@
 [
   {
+    "id": "live-tydenik_policie-5ab01f025696",
+    "incident_code": "DZ-20261231-1543-679B",
+    "title": "Nezletilému chlapci na Zlínsku explodovala v ruce petarda",
+    "canonical_summary": "Silvestrovské oslavy ještě ani nezačaly naplno a zlínští záchranáři již ošetřovali závažné poranění způsobené zábavní pyrotechnikou. Ve čtvrtek 31. prosince, v odpoledních hodinách, přijalo zdravotnické operační středisko ve Zlíně oznámení o úrazu nezletilého chlapce, kterému explodovala petarda přímo v ruce. Chlapec utrpěl závažné poranění ruky. Záchranáři jej komplexně vyšetřili, zajistili jeho životní funkce a po […] Zdroj",
+    "category": "kriminalita",
+    "severity": "HIGH",
+    "region_code": "ZLK",
+    "municipality": "Zlín",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        17.66165,
+        49.22416
+      ],
+      "latitude": 49.22416,
+      "longitude": 17.66165
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-31T15:43:02+00:00",
+    "last_updated": "2026-12-31T15:43:02+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/nezletilemu-chlapci-na-zlinsku-explodovala-v-ruce-petarda/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542721",
+        "source_url": "https://tydenikpolicie.cz/nezletilemu-chlapci-na-zlinsku-explodovala-v-ruce-petarda/",
+        "title": "Nezletilému chlapci na Zlínsku explodovala v ruce petarda",
+        "published_at": "2026-12-31T15:43:02+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "ZLK",
+      "detected_types": "výbuch, zranění",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-961e9235c352",
+    "incident_code": "DZ-20261231-1344-AD48",
+    "title": "Policisté pátrají po totožnosti muže, který v pražském bankomatu vybral peníze pocházející z podvodů",
+    "canonical_summary": "Policisté z obvodního oddělení Dobřany v Plzeňském kraji řeší další z řady kyberpodvodů, kdy tato legenda je již celkem známá. Neznámý útočník si nezjištěným způsobem zřídil přístup do profilu nejméně čtyř poškozených osob na komunikační platformě a napsal všem kontaktům s tím, že se nachází ve finanční tísni a potřebuje peníze. Bohužel někteří poškození tomu […] Zdroj",
+    "category": "pohřešovaní",
+    "severity": "HIGH",
+    "region_code": "PLK",
+    "municipality": "Praha",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.44076,
+        50.07213
+      ],
+      "latitude": 50.07213,
+      "longitude": 14.44076
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-31T13:44:11+00:00",
+    "last_updated": "2026-12-31T13:44:11+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/policiste-patraji-po-totoznosti-muze-ktery-v-prazskem-bankomatu-vybral-penize-pochazejici-z-podvodu/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542714",
+        "source_url": "https://tydenikpolicie.cz/policiste-patraji-po-totoznosti-muze-ktery-v-prazskem-bankomatu-vybral-penize-pochazejici-z-podvodu/",
+        "title": "Policisté pátrají po totožnosti muže, který v pražském bankomatu vybral peníze pocházející z podvodů",
+        "published_at": "2026-12-31T13:44:11+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "PLK",
+      "detected_types": "pátrání, podvod, vandalismus",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-48d403818529",
+    "incident_code": "DZ-20261231-1342-884F",
+    "title": "Nejroztomilejší odchycené zvíře v dějinách Městské policie Zlín",
+    "canonical_summary": "Zlínští strážníci se chtějí podělit o nejroztomilejší odchycené zvíře v bezmála 35leté historii Městské policie Zlín. Jedná se o štěně, pravděpodobně fenku plemene Akita Inu, k jehož odchytu byla v noci na neděli 20. prosince 2026 přivolána hlídka Útvaru kynologické služby MP Zlín. Strážníci roztomilou fenku nejprve převezli na služebnu v naději, že se o […] Zdroj",
+    "category": "kriminalita",
+    "severity": "LOW",
+    "region_code": "ZLK",
+    "municipality": "Zlín",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        17.66014,
+        49.22379
+      ],
+      "latitude": 49.22379,
+      "longitude": 17.66014
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-31T13:42:43+00:00",
+    "last_updated": "2026-12-31T13:42:43+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/nejroztomilejsi-odchycene-zvire-v-dejinach-mestske-policie-zlin/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542713",
+        "source_url": "https://tydenikpolicie.cz/nejroztomilejsi-odchycene-zvire-v-dejinach-mestske-policie-zlin/",
+        "title": "Nejroztomilejší odchycené zvíře v dějinách Městské policie Zlín",
+        "published_at": "2026-12-31T13:42:43+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "ZLK",
+      "detected_types": "jiné",
+      "severity_label": "Nízká (1)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-a18a62206ac8",
+    "incident_code": "DZ-20261231-1240-DD13",
+    "title": "V obci Čebín na silnici číslo 38529 došlo k havárii osobního automobilu, který narazil do sloupu.…",
+    "canonical_summary": "V obci Čebín na silnici číslo 38529 došlo k havárii osobního automobilu, který narazil do sloupu. Na místě probíhají záchranné a vyprošťovací práce.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Jihomoravský kraj",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60672,
+        49.19417
+      ],
+      "latitude": 49.19417,
+      "longitude": 16.60672
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-31T12:40:00+00:00",
+    "last_updated": "2026-12-31T12:40:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311940-v-obci-cebin-na-silnici-cislo-38529-doslo-k-havarii-osobniho/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311940-v-obci-cebin-na-silnici-cislo-38529-doslo-k-havarii-osobniho/",
+        "source_url": "https://www.pozary.cz/clanek/311940-v-obci-cebin-na-silnici-cislo-38529-doslo-k-havarii-osobniho/",
+        "title": "V obci Čebín na silnici číslo 38529 došlo k havárii osobního automobilu, který narazil do sloupu.…",
+        "published_at": "2026-12-31T12:40:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "havárie",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-19c23b08c279",
+    "incident_code": "DZ-20261231-1102-FA18",
+    "title": "Kuriozity z linky 156 ostravské městské policie",
+    "canonical_summary": "Blíží se konec roku 2026. Ani tento nebyl pro strážníky Městské policie Ostrava snadný. Přinášel výzvy v podobě řady náročných situací, které vyžadovaly profesionální přístup. Přesto se mezi nimi nacházely chvíle, které strážníkům vykouzlily úsměv na tváři. Záhada otevřeného okna V březnu vyrazila hlídka Městské policie Ostrava na ulici Stodolní v Moravské Ostravě, kde se […] Zdroj",
+    "category": "kriminalita",
+    "severity": "LOW",
+    "region_code": "MSK",
+    "municipality": "Ostrava",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        18.26208,
+        49.82405
+      ],
+      "latitude": 49.82405,
+      "longitude": 18.26208
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-31T11:02:03+00:00",
+    "last_updated": "2026-12-31T11:02:03+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/kuriozity-z-linky-156-ostravske-mestske-policie/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542656",
+        "source_url": "https://tydenikpolicie.cz/kuriozity-z-linky-156-ostravske-mestske-policie/",
+        "title": "Kuriozity z linky 156 ostravské městské policie",
+        "published_at": "2026-12-31T11:02:03+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "MSK",
+      "detected_types": "jiné",
+      "severity_label": "Nízká (1)"
+    }
+  },
+  {
     "id": "live-tydenik_policie-f2760d2af492",
     "incident_code": "DZ-20261231-0856-0B89",
     "title": "Bez řidičáku, podnapilý a pod vlivem drog vyrazil bez dovolení cizím autem s kamarády na vyjížďku nočním Zlínem. Skončilo to nehodou",
@@ -178,7 +398,7 @@
   {
     "id": "live-tydenik_policie-27357ce2f291",
     "incident_code": "DZ-20261231-0812-B88B",
-    "title": "Českobudějovičtí policisté pátrají po neznámém cyklistovi. Je pravděpodobně hluchoněmý",
+    "title": "Českobudějovičtí policisté pátrají po neznámém cyklistovi",
     "canonical_summary": "Českobudějovičtí dopravní policisté se obrací na sdělovací prostředky a širokou veřejnost se žádostí o zveřejnění výzvy k dopravní nehodě, která se stala dne 17. prosince, okolo 14:00 hodin, na ulici Riegrova v Českých Budějovicích. U domu č.p. 1 došlo ke srážce cyklisty a chodkyně, která šla ulicí 28. října. Po střetu upadli oba na zem. […] Zdroj",
     "category": "pohřešovaní",
     "severity": "HIGH",
@@ -187,11 +407,11 @@
     "spatial": {
       "type": "Point",
       "coordinates": [
-        14.47494,
-        48.97354
+        14.47614,
+        48.97668
       ],
-      "latitude": 48.97354,
-      "longitude": 14.47494
+      "latitude": 48.97668,
+      "longitude": 14.47614
     },
     "status": "ACTIVE",
     "first_seen": "2026-12-31T08:12:29+00:00",
@@ -207,7 +427,7 @@
         "source_name": "TYDENIK_POLICIE",
         "source_id": "https://tydenikpolicie.cz/?p=542689",
         "source_url": "https://tydenikpolicie.cz/ceskobudejovicti-policiste-patraji-po-neznamem-cyklistovi-je-pravdepodobne-hluchonemy/",
-        "title": "Českobudějovičtí policisté pátrají po neznámém cyklistovi. Je pravděpodobně hluchoněmý",
+        "title": "Českobudějovičtí policisté pátrají po neznámém cyklistovi",
         "published_at": "2026-12-31T08:12:29+00:00"
       }
     ],
@@ -253,94 +473,6 @@
         "source_url": "https://tydenikpolicie.cz/jeji-pritel-mel-byt-na-uteku-policiste-ho-nasli-spat-ve-vedlejsim-pokoji-perlicky-ze-supliku-moravskoslezskych-policistu/",
         "title": "Její přítel měl být na útěku, policisté ho našli spát ve vedlejším pokoji. Perličky ze šuplíku moravskoslezských policistů",
         "published_at": "2026-12-31T08:02:08+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "MSK",
-      "detected_types": "jiné",
-      "severity_label": "Nízká (1)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-cc8aac6e3e27",
-    "incident_code": "DZ-20261231-0602-EA10",
-    "title": "Jihočeští policisté připomněli perličky z uplynulého roku",
-    "canonical_summary": "Ke konci roku a k blížícímu se Silvestru se hodí úsměvné příhody. Proto jihočeští policisté zavzpomínali na několik velmi neobvyklých a úsměvných příhod z linky 158. Hnedle s prvním dnem roku 2026 přijali policisté na lince 158 podivné oznámení z Českého Krumlova. Volala starší žena, že bydlí v domě v přízemí a z ničeho nic […] Zdroj",
-    "category": "kriminalita",
-    "severity": "LOW",
-    "region_code": "JHC",
-    "municipality": "Český Krumlov",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        14.31556,
-        48.81305
-      ],
-      "latitude": 48.81305,
-      "longitude": 14.31556
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-31T06:02:01+00:00",
-    "last_updated": "2026-12-31T06:02:01+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/jihocesti-policiste-pripomneli-perlicky-z-uplynuleho-roku/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542650",
-        "source_url": "https://tydenikpolicie.cz/jihocesti-policiste-pripomneli-perlicky-z-uplynuleho-roku/",
-        "title": "Jihočeští policisté připomněli perličky z uplynulého roku",
-        "published_at": "2026-12-31T06:02:01+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "JHC",
-      "detected_types": "jiné",
-      "severity_label": "Nízká (1)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-e1a995d7ba2f",
-    "incident_code": "DZ-20261230-1902-08F5",
-    "title": "Nohu z plynu nedávají někteří řidiči ani na konci roku",
-    "canonical_summary": "Ani na konci roku nepřestali moravskoslezští policisté myslet na bezpečí všech na silnicích. Při několika posledních speciálních dopravních akcích se zaměřili na řidiče, chodce i cyklisty, nákladní dopravu, provoz na železničních přejezdech i pohyb za snížené viditelnosti. Policisté zkontrolovali celkově téměř 5 500 vozidel, kdy u 214 zjistili nevyhovující technický stav. Rychlost překročilo bezmála 180 […] Zdroj",
-    "category": "kriminalita",
-    "severity": "LOW",
-    "region_code": "MSK",
-    "municipality": "Moravskoslezský kraj",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        18.259,
-        49.82339
-      ],
-      "latitude": 49.82339,
-      "longitude": 18.259
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-30T19:02:31+00:00",
-    "last_updated": "2026-12-30T19:02:31+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/nohu-z-plynu-nedavaji-nekteri-ridici-ani-na-konci-roku/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542675",
-        "source_url": "https://tydenikpolicie.cz/nohu-z-plynu-nedavaji-nekteri-ridici-ani-na-konci-roku/",
-        "title": "Nohu z plynu nedávají někteří řidiči ani na konci roku",
-        "published_at": "2026-12-30T19:02:31+00:00"
       }
     ],
     "metadata": {
@@ -480,94 +612,6 @@
       "source_label": "Požáry.cz (JMK)",
       "region_code": "JMK",
       "detected_types": "nehoda",
-      "severity_label": "Střední (2)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-aa1a5c6c1a17",
-    "incident_code": "DZ-20261230-1502-1B8F",
-    "title": "Podvod za milion korun tentokrát falešným policistům a bankéřovi nevyšel",
-    "canonical_summary": "V úterý se na liberecké policisty obrátila žena středního věku z Českolipska potom, co pojala podezření, že se stala obětí podvodu. Díky tomu, že ho včas prohlédla, nevznikla jí žádná škoda. Vše začalo téhož dne ráno, když jí po telefonu kontaktovala falešná policistka a sdělila jí, že si jistý muž na plnou moc oznamovatelky vzal […] Zdroj",
-    "category": "kriminalita",
-    "severity": "LOW",
-    "region_code": "LBK",
-    "municipality": "Českolipsko",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        15.053,
-        50.77005
-      ],
-      "latitude": 50.77005,
-      "longitude": 15.053
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-30T15:02:31+00:00",
-    "last_updated": "2026-12-30T15:02:31+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/podvod-za-milion-korun-tentokrat-falesnym-policistum-a-bankerovi-nevysel/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542681",
-        "source_url": "https://tydenikpolicie.cz/podvod-za-milion-korun-tentokrat-falesnym-policistum-a-bankerovi-nevysel/",
-        "title": "Podvod za milion korun tentokrát falešným policistům a bankéřovi nevyšel",
-        "published_at": "2026-12-30T15:02:31+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "LBK",
-      "detected_types": "podvod",
-      "severity_label": "Nízká (1)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-e4833a915cb9",
-    "incident_code": "DZ-20261230-1405-827B",
-    "title": "Policisté hledají svědky dvou nehod, ke kterým došlo na dálnici D3",
-    "canonical_summary": "K první nehodě došlo dne 12. prosince, v čase 15:12 – 15:40 hodin, na dálnici D3, na 124. kilometru, ve směru jízdy na České Budějovice, konkrétně v zadní části parkoviště benzinové čerpací stanice MOL. Dosud nezjištěný řidič v neznámém vozidle pravděpodobně při parkování do vyznačeného parkovacího stání poškodil levou část zde zaparkovaného osobního automobilu značky […] Zdroj",
-    "category": "kriminalita",
-    "severity": "MEDIUM",
-    "region_code": "JHC",
-    "municipality": "České Budějovice",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        14.4714,
-        48.97568
-      ],
-      "latitude": 48.97568,
-      "longitude": 14.4714
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-30T14:05:50+00:00",
-    "last_updated": "2026-12-30T14:05:50+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/policiste-hledaji-svedky-dvou-nehod-ke-kterym-doslo-na-dalnici-d3/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542683",
-        "source_url": "https://tydenikpolicie.cz/policiste-hledaji-svedky-dvou-nehod-ke-kterym-doslo-na-dalnici-d3/",
-        "title": "Policisté hledají svědky dvou nehod, ke kterým došlo na dálnici D3",
-        "published_at": "2026-12-30T14:05:50+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "JHC",
-      "detected_types": "nehoda, vandalismus",
       "severity_label": "Střední (2)"
     }
   },
@@ -1713,50 +1757,6 @@
       "region_code": "JMK",
       "detected_types": "havárie",
       "severity_label": "Střední (2)"
-    }
-  },
-  {
-    "id": "live-pozary_jmk-48a657544a10",
-    "incident_code": "DZ-20261221-1822-3C12",
-    "title": "Ve Zbýšově zasahovala místní dobrovolná jednotka u vyvráceného stromu u cesty. Hasiči strom…",
-    "canonical_summary": "Ve Zbýšově zasahovala místní dobrovolná jednotka u vyvráceného stromu u cesty. Hasiči strom odstranili s cisternou CAS 20.",
-    "category": "počasí",
-    "severity": "LOW",
-    "region_code": "JMK",
-    "municipality": "Jihomoravský kraj",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        16.60631,
-        49.19715
-      ],
-      "latitude": 49.19715,
-      "longitude": 16.60631
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-21T18:22:00+00:00",
-    "last_updated": "2026-12-21T18:22:00+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "POZARY_JMK"
-    ],
-    "source_url": "https://www.pozary.cz/clanek/311593-ve-zbysove-zasahovala-mistni-dobrovolna-jednotka-u-vyvraceneho/",
-    "sources": [
-      {
-        "source_name": "POZARY_JMK",
-        "source_id": "https://www.pozary.cz/clanek/311593-ve-zbysove-zasahovala-mistni-dobrovolna-jednotka-u-vyvraceneho/",
-        "source_url": "https://www.pozary.cz/clanek/311593-ve-zbysove-zasahovala-mistni-dobrovolna-jednotka-u-vyvraceneho/",
-        "title": "Ve Zbýšově zasahovala místní dobrovolná jednotka u vyvráceného stromu u cesty. Hasiči strom…",
-        "published_at": "2026-12-21T18:22:00+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Požáry.cz (JMK)",
-      "region_code": "JMK",
-      "detected_types": "strom",
-      "severity_label": "Nízká (1)"
     }
   }
 ]
