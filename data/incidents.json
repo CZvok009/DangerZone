@@ -1,5 +1,93 @@
 [
   {
+    "id": "live-tydenik_policie-e9cdd47e9b0d",
+    "incident_code": "DZ-20261231-1921-18D9",
+    "title": "Pacient na Plzeňsku utekl ze sanitky. Srazilo ho auto a na místě zemřel",
+    "canonical_summary": "Na Silvestra, krátce před 19. hodinou, přijali policisté na linku 158 oznámení od řidiče sanitního vozu, kterému se měl pacient za jízdy pokoušet opustit vozidlo. Dle dosud zjištěných skutečností na přivaděči ve směru od Rokycan do Plzně řidič raději zastavil vozidlo a padesátiletý pacient vyběhl ven. Při přebíhání vozovky ho srazil projíždějící automobil a i […] Zdroj",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "PLK",
+    "municipality": "Plzeň",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        13.37255,
+        49.7387
+      ],
+      "latitude": 49.7387,
+      "longitude": 13.37255
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-31T19:21:08+00:00",
+    "last_updated": "2026-12-31T19:21:08+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/pacient-na-plzensku-utekl-ze-sanitky-srazilo-ho-auto-a-na-miste-zemrel/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542725",
+        "source_url": "https://tydenikpolicie.cz/pacient-na-plzensku-utekl-ze-sanitky-srazilo-ho-auto-a-na-miste-zemrel/",
+        "title": "Pacient na Plzeňsku utekl ze sanitky. Srazilo ho auto a na místě zemřel",
+        "published_at": "2026-12-31T19:21:08+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "PLK",
+      "detected_types": "úmrtí, nehoda",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-cf36a23b4c8e",
+    "incident_code": "DZ-20261231-1746-9867",
+    "title": "V Brně-Slatině došlo v Ostravské ulici k dopravní nehodě se zraněním. Událost se stala na nájezdu…",
+    "canonical_summary": "V Brně-Slatině došlo v Ostravské ulici k dopravní nehodě se zraněním.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "JMK",
+    "municipality": "Brno",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60864,
+        49.19813
+      ],
+      "latitude": 49.19813,
+      "longitude": 16.60864
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-31T17:46:00+00:00",
+    "last_updated": "2026-12-31T17:46:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311961-v-brne-slatine-doslo-v-ostravske-ulici-k-dopravni-nehode-se/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311961-v-brne-slatine-doslo-v-ostravske-ulici-k-dopravni-nehode-se/",
+        "source_url": "https://www.pozary.cz/clanek/311961-v-brne-slatine-doslo-v-ostravske-ulici-k-dopravni-nehode-se/",
+        "title": "V Brně-Slatině došlo v Ostravské ulici k dopravní nehodě se zraněním. Událost se stala na nájezdu…",
+        "published_at": "2026-12-31T17:46:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "zranění, nehoda",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
     "id": "live-tydenik_policie-5ab01f025696",
     "incident_code": "DZ-20261231-1543-679B",
     "title": "Nezletilému chlapci na Zlínsku explodovala v ruce petarda",
@@ -40,6 +128,50 @@
       "source_label": "Týdeník Policie",
       "region_code": "ZLK",
       "detected_types": "výbuch, zranění",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-0b4d251353a0",
+    "incident_code": "DZ-20261231-1458-1462",
+    "title": "Dobrovolní hasiči z Rakvic vyjeli na žádost zdravotnické záchranné služby s AED do Podivína, kde…",
+    "canonical_summary": "Dobrovolní hasiči z Rakvic vyjeli na žádost zdravotnické záchranné služby s AED do Podivína, kde probíhala resuscitace pacienta. K události vyjela také jednotka z Velkých Bílovic.",
+    "category": "nehoda",
+    "severity": "HIGH",
+    "region_code": "JMK",
+    "municipality": "Podivín",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.84611,
+        48.82648
+      ],
+      "latitude": 48.82648,
+      "longitude": 16.84611
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-31T14:58:00+00:00",
+    "last_updated": "2026-12-31T14:58:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311944-dobrovolni-hasici-z-rakvic-vyjeli-na-zadost-zdravotnicke/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311944-dobrovolni-hasici-z-rakvic-vyjeli-na-zadost-zdravotnicke/",
+        "source_url": "https://www.pozary.cz/clanek/311944-dobrovolni-hasici-z-rakvic-vyjeli-na-zadost-zdravotnicke/",
+        "title": "Dobrovolní hasiči z Rakvic vyjeli na žádost zdravotnické záchranné služby s AED do Podivína, kde…",
+        "published_at": "2026-12-31T14:58:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "zástava oběhu",
       "severity_label": "Vysoká (3)"
     }
   },
@@ -215,6 +347,50 @@
       "is_live": true,
       "source_label": "Týdeník Policie",
       "region_code": "MSK",
+      "detected_types": "jiné",
+      "severity_label": "Nízká (1)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-afa2c7b223cd",
+    "incident_code": "DZ-20261231-0914-1EE1",
+    "title": "V Lukovanech zasahovali hasiči u koně, který se nemohl zvednout z bláta. Na místě byli dobrovolní…",
+    "canonical_summary": "V Lukovanech zasahovali hasiči u koně, který se nemohl zvednout z bláta.",
+    "category": "nehoda",
+    "severity": "LOW",
+    "region_code": "JMK",
+    "municipality": "Jihomoravský kraj",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.6103,
+        49.19364
+      ],
+      "latitude": 49.19364,
+      "longitude": 16.6103
+    },
+    "status": "ACTIVE",
+    "first_seen": "2026-12-31T09:14:00+00:00",
+    "last_updated": "2026-12-31T09:14:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311945-v-lukovanech-zasahovali-hasici-u-kone-ktery-se-nemohl-zvednout/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311945-v-lukovanech-zasahovali-hasici-u-kone-ktery-se-nemohl-zvednout/",
+        "source_url": "https://www.pozary.cz/clanek/311945-v-lukovanech-zasahovali-hasici-u-kone-ktery-se-nemohl-zvednout/",
+        "title": "V Lukovanech zasahovali hasiči u koně, který se nemohl zvednout z bláta. Na místě byli dobrovolní…",
+        "published_at": "2026-12-31T09:14:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
       "detected_types": "jiné",
       "severity_label": "Nízká (1)"
     }
@@ -437,50 +613,6 @@
       "region_code": "JHC",
       "detected_types": "pátrání, nehoda",
       "severity_label": "Vysoká (3)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-877e3c12cf0c",
-    "incident_code": "DZ-20261231-0802-BB7C",
-    "title": "Její přítel měl být na útěku, policisté ho našli spát ve vedlejším pokoji. Perličky ze šuplíku moravskoslezských policistů",
-    "canonical_summary": "Ani letos se moravskoslezští policisté nezapomněli podělit se o „perličky“. Berte je prosím s nadhledem, nechtějí zesměšnit nikoho ani žádnou svízelnou situaci! Naopak oceňují vaši všímavost a nevadí jim, když se „vyklube“ nečekané a úsměvné rozuzlení. Obracejte se na moravskoslezské policisty s důvěrou i nadále, 24/7 budou fungovat i v příštím roce! Jste nadřízení strážníků […] Zdroj",
-    "category": "kriminalita",
-    "severity": "LOW",
-    "region_code": "MSK",
-    "municipality": "Moravskoslezský kraj",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        18.26525,
-        49.82343
-      ],
-      "latitude": 49.82343,
-      "longitude": 18.26525
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-31T08:02:08+00:00",
-    "last_updated": "2026-12-31T08:02:08+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/jeji-pritel-mel-byt-na-uteku-policiste-ho-nasli-spat-ve-vedlejsim-pokoji-perlicky-ze-supliku-moravskoslezskych-policistu/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542652",
-        "source_url": "https://tydenikpolicie.cz/jeji-pritel-mel-byt-na-uteku-policiste-ho-nasli-spat-ve-vedlejsim-pokoji-perlicky-ze-supliku-moravskoslezskych-policistu/",
-        "title": "Její přítel měl být na útěku, policisté ho našli spát ve vedlejším pokoji. Perličky ze šuplíku moravskoslezských policistů",
-        "published_at": "2026-12-31T08:02:08+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "MSK",
-      "detected_types": "jiné",
-      "severity_label": "Nízká (1)"
     }
   },
   {
@@ -1624,138 +1756,6 @@
       "source_label": "Požáry.cz (JMK)",
       "region_code": "JMK",
       "detected_types": "nehoda",
-      "severity_label": "Střední (2)"
-    }
-  },
-  {
-    "id": "live-pozary_jmk-948a50726cbf",
-    "incident_code": "DZ-20261223-0755-23F2",
-    "title": "Jeden milion korun je škoda po požáru sauny v Modřicích u Brna",
-    "canonical_summary": "Jednotky z prvního stupně požárního poplachu zasahovaly u požáru sauny v Modřicích u Brna. Ještě před příjezdem hasičů se z objektu bezpečně evakuovalo přes dvacet osob.",
-    "category": "požár",
-    "severity": "MEDIUM",
-    "region_code": "JMK",
-    "municipality": "Modřice",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        16.61498,
-        49.12805
-      ],
-      "latitude": 49.12805,
-      "longitude": 16.61498
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-23T07:55:00+00:00",
-    "last_updated": "2026-12-23T07:55:00+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "POZARY_JMK"
-    ],
-    "source_url": "https://www.pozary.cz/clanek/311637-jeden-milion-korun-je-skoda-po-pozaru-sauny-v-modricich-u-brna/",
-    "sources": [
-      {
-        "source_name": "POZARY_JMK",
-        "source_id": "https://www.pozary.cz/clanek/311637-jeden-milion-korun-je-skoda-po-pozaru-sauny-v-modricich-u-brna/",
-        "source_url": "https://www.pozary.cz/clanek/311637-jeden-milion-korun-je-skoda-po-pozaru-sauny-v-modricich-u-brna/",
-        "title": "Jeden milion korun je škoda po požáru sauny v Modřicích u Brna",
-        "published_at": "2026-12-23T07:55:00+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Požáry.cz (JMK)",
-      "region_code": "JMK",
-      "detected_types": "požár",
-      "severity_label": "Střední (2)"
-    }
-  },
-  {
-    "id": "live-pozary_jmk-2399b4ca1a06",
-    "incident_code": "DZ-20261222-1914-7DED",
-    "title": "Na silnici u Bílovic nad Svitavou havaroval osobní automobil mimo komunikaci. Na místě zasahují…",
-    "canonical_summary": "Na silnici u Bílovic nad Svitavou havaroval osobní automobil mimo komunikaci. Na místě zasahují hasiči a policisté, silnice je v místě nehody uzavřena.",
-    "category": "nehoda",
-    "severity": "MEDIUM",
-    "region_code": "JMK",
-    "municipality": "Svitavy",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        16.46712,
-        49.75563
-      ],
-      "latitude": 49.75563,
-      "longitude": 16.46712
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-22T19:14:00+00:00",
-    "last_updated": "2026-12-22T19:14:00+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "POZARY_JMK"
-    ],
-    "source_url": "https://www.pozary.cz/clanek/311628-na-silnici-u-bilovic-nad-svitavou-havaroval-osobni-automobil/",
-    "sources": [
-      {
-        "source_name": "POZARY_JMK",
-        "source_id": "https://www.pozary.cz/clanek/311628-na-silnici-u-bilovic-nad-svitavou-havaroval-osobni-automobil/",
-        "source_url": "https://www.pozary.cz/clanek/311628-na-silnici-u-bilovic-nad-svitavou-havaroval-osobni-automobil/",
-        "title": "Na silnici u Bílovic nad Svitavou havaroval osobní automobil mimo komunikaci. Na místě zasahují…",
-        "published_at": "2026-12-22T19:14:00+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Požáry.cz (JMK)",
-      "region_code": "JMK",
-      "detected_types": "nehoda",
-      "severity_label": "Střední (2)"
-    }
-  },
-  {
-    "id": "live-pozary_jmk-02328114edda",
-    "incident_code": "DZ-20261221-2254-CB95",
-    "title": "Na silnici číslo 393 u obce Čučice došlo k havárii osobního automobilu, který skončil převrácený.…",
-    "canonical_summary": "Na silnici číslo 393 u obce Čučice došlo k havárii osobního automobilu, který skončil převrácený. Na místě zásahu pracují složky integrovaného záchranného systému, které provádějí záchranné a vyprošťovací práce.",
-    "category": "nehoda",
-    "severity": "MEDIUM",
-    "region_code": "JMK",
-    "municipality": "Jihomoravský kraj",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        16.60616,
-        49.19863
-      ],
-      "latitude": 49.19863,
-      "longitude": 16.60616
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-21T22:54:00+00:00",
-    "last_updated": "2026-12-21T22:54:00+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "POZARY_JMK"
-    ],
-    "source_url": "https://www.pozary.cz/clanek/311606-na-silnici-cislo-393-u-obce-cucice-doslo-k-havarii-osobniho/",
-    "sources": [
-      {
-        "source_name": "POZARY_JMK",
-        "source_id": "https://www.pozary.cz/clanek/311606-na-silnici-cislo-393-u-obce-cucice-doslo-k-havarii-osobniho/",
-        "source_url": "https://www.pozary.cz/clanek/311606-na-silnici-cislo-393-u-obce-cucice-doslo-k-havarii-osobniho/",
-        "title": "Na silnici číslo 393 u obce Čučice došlo k havárii osobního automobilu, který skončil převrácený.…",
-        "published_at": "2026-12-21T22:54:00+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Požáry.cz (JMK)",
-      "region_code": "JMK",
-      "detected_types": "havárie",
       "severity_label": "Střední (2)"
     }
   }
