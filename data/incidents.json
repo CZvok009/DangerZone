@@ -1,5 +1,137 @@
 [
   {
+    "id": "live-tydenik_policie-deb2b6b77cbd",
+    "incident_code": "DZ-20270101-1825-49DB",
+    "title": "Dva výbuchy v ruce a více než devadesát výjezdů. Zlínští záchranáři se pochlubili ale také psím příběhem se šťastným koncem",
+    "canonical_summary": "Během silvestrovské noci vyjeli záchranáři Zdravotnické záchranné služby Zlínského kraje k více než devadesáti případům. Kromě dvou vážných úrazů po výbuchu pyrotechniky řešily posádky jednadvacet výjezdů spojených s alkoholem – bohužel včetně jednoho úmrtí. Naštěstí ale došlo i na radostnější chvíle: dvakrát vezli záchranáři nastávající maminky do porodnice. Přelom roku bývá pro většinu lidí chvílí […] Zdroj",
+    "category": "požár",
+    "severity": "HIGH",
+    "region_code": "ZLK",
+    "municipality": "Zlín",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        17.66043,
+        49.22548
+      ],
+      "latitude": 49.22548,
+      "longitude": 17.66043
+    },
+    "status": "ACTIVE",
+    "first_seen": "2027-01-01T18:25:23+00:00",
+    "last_updated": "2027-01-01T18:25:23+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/dva-vybuchy-v-ruce-a-vice-nez-devadesat-vyjezdu-zlinsti-zachranari-se-pochlubili-ale-take-psim-pribehem-se-stastnym-koncem/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542815",
+        "source_url": "https://tydenikpolicie.cz/dva-vybuchy-v-ruce-a-vice-nez-devadesat-vyjezdu-zlinsti-zachranari-se-pochlubili-ale-take-psim-pribehem-se-stastnym-koncem/",
+        "title": "Dva výbuchy v ruce a více než devadesát výjezdů. Zlínští záchranáři se pochlubili ale také psím příběhem se šťastným koncem",
+        "published_at": "2027-01-01T18:25:23+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "ZLK",
+      "detected_types": "výbuch, úmrtí",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-271de1333a88",
+    "incident_code": "DZ-20270101-1704-637D",
+    "title": "Na silnici číslo 39613 u obce Pasohlávky došlo k havárii osobního automobilu, který skončil mimo…",
+    "canonical_summary": "Na silnici číslo 39613 u obce Pasohlávky došlo k havárii osobního automobilu, který skončil mimo komunikaci. Na místě probíhají záchranné a vyprošťovací práce.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Jihomoravský kraj",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.61005,
+        49.1932
+      ],
+      "latitude": 49.1932,
+      "longitude": 16.61005
+    },
+    "status": "ACTIVE",
+    "first_seen": "2027-01-01T17:04:00+00:00",
+    "last_updated": "2027-01-01T17:04:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/312004-na-silnici-cislo-39613-u-obce-pasohlavky-doslo-k-havarii/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/312004-na-silnici-cislo-39613-u-obce-pasohlavky-doslo-k-havarii/",
+        "source_url": "https://www.pozary.cz/clanek/312004-na-silnici-cislo-39613-u-obce-pasohlavky-doslo-k-havarii/",
+        "title": "Na silnici číslo 39613 u obce Pasohlávky došlo k havárii osobního automobilu, který skončil mimo…",
+        "published_at": "2027-01-01T17:04:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "havárie",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-6c4ad32308ab",
+    "incident_code": "DZ-20270101-1659-3DDA",
+    "title": "Kriminalisté v Praze prověřují nález ohořelého ženského těla",
+    "canonical_summary": "V pátek 1. ledna, okolo 14. hodiny, vyjížděly hlídky Policie ČR a posádky ZZS HMP do ulice V Závětří v pražských Holešovicích, kde svědek nalezl vedle železniční trati, nedaleko holešovického nádraží, ohořelé ženské tělo. „Policisté po příjezdu na místo zjistili, že už ženě nemohou nijak pomoci. Zasahující lékař u ní pak konstatoval smrt,“ řekl na […] Zdroj",
+    "category": "kriminalita",
+    "severity": "HIGH",
+    "region_code": "PHA",
+    "municipality": "Praha",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.43847,
+        50.07498
+      ],
+      "latitude": 50.07498,
+      "longitude": 14.43847
+    },
+    "status": "ACTIVE",
+    "first_seen": "2027-01-01T16:59:11+00:00",
+    "last_updated": "2027-01-01T16:59:11+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/kriminaliste-v-praze-proveruji-nalez-ohoreleho-zenskeho-tela/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542795",
+        "source_url": "https://tydenikpolicie.cz/kriminaliste-v-praze-proveruji-nalez-ohoreleho-zenskeho-tela/",
+        "title": "Kriminalisté v Praze prověřují nález ohořelého ženského těla",
+        "published_at": "2027-01-01T16:59:11+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "PHA",
+      "detected_types": "úmrtí",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
     "id": "live-tydenik_policie-053bf247694f",
     "incident_code": "DZ-20270101-0958-BA76",
     "title": "Policie před koncem roku odvezla z tržnice SAPA dva plné kamiony zábavní pyrotechniky",
@@ -349,94 +481,6 @@
       "region_code": "MSK",
       "detected_types": "jiné",
       "severity_label": "Nízká (1)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-549e7a0f2c5e",
-    "incident_code": "DZ-20270101-0905-DA39",
-    "title": "Policisté v Karlovarském kraji řešili o Silvestru méně událostí, než v předchozím roce",
-    "canonical_summary": "Tak jako každý rok, tak i na letošní Silvestr byli policisté v celém Karlovarském kraji řádně připraveni, opět totiž očekávali větší počet oznámených událostí než v běžných pracovních či víkendových dnech. V rámci Karlovarského kraje byl na silvestrovskou noc posílen běžný výkon služby. Policisté se zaměřili především na zajištění bezpečnosti osob, dodržování veřejného pořádku a […] Zdroj",
-    "category": "kriminalita",
-    "severity": "LOW",
-    "region_code": "KVK",
-    "municipality": "Karlovy Vary",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        12.87482,
-        50.23461
-      ],
-      "latitude": 50.23461,
-      "longitude": 12.87482
-    },
-    "status": "ACTIVE",
-    "first_seen": "2027-01-01T09:05:51+00:00",
-    "last_updated": "2027-01-01T09:05:51+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/policiste-v-karlovarskem-kraji-resili-o-silvestru-mene-udalosti-nez-v-predchozim-roce/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542751",
-        "source_url": "https://tydenikpolicie.cz/policiste-v-karlovarskem-kraji-resili-o-silvestru-mene-udalosti-nez-v-predchozim-roce/",
-        "title": "Policisté v Karlovarském kraji řešili o Silvestru méně událostí, než v předchozím roce",
-        "published_at": "2027-01-01T09:05:51+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "KVK",
-      "detected_types": "jiné",
-      "severity_label": "Nízká (1)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-d9f3d2dcb054",
-    "incident_code": "DZ-20270101-0854-1AE8",
-    "title": "Policisté řešili o Silvestru v Praze 855 událostí. Po odpálení pyrotechniky v centru bylo vyskleno 60 oken",
-    "canonical_summary": "V Praze policisté letos řešili 855 událostí, což je o 90 více než loni. Policisté v průběhu večera řešili několik případů výtržností a rvaček, ke kterým docházelo zejména v barech. Před devátou hodinou večerní byl oznámen na linku 158 výbuch plynového kotle v Praze 1, kdy policisté po příjezdu na místo zjistili, že došlo k […] Zdroj",
-    "category": "požár",
-    "severity": "HIGH",
-    "region_code": "PHA",
-    "municipality": "Praha",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        14.43741,
-        50.07335
-      ],
-      "latitude": 50.07335,
-      "longitude": 14.43741
-    },
-    "status": "ACTIVE",
-    "first_seen": "2027-01-01T08:54:09+00:00",
-    "last_updated": "2027-01-01T08:54:09+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/policiste-resili-o-silvestru-v-praze-855-udalosti-po-odpaleni-pyrotechniky-v-centru-bylo-vyskleno-60-oken/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542747",
-        "source_url": "https://tydenikpolicie.cz/policiste-resili-o-silvestru-v-praze-855-udalosti-po-odpaleni-pyrotechniky-v-centru-bylo-vyskleno-60-oken/",
-        "title": "Policisté řešili o Silvestru v Praze 855 událostí. Po odpálení pyrotechniky v centru bylo vyskleno 60 oken",
-        "published_at": "2027-01-01T08:54:09+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "PHA",
-      "detected_types": "výbuch",
-      "severity_label": "Vysoká (3)"
     }
   },
   {
@@ -1713,50 +1757,6 @@
       "region_code": "JMK",
       "detected_types": "jiné",
       "severity_label": "Nízká (1)"
-    }
-  },
-  {
-    "id": "live-pozary_jmk-ea24155a118f",
-    "incident_code": "DZ-20261224-1126-FC4E",
-    "title": "V ulici třída Komenského v Kyjově došlo ke střetu osobního automobilu s chodcem. Na místo vyjely…",
-    "canonical_summary": "V ulici třída Komenského v Kyjově došlo ke střetu osobního automobilu s chodcem. Na místo vyjely složky integrovaného záchranného systému.",
-    "category": "nehoda",
-    "severity": "MEDIUM",
-    "region_code": "JMK",
-    "municipality": "Kyjov",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        17.11881,
-        49.01273
-      ],
-      "latitude": 49.01273,
-      "longitude": 17.11881
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-24T11:26:00+00:00",
-    "last_updated": "2026-12-24T11:26:00+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "POZARY_JMK"
-    ],
-    "source_url": "https://www.pozary.cz/clanek/311666-v-ulici-trida-komenskeho-v-kyjove-doslo-ke-stretu-osobniho/",
-    "sources": [
-      {
-        "source_name": "POZARY_JMK",
-        "source_id": "https://www.pozary.cz/clanek/311666-v-ulici-trida-komenskeho-v-kyjove-doslo-ke-stretu-osobniho/",
-        "source_url": "https://www.pozary.cz/clanek/311666-v-ulici-trida-komenskeho-v-kyjove-doslo-ke-stretu-osobniho/",
-        "title": "V ulici třída Komenského v Kyjově došlo ke střetu osobního automobilu s chodcem. Na místo vyjely…",
-        "published_at": "2026-12-24T11:26:00+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Požáry.cz (JMK)",
-      "region_code": "JMK",
-      "detected_types": "nehoda",
-      "severity_label": "Střední (2)"
     }
   }
 ]
