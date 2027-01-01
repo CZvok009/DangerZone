@@ -1,53 +1,229 @@
 [
   {
-    "id": "live-tydenik_policie-2c0509922976",
-    "incident_code": "DZ-20270101-0302-89AF",
-    "title": "Legenda o investičním účtu připravila ženu z Olomoucka o úspory",
-    "canonical_summary": "Kyberpodvodníci si neberou volno ani o vánočních svátcích. Začátkem týdne se na olomoucké policisty obrátila žena z Olomouce, kterou neznámý pachatel připravil o téměř 36 tisíc korun. Předtím ji kontaktoval prostřednictvím aplikace WhatsApp a sdělil jí, že na zapomenutém investičním účtu má 350 tisíc korun. Následně ženě nabídl pomoc s jejich převedením na běžný účet. […] Zdroj",
+    "id": "live-tydenik_policie-053bf247694f",
+    "incident_code": "DZ-20270101-0958-BA76",
+    "title": "Policie před koncem roku odvezla z tržnice SAPA dva plné kamiony zábavní pyrotechniky",
+    "canonical_summary": "Policisté ve spolupráci s pracovníky České obchodní inspekce a Českého báňského úřadu provedli ve středu 30. prosince kontroly zaměřené na nezákonný prodej pyrotechniky v areálu tržnice v pražské Libuši. Zkontrolovány byly tři provozovny, ve kterých bylo zjištěno porušení zákona a zajištěna pyrotechnika s celkovým čistým obsahem výbušných látek o hmotnosti 1,33 tuny. Z důvodu nespolupráce […] Zdroj",
     "category": "kriminalita",
     "severity": "LOW",
-    "region_code": "OLK",
-    "municipality": "Olomouc",
+    "region_code": "PHA",
+    "municipality": "Praha",
     "spatial": {
       "type": "Point",
       "coordinates": [
-        17.25358,
-        49.59513
+        14.43847,
+        50.0784
       ],
-      "latitude": 49.59513,
-      "longitude": 17.25358
+      "latitude": 50.0784,
+      "longitude": 14.43847
     },
     "status": "ACTIVE",
-    "first_seen": "2027-01-01T03:02:29+00:00",
-    "last_updated": "2027-01-01T03:02:29+00:00",
+    "first_seen": "2027-01-01T09:58:42+00:00",
+    "last_updated": "2027-01-01T09:58:42+00:00",
     "event_count": 1,
     "confidence_score": 0.85,
     "source_names": [
       "TYDENIK_POLICIE"
     ],
-    "source_url": "https://tydenikpolicie.cz/legenda-o-investicnim-uctu-pripravila-zenu-z-olomoucka-o-uspory/",
+    "source_url": "https://tydenikpolicie.cz/policie-pred-koncem-roku-odvezla-z-trznice-sapa-dva-plne-kamiony-zabavni-pyrotechniky/",
     "sources": [
       {
         "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542648",
-        "source_url": "https://tydenikpolicie.cz/legenda-o-investicnim-uctu-pripravila-zenu-z-olomoucka-o-uspory/",
-        "title": "Legenda o investičním účtu připravila ženu z Olomoucka o úspory",
-        "published_at": "2027-01-01T03:02:29+00:00"
+        "source_id": "https://tydenikpolicie.cz/?p=542790",
+        "source_url": "https://tydenikpolicie.cz/policie-pred-koncem-roku-odvezla-z-trznice-sapa-dva-plne-kamiony-zabavni-pyrotechniky/",
+        "title": "Policie před koncem roku odvezla z tržnice SAPA dva plné kamiony zábavní pyrotechniky",
+        "published_at": "2027-01-01T09:58:42+00:00"
       }
     ],
     "metadata": {
       "is_live": true,
       "source_label": "Týdeník Policie",
-      "region_code": "OLK",
-      "detected_types": "podvod",
+      "region_code": "PHA",
+      "detected_types": "jiné",
       "severity_label": "Nízká (1)"
     }
   },
   {
-    "id": "live-tydenik_policie-e9cdd47e9b0d",
-    "incident_code": "DZ-20261231-1921-18D9",
-    "title": "Pacient na Plzeňsku utekl ze sanitky. Srazilo ho auto a na místě zemřel",
-    "canonical_summary": "Na Silvestra, krátce před 19. hodinou, přijali policisté na linku 158 oznámení od řidiče sanitního vozu, kterému se měl pacient za jízdy pokoušet opustit vozidlo. Dle dosud zjištěných skutečností na přivaděči ve směru od Rokycan do Plzně řidič raději zastavil vozidlo a padesátiletý pacient vyběhl ven. Při přebíhání vozovky ho srazil projíždějící automobil a i […] Zdroj",
+    "id": "live-tydenik_policie-ac3106a83458",
+    "incident_code": "DZ-20270101-0952-5D2E",
+    "title": "Policisté na Vysočině řešili o Silvestru desítky událostí",
+    "canonical_summary": "Oslavy konce roku a příchod nového roku 2027 se neobešly bez zásahu policistů Krajského ředitelství policie kraje Vysočina. Během silvestrovské noci a v prvních hodinách nového roku řešili policisté řadu událostí a přijímali oznámení týkající se veřejného pořádku, bezpečnosti i různých sporů a neshod mezi lidmi. V době od silvestrovské osmnácté hodiny do novoročních časných […] Zdroj",
+    "category": "kriminalita",
+    "severity": "LOW",
+    "region_code": "VYS",
+    "municipality": "Kraj Vysočina",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        15.58996,
+        49.39467
+      ],
+      "latitude": 49.39467,
+      "longitude": 15.58996
+    },
+    "status": "ACTIVE",
+    "first_seen": "2027-01-01T09:52:46+00:00",
+    "last_updated": "2027-01-01T09:52:46+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/policiste-na-vysocine-resili-o-silvestru-desitky-udalosti/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542788",
+        "source_url": "https://tydenikpolicie.cz/policiste-na-vysocine-resili-o-silvestru-desitky-udalosti/",
+        "title": "Policisté na Vysočině řešili o Silvestru desítky událostí",
+        "published_at": "2027-01-01T09:52:46+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "VYS",
+      "detected_types": "jiné",
+      "severity_label": "Nízká (1)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-1ba5025084ae",
+    "incident_code": "DZ-20270101-0950-CA10",
+    "title": "Škoda po novoročním požáru v Horní Cerekvi je odhadnuta na 15 milionů korun",
+    "canonical_summary": "K požáru obchodu a skladu potravin v Nové Cerekvi na Pelhřimovsku vyjelo na Nový rok, v časných ranních hodinách, osm jednotek profesionálních a dobrovolných hasičů. Hlášení o požáru přijali operátoři tísňových linek v 02:14 hodin. Vyhlášen byl druhý stupeň požárního poplachu. Hasiči k likvidaci požáru nasadili několik vodních proudů, využita byla také výšková technika. Z […] Zdroj",
+    "category": "požár",
+    "severity": "MEDIUM",
+    "region_code": "VYS",
+    "municipality": "Pelhřimov",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        15.22385,
+        49.43194
+      ],
+      "latitude": 49.43194,
+      "longitude": 15.22385
+    },
+    "status": "ACTIVE",
+    "first_seen": "2027-01-01T09:50:36+00:00",
+    "last_updated": "2027-01-01T09:50:36+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/skoda-po-novorocnim-pozaru-v-horni-cerekvi-je-odhadnuta-na-15-milionu-korun/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542782",
+        "source_url": "https://tydenikpolicie.cz/skoda-po-novorocnim-pozaru-v-horni-cerekvi-je-odhadnuta-na-15-milionu-korun/",
+        "title": "Škoda po novoročním požáru v Horní Cerekvi je odhadnuta na 15 milionů korun",
+        "published_at": "2027-01-01T09:50:36+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "VYS",
+      "detected_types": "požár",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-24eb17ca1dec",
+    "incident_code": "DZ-20270101-0942-C9F7",
+    "title": "Agresivní muž s teleskopickým obuškem v ruce se o Silvestru na Chomutovsku dobýval do sanitky",
+    "canonical_summary": "Nový rok pro ústecké záchranáře bohužel nezačal šťastně. Krátce po půlnoci se jedna z výjezdových skupin na Chomutovsku stala terčem útoku agresivního muže, který se za pomoci teleskopického obušku dobýval do sanitního vozu. Uvnitř přitom záchranáři právě ošetřovali pacienta. Namísto toho, aby se mohli plně soustředit na poskytování zdravotní péče, museli čelit agresi a obávat […] Zdroj",
+    "category": "kriminalita",
+    "severity": "LOW",
+    "region_code": "ULK",
+    "municipality": "Chomutov",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        13.41964,
+        50.45826
+      ],
+      "latitude": 50.45826,
+      "longitude": 13.41964
+    },
+    "status": "ACTIVE",
+    "first_seen": "2027-01-01T09:42:20+00:00",
+    "last_updated": "2027-01-01T09:42:20+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/agresivni-muz-s-teleskopickym-obuskem-v-ruce-se-o-silvestru-na-chomutovsku-dobyval-do-sanitky/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542778",
+        "source_url": "https://tydenikpolicie.cz/agresivni-muz-s-teleskopickym-obuskem-v-ruce-se-o-silvestru-na-chomutovsku-dobyval-do-sanitky/",
+        "title": "Agresivní muž s teleskopickým obuškem v ruce se o Silvestru na Chomutovsku dobýval do sanitky",
+        "published_at": "2027-01-01T09:42:20+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "ULK",
+      "detected_types": "jiné",
+      "severity_label": "Nízká (1)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-ea0210e96f67",
+    "incident_code": "DZ-20270101-0931-9D23",
+    "title": "Silvestr v Pardubicích oslavovali dva muži střelbou z plynovky",
+    "canonical_summary": "Na lince 158 přijali policisté o Silvestru v Pardubickém kraji celkem 229 volání a evidují 175 událostí, což je v obou případech mírný pokles proti minulému roku. Téměř tři desítky telefonátů byly v souvislosti s používáním pyrotechniky. Dále řešili oznámení ohledně narušování občanského soužití či požárů, a to především košů, kontejnerů, stromů a krabic od […] Zdroj",
+    "category": "požár",
+    "severity": "HIGH",
+    "region_code": "PAK",
+    "municipality": "Pardubice",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        15.78128,
+        50.03805
+      ],
+      "latitude": 50.03805,
+      "longitude": 15.78128
+    },
+    "status": "ACTIVE",
+    "first_seen": "2027-01-01T09:31:31+00:00",
+    "last_updated": "2027-01-01T09:31:31+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/silvestr-v-pardubicich-oslavovali-dva-muzi-strelbou-z-plynovky/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542766",
+        "source_url": "https://tydenikpolicie.cz/silvestr-v-pardubicich-oslavovali-dva-muzi-strelbou-z-plynovky/",
+        "title": "Silvestr v Pardubicích oslavovali dva muži střelbou z plynovky",
+        "published_at": "2027-01-01T09:31:31+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "PAK",
+      "detected_types": "střelba, požár, strom",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-3009c599c425",
+    "incident_code": "DZ-20270101-0920-F1BC",
+    "title": "V Plzeňském kraji vyjížděli záchranáři o Silvestru k více než stovce případů. Řešili bohužel také vážné zranění způsobené zábavní pyrotechnikou",
+    "canonical_summary": "Více než sto výjezdů uskutečnily během silvestrovské noci výjezdové skupiny Zdravotnické záchranné služby Plzeňského kraje. Vedle obvyklých zdravotních obtíží zasahovali záchranáři také u úrazů způsobených zábavní pyrotechnikou, závažných dopravních nehod a událostí souvisejících s konzumací alkoholu či užíváním jiných návykových látek. V době od přibližně 20. hodiny posledního dne roku 2026 do 6. hodiny ranní […] Zdroj",
     "category": "nehoda",
     "severity": "HIGH",
     "region_code": "PLK",
@@ -55,36 +231,300 @@
     "spatial": {
       "type": "Point",
       "coordinates": [
-        13.37255,
-        49.7387
+        13.37534,
+        49.73832
       ],
-      "latitude": 49.7387,
-      "longitude": 13.37255
+      "latitude": 49.73832,
+      "longitude": 13.37534
     },
     "status": "ACTIVE",
-    "first_seen": "2026-12-31T19:21:08+00:00",
-    "last_updated": "2026-12-31T19:21:08+00:00",
+    "first_seen": "2027-01-01T09:20:23+00:00",
+    "last_updated": "2027-01-01T09:20:23+00:00",
     "event_count": 1,
     "confidence_score": 0.85,
     "source_names": [
       "TYDENIK_POLICIE"
     ],
-    "source_url": "https://tydenikpolicie.cz/pacient-na-plzensku-utekl-ze-sanitky-srazilo-ho-auto-a-na-miste-zemrel/",
+    "source_url": "https://tydenikpolicie.cz/v-plzenskem-kraji-vyjizdeli-zachranari-o-silvestru-k-vice-nez-stovce-pripadu-resili-bohuzel-take-vazne-zraneni-zpusobene-zabavni-pyrotechnikou/",
     "sources": [
       {
         "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542725",
-        "source_url": "https://tydenikpolicie.cz/pacient-na-plzensku-utekl-ze-sanitky-srazilo-ho-auto-a-na-miste-zemrel/",
-        "title": "Pacient na Plzeňsku utekl ze sanitky. Srazilo ho auto a na místě zemřel",
-        "published_at": "2026-12-31T19:21:08+00:00"
+        "source_id": "https://tydenikpolicie.cz/?p=542764",
+        "source_url": "https://tydenikpolicie.cz/v-plzenskem-kraji-vyjizdeli-zachranari-o-silvestru-k-vice-nez-stovce-pripadu-resili-bohuzel-take-vazne-zraneni-zpusobene-zabavni-pyrotechnikou/",
+        "title": "V Plzeňském kraji vyjížděli záchranáři o Silvestru k více než stovce případů. Řešili bohužel také vážné zranění způsobené zábavní pyrotechnikou",
+        "published_at": "2027-01-01T09:20:23+00:00"
       }
     ],
     "metadata": {
       "is_live": true,
       "source_label": "Týdeník Policie",
       "region_code": "PLK",
-      "detected_types": "úmrtí, nehoda",
+      "detected_types": "zranění, nehoda",
       "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-b679a2d59537",
+    "incident_code": "DZ-20270101-0917-EE55",
+    "title": "Královéhradečtí záchranáři zasahovali během silvestrovské noci u 89 událostí",
+    "canonical_summary": "Operátoři tísňové linky 155 přijali během silvestrovské noci v Královéhradeckém kraji více než stovku volání a výjezdové skupiny zasahovaly u 89 událostí. Oproti loňskému přelomu roku, kdy evidovali 78 událostí, jde o nárůst o 11. Provoz byl vyšší také ve srovnání s běžnou noční službou, během které posádky vyjíždějí přibližně k 60 událostem. Přelom roku […] Zdroj",
+    "category": "kriminalita",
+    "severity": "LOW",
+    "region_code": "HKK",
+    "municipality": "Hradec Králové",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        15.83677,
+        50.21113
+      ],
+      "latitude": 50.21113,
+      "longitude": 15.83677
+    },
+    "status": "ACTIVE",
+    "first_seen": "2027-01-01T09:17:54+00:00",
+    "last_updated": "2027-01-01T09:17:54+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/kralovehradecti-zachranari-zasahovali-behem-silvestrovske-noci-u-89-udalosti/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542755",
+        "source_url": "https://tydenikpolicie.cz/kralovehradecti-zachranari-zasahovali-behem-silvestrovske-noci-u-89-udalosti/",
+        "title": "Královéhradečtí záchranáři zasahovali během silvestrovské noci u 89 událostí",
+        "published_at": "2027-01-01T09:17:54+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "HKK",
+      "detected_types": "jiné",
+      "severity_label": "Nízká (1)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-25700ddee3e6",
+    "incident_code": "DZ-20270101-0909-DC0E",
+    "title": "Moravskoslezští záchranáři se na Silvestra nezastavili",
+    "canonical_summary": "Posádky ZZS MSK vyjížděly v průběhu silvestrovské noci téměř ke třem stovkám případů. Jen v prvních šesti hodinách nového roku přitom záchranáři ošetřovali 140 pacientů (o 25 více, než před rokem). Množství zásahů bylo v prvních hodinách letošního roku více než dvojnásobné oproti běžným nocím, stejně, jako tomu bylo i během předchozích Silvestrů. Téměř polovina […] Zdroj",
+    "category": "kriminalita",
+    "severity": "LOW",
+    "region_code": "MSK",
+    "municipality": "Moravskoslezský kraj",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        18.26471,
+        49.81696
+      ],
+      "latitude": 49.81696,
+      "longitude": 18.26471
+    },
+    "status": "ACTIVE",
+    "first_seen": "2027-01-01T09:09:05+00:00",
+    "last_updated": "2027-01-01T09:09:05+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/moravskoslezsti-zachranari-se-na-silvestra-nezastavili/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542754",
+        "source_url": "https://tydenikpolicie.cz/moravskoslezsti-zachranari-se-na-silvestra-nezastavili/",
+        "title": "Moravskoslezští záchranáři se na Silvestra nezastavili",
+        "published_at": "2027-01-01T09:09:05+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "MSK",
+      "detected_types": "jiné",
+      "severity_label": "Nízká (1)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-549e7a0f2c5e",
+    "incident_code": "DZ-20270101-0905-DA39",
+    "title": "Policisté v Karlovarském kraji řešili o Silvestru méně událostí, než v předchozím roce",
+    "canonical_summary": "Tak jako každý rok, tak i na letošní Silvestr byli policisté v celém Karlovarském kraji řádně připraveni, opět totiž očekávali větší počet oznámených událostí než v běžných pracovních či víkendových dnech. V rámci Karlovarského kraje byl na silvestrovskou noc posílen běžný výkon služby. Policisté se zaměřili především na zajištění bezpečnosti osob, dodržování veřejného pořádku a […] Zdroj",
+    "category": "kriminalita",
+    "severity": "LOW",
+    "region_code": "KVK",
+    "municipality": "Karlovy Vary",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        12.87482,
+        50.23461
+      ],
+      "latitude": 50.23461,
+      "longitude": 12.87482
+    },
+    "status": "ACTIVE",
+    "first_seen": "2027-01-01T09:05:51+00:00",
+    "last_updated": "2027-01-01T09:05:51+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/policiste-v-karlovarskem-kraji-resili-o-silvestru-mene-udalosti-nez-v-predchozim-roce/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542751",
+        "source_url": "https://tydenikpolicie.cz/policiste-v-karlovarskem-kraji-resili-o-silvestru-mene-udalosti-nez-v-predchozim-roce/",
+        "title": "Policisté v Karlovarském kraji řešili o Silvestru méně událostí, než v předchozím roce",
+        "published_at": "2027-01-01T09:05:51+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "KVK",
+      "detected_types": "jiné",
+      "severity_label": "Nízká (1)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-d9f3d2dcb054",
+    "incident_code": "DZ-20270101-0854-1AE8",
+    "title": "Policisté řešili o Silvestru v Praze 855 událostí. Po odpálení pyrotechniky v centru bylo vyskleno 60 oken",
+    "canonical_summary": "V Praze policisté letos řešili 855 událostí, což je o 90 více než loni. Policisté v průběhu večera řešili několik případů výtržností a rvaček, ke kterým docházelo zejména v barech. Před devátou hodinou večerní byl oznámen na linku 158 výbuch plynového kotle v Praze 1, kdy policisté po příjezdu na místo zjistili, že došlo k […] Zdroj",
+    "category": "požár",
+    "severity": "HIGH",
+    "region_code": "PHA",
+    "municipality": "Praha",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        14.43741,
+        50.07335
+      ],
+      "latitude": 50.07335,
+      "longitude": 14.43741
+    },
+    "status": "ACTIVE",
+    "first_seen": "2027-01-01T08:54:09+00:00",
+    "last_updated": "2027-01-01T08:54:09+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/policiste-resili-o-silvestru-v-praze-855-udalosti-po-odpaleni-pyrotechniky-v-centru-bylo-vyskleno-60-oken/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542747",
+        "source_url": "https://tydenikpolicie.cz/policiste-resili-o-silvestru-v-praze-855-udalosti-po-odpaleni-pyrotechniky-v-centru-bylo-vyskleno-60-oken/",
+        "title": "Policisté řešili o Silvestru v Praze 855 událostí. Po odpálení pyrotechniky v centru bylo vyskleno 60 oken",
+        "published_at": "2027-01-01T08:54:09+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "PHA",
+      "detected_types": "výbuch",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-22f21b3fdf77",
+    "incident_code": "DZ-20270101-0602-1D36",
+    "title": "Jihomoravští hasiči zasahovali během silvestrovské noci u 44 událostí, převládaly požáry kontejnerů a odpadu",
+    "canonical_summary": "Jihomoravští hasiči během silvestrovského večera a prvních hodin nového roku vyjížděli celkem ke 44 událostem. Ve 33 případech se jednalo o požáry, převážně kontejnerů, popelnic a odpadu.",
+    "category": "požár",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Jihomoravský kraj",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60547,
+        49.19631
+      ],
+      "latitude": 49.19631,
+      "longitude": 16.60547
+    },
+    "status": "ACTIVE",
+    "first_seen": "2027-01-01T06:02:00+00:00",
+    "last_updated": "2027-01-01T06:02:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311979-jihomoravsti-hasici-zasahovali-behem-silvestrovske-noci-u-44-udalosti-prevladaly-pozary-kontejneru-a-odpadu/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311979-jihomoravsti-hasici-zasahovali-behem-silvestrovske-noci-u-44-udalosti-prevladaly-pozary-kontejneru-a-odpadu/",
+        "source_url": "https://www.pozary.cz/clanek/311979-jihomoravsti-hasici-zasahovali-behem-silvestrovske-noci-u-44-udalosti-prevladaly-pozary-kontejneru-a-odpadu/",
+        "title": "Jihomoravští hasiči zasahovali během silvestrovské noci u 44 událostí, převládaly požáry kontejnerů a odpadu",
+        "published_at": "2027-01-01T06:02:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "požár",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-977fa7975438",
+    "incident_code": "DZ-20270101-0110-C5F7",
+    "title": "Pacientovi v přímém ohrožení života pomáhali v Křenovicích u Slavkova hasiči s AED. Spolu s…",
+    "canonical_summary": "Pacientovi v přímém ohrožení života pomáhali v Křenovicích u Slavkova hasiči s AED. Spolu s policisty a profesionálními hasiči poskytli neodkladnou první pomoc a po příjezdu záchranné služby pomohli s transportem pacienta.",
+    "category": "nehoda",
+    "severity": "LOW",
+    "region_code": "JMK",
+    "municipality": "Slavkov u Brna",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.87871,
+        49.15661
+      ],
+      "latitude": 49.15661,
+      "longitude": 16.87871
+    },
+    "status": "ACTIVE",
+    "first_seen": "2027-01-01T01:10:00+00:00",
+    "last_updated": "2027-01-01T01:10:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311991-pacientovi-v-primem-ohrozeni-zivota-pomahali-v-krenovicich-u/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311991-pacientovi-v-primem-ohrozeni-zivota-pomahali-v-krenovicich-u/",
+        "source_url": "https://www.pozary.cz/clanek/311991-pacientovi-v-primem-ohrozeni-zivota-pomahali-v-krenovicich-u/",
+        "title": "Pacientovi v přímém ohrožení života pomáhali v Křenovicích u Slavkova hasiči s AED. Spolu s…",
+        "published_at": "2027-01-01T01:10:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "jiné",
+      "severity_label": "Nízká (1)"
     }
   },
   {
@@ -128,50 +568,6 @@
       "source_label": "Požáry.cz (JMK)",
       "region_code": "JMK",
       "detected_types": "zranění, nehoda",
-      "severity_label": "Vysoká (3)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-5ab01f025696",
-    "incident_code": "DZ-20261231-1543-679B",
-    "title": "Nezletilému chlapci na Zlínsku explodovala v ruce petarda",
-    "canonical_summary": "Silvestrovské oslavy ještě ani nezačaly naplno a zlínští záchranáři již ošetřovali závažné poranění způsobené zábavní pyrotechnikou. Ve čtvrtek 31. prosince, v odpoledních hodinách, přijalo zdravotnické operační středisko ve Zlíně oznámení o úrazu nezletilého chlapce, kterému explodovala petarda přímo v ruce. Chlapec utrpěl závažné poranění ruky. Záchranáři jej komplexně vyšetřili, zajistili jeho životní funkce a po […] Zdroj",
-    "category": "kriminalita",
-    "severity": "HIGH",
-    "region_code": "ZLK",
-    "municipality": "Zlín",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        17.66165,
-        49.22416
-      ],
-      "latitude": 49.22416,
-      "longitude": 17.66165
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-31T15:43:02+00:00",
-    "last_updated": "2026-12-31T15:43:02+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/nezletilemu-chlapci-na-zlinsku-explodovala-v-ruce-petarda/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542721",
-        "source_url": "https://tydenikpolicie.cz/nezletilemu-chlapci-na-zlinsku-explodovala-v-ruce-petarda/",
-        "title": "Nezletilému chlapci na Zlínsku explodovala v ruce petarda",
-        "published_at": "2026-12-31T15:43:02+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "ZLK",
-      "detected_types": "výbuch, zranění",
       "severity_label": "Vysoká (3)"
     }
   },
@@ -220,94 +616,6 @@
     }
   },
   {
-    "id": "live-tydenik_policie-961e9235c352",
-    "incident_code": "DZ-20261231-1344-AD48",
-    "title": "Policisté pátrají po totožnosti muže, který v pražském bankomatu vybral peníze pocházející z podvodů",
-    "canonical_summary": "Policisté z obvodního oddělení Dobřany v Plzeňském kraji řeší další z řady kyberpodvodů, kdy tato legenda je již celkem známá. Neznámý útočník si nezjištěným způsobem zřídil přístup do profilu nejméně čtyř poškozených osob na komunikační platformě a napsal všem kontaktům s tím, že se nachází ve finanční tísni a potřebuje peníze. Bohužel někteří poškození tomu […] Zdroj",
-    "category": "pohřešovaní",
-    "severity": "HIGH",
-    "region_code": "PLK",
-    "municipality": "Praha",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        14.44076,
-        50.07213
-      ],
-      "latitude": 50.07213,
-      "longitude": 14.44076
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-31T13:44:11+00:00",
-    "last_updated": "2026-12-31T13:44:11+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/policiste-patraji-po-totoznosti-muze-ktery-v-prazskem-bankomatu-vybral-penize-pochazejici-z-podvodu/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542714",
-        "source_url": "https://tydenikpolicie.cz/policiste-patraji-po-totoznosti-muze-ktery-v-prazskem-bankomatu-vybral-penize-pochazejici-z-podvodu/",
-        "title": "Policisté pátrají po totožnosti muže, který v pražském bankomatu vybral peníze pocházející z podvodů",
-        "published_at": "2026-12-31T13:44:11+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "PLK",
-      "detected_types": "pátrání, podvod, vandalismus",
-      "severity_label": "Vysoká (3)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-48d403818529",
-    "incident_code": "DZ-20261231-1342-884F",
-    "title": "Nejroztomilejší odchycené zvíře v dějinách Městské policie Zlín",
-    "canonical_summary": "Zlínští strážníci se chtějí podělit o nejroztomilejší odchycené zvíře v bezmála 35leté historii Městské policie Zlín. Jedná se o štěně, pravděpodobně fenku plemene Akita Inu, k jehož odchytu byla v noci na neděli 20. prosince 2026 přivolána hlídka Útvaru kynologické služby MP Zlín. Strážníci roztomilou fenku nejprve převezli na služebnu v naději, že se o […] Zdroj",
-    "category": "kriminalita",
-    "severity": "LOW",
-    "region_code": "ZLK",
-    "municipality": "Zlín",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        17.66014,
-        49.22379
-      ],
-      "latitude": 49.22379,
-      "longitude": 17.66014
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-31T13:42:43+00:00",
-    "last_updated": "2026-12-31T13:42:43+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/nejroztomilejsi-odchycene-zvire-v-dejinach-mestske-policie-zlin/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542713",
-        "source_url": "https://tydenikpolicie.cz/nejroztomilejsi-odchycene-zvire-v-dejinach-mestske-policie-zlin/",
-        "title": "Nejroztomilejší odchycené zvíře v dějinách Městské policie Zlín",
-        "published_at": "2026-12-31T13:42:43+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "ZLK",
-      "detected_types": "jiné",
-      "severity_label": "Nízká (1)"
-    }
-  },
-  {
     "id": "live-pozary_jmk-a18a62206ac8",
     "incident_code": "DZ-20261231-1240-DD13",
     "title": "V obci Čebín na silnici číslo 38529 došlo k havárii osobního automobilu, který narazil do sloupu.…",
@@ -352,50 +660,6 @@
     }
   },
   {
-    "id": "live-tydenik_policie-19c23b08c279",
-    "incident_code": "DZ-20261231-1102-FA18",
-    "title": "Kuriozity z linky 156 ostravské městské policie",
-    "canonical_summary": "Blíží se konec roku 2026. Ani tento nebyl pro strážníky Městské policie Ostrava snadný. Přinášel výzvy v podobě řady náročných situací, které vyžadovaly profesionální přístup. Přesto se mezi nimi nacházely chvíle, které strážníkům vykouzlily úsměv na tváři. Záhada otevřeného okna V březnu vyrazila hlídka Městské policie Ostrava na ulici Stodolní v Moravské Ostravě, kde se […] Zdroj",
-    "category": "kriminalita",
-    "severity": "LOW",
-    "region_code": "MSK",
-    "municipality": "Ostrava",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        18.26208,
-        49.82405
-      ],
-      "latitude": 49.82405,
-      "longitude": 18.26208
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-31T11:02:03+00:00",
-    "last_updated": "2026-12-31T11:02:03+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/kuriozity-z-linky-156-ostravske-mestske-policie/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542656",
-        "source_url": "https://tydenikpolicie.cz/kuriozity-z-linky-156-ostravske-mestske-policie/",
-        "title": "Kuriozity z linky 156 ostravské městské policie",
-        "published_at": "2026-12-31T11:02:03+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "MSK",
-      "detected_types": "jiné",
-      "severity_label": "Nízká (1)"
-    }
-  },
-  {
     "id": "live-pozary_jmk-afa2c7b223cd",
     "incident_code": "DZ-20261231-0914-1EE1",
     "title": "V Lukovanech zasahovali hasiči u koně, který se nemohl zvednout z bláta. Na místě byli dobrovolní…",
@@ -435,182 +699,6 @@
       "is_live": true,
       "source_label": "Požáry.cz (JMK)",
       "region_code": "JMK",
-      "detected_types": "jiné",
-      "severity_label": "Nízká (1)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-f2760d2af492",
-    "incident_code": "DZ-20261231-0856-0B89",
-    "title": "Bez řidičáku, podnapilý a pod vlivem drog vyrazil bez dovolení cizím autem s kamarády na vyjížďku nočním Zlínem. Skončilo to nehodou",
-    "canonical_summary": "V cizím autě, bez řidičáku, podnapilý a pod vlivem drog se vydal mladý muž se třemi kamarády na cestu nočním Zlínem. Není divu, že nezvládl řízení na mokré vozovce, dostal smyk, vyjel mimo komunikaci a narazil do železničních kolejí. Po havárii dostali nápad, který se jim v tu dobu zřejmě jevil jako skvělý: Kdo uteče, […] Zdroj",
-    "category": "kriminalita",
-    "severity": "MEDIUM",
-    "region_code": "ZLK",
-    "municipality": "Zlín",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        17.66065,
-        49.22159
-      ],
-      "latitude": 49.22159,
-      "longitude": 17.66065
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-31T08:56:24+00:00",
-    "last_updated": "2026-12-31T08:56:24+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/bez-ridicaku-podnapily-a-pod-vlivem-drog-vyrazil-bez-dovoleni-cizim-autem-s-kamarady-na-vyjizdku-nocnim-zlinem-skoncilo-to-nehodou/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542708",
-        "source_url": "https://tydenikpolicie.cz/bez-ridicaku-podnapily-a-pod-vlivem-drog-vyrazil-bez-dovoleni-cizim-autem-s-kamarady-na-vyjizdku-nocnim-zlinem-skoncilo-to-nehodou/",
-        "title": "Bez řidičáku, podnapilý a pod vlivem drog vyrazil bez dovolení cizím autem s kamarády na vyjížďku nočním Zlínem. Skončilo to nehodou",
-        "published_at": "2026-12-31T08:56:24+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "ZLK",
-      "detected_types": "nehoda, havárie, drogy",
-      "severity_label": "Střední (2)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-a4b731a79248",
-    "incident_code": "DZ-20261231-0848-9E63",
-    "title": "Pohřešovaného muže u slapské přehrady vypátrala posádka policejního vrtulníku",
-    "canonical_summary": "Poslední den roku 2026 začal pro posádku vrtulníku Letecké služby Policie České republiky ostrým nasazením. Namísto poklidného silvestrovského rána se zapojila do pátrací akce po pohřešovaném muži v okolí vodní nádrže Slapy. Skupina přátel trávila závěr roku na chatě nedaleko přehrady. Krátce po půlnoci mělo mezi nimi dojít k hádce, po které jeden z mužů […] Zdroj",
-    "category": "pohřešovaní",
-    "severity": "HIGH",
-    "region_code": "PHA",
-    "municipality": "Nespecifikováno",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        14.44149,
-        50.07197
-      ],
-      "latitude": 50.07197,
-      "longitude": 14.44149
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-31T08:48:54+00:00",
-    "last_updated": "2026-12-31T08:48:54+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/pohresovaneho-muze-u-slapske-prehrady-vypatrala-posadka-policejniho-vrtulniku/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542706",
-        "source_url": "https://tydenikpolicie.cz/pohresovaneho-muze-u-slapske-prehrady-vypatrala-posadka-policejniho-vrtulniku/",
-        "title": "Pohřešovaného muže u slapské přehrady vypátrala posádka policejního vrtulníku",
-        "published_at": "2026-12-31T08:48:54+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "PHA",
-      "detected_types": "pátrání",
-      "severity_label": "Vysoká (3)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-537df1ba4672",
-    "incident_code": "DZ-20261231-0833-5F73",
-    "title": "Policisté pátrají po řidiči, který jel po dálnici D35 v protisměru",
-    "canonical_summary": "Ve středu 23. prosince, ve 22:29 hodin, jelo na dálnici D35, směrem na Prahu, vozidlo v protisměru. Jeli jste večer před Štědrým dnem po dálnici D35, mezi 167. a 171. kilometrem, a potkali jste toto vozidlo? Máte na palubní kameře záznam vozidla, které jelo v protisměru? Nebo znáte řidiče, který neznámé vozidlo řídil? Ozvěte se […] Zdroj",
-    "category": "pohřešovaní",
-    "severity": "LOW",
-    "region_code": "PAK",
-    "municipality": "Praha",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        14.43665,
-        50.07931
-      ],
-      "latitude": 50.07931,
-      "longitude": 14.43665
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-31T08:33:52+00:00",
-    "last_updated": "2026-12-31T08:33:52+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/policiste-patraji-po-ridici-ktery-jel-po-dalnici-d35-v-protismeru/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542696",
-        "source_url": "https://tydenikpolicie.cz/policiste-patraji-po-ridici-ktery-jel-po-dalnici-d35-v-protismeru/",
-        "title": "Policisté pátrají po řidiči, který jel po dálnici D35 v protisměru",
-        "published_at": "2026-12-31T08:33:52+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "PAK",
-      "detected_types": "jiné",
-      "severity_label": "Nízká (1)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-bfb7b145097c",
-    "incident_code": "DZ-20261231-0828-7B14",
-    "title": "Policisté v Plzeňském kraji pokračovali na konci roku v kontrolách prodejců zábavní pyrotechniky",
-    "canonical_summary": "V závěru letošního roku pokračovali policisté v kontrolách, které odstartovaly na začátku prosince. První ze dvou akcí proběhla v úterý 29. prosince na Tachovsku. Ve stáncích poblíž hranic se Spolkovou republikou Německo byly zkontrolovány 3 provozovny, 18 osob a jedno vozidlo. Oproti minulé akci na Tachovsku byly výsledky kontrol lepší a provozovatelé stánků uvedli věci […] Zdroj",
-    "category": "kriminalita",
-    "severity": "LOW",
-    "region_code": "PLK",
-    "municipality": "Plzeň",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        13.3749,
-        49.73707
-      ],
-      "latitude": 49.73707,
-      "longitude": 13.3749
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-31T08:28:21+00:00",
-    "last_updated": "2026-12-31T08:28:21+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/policiste-v-plzenskem-kraji-pokracovali-na-konci-roku-v-kontrolach-prodejcu-zabavni-pyrotechniky/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542698",
-        "source_url": "https://tydenikpolicie.cz/policiste-v-plzenskem-kraji-pokracovali-na-konci-roku-v-kontrolach-prodejcu-zabavni-pyrotechniky/",
-        "title": "Policisté v Plzeňském kraji pokračovali na konci roku v kontrolách prodejců zábavní pyrotechniky",
-        "published_at": "2026-12-31T08:28:21+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "PLK",
       "detected_types": "jiné",
       "severity_label": "Nízká (1)"
     }
@@ -1661,94 +1749,6 @@
         "source_url": "https://www.pozary.cz/clanek/311666-v-ulici-trida-komenskeho-v-kyjove-doslo-ke-stretu-osobniho/",
         "title": "V ulici třída Komenského v Kyjově došlo ke střetu osobního automobilu s chodcem. Na místo vyjely…",
         "published_at": "2026-12-24T11:26:00+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Požáry.cz (JMK)",
-      "region_code": "JMK",
-      "detected_types": "nehoda",
-      "severity_label": "Střední (2)"
-    }
-  },
-  {
-    "id": "live-pozary_jmk-af2e29beac89",
-    "incident_code": "DZ-20261224-0828-9D2E",
-    "title": "Na silnici číslo 380 u obce Sokolnice došlo okolo deváté hodiny k dopravní nehodě dvou vozidel. Na…",
-    "canonical_summary": "Na silnici číslo 380 u obce Sokolnice došlo okolo deváté hodiny k dopravní nehodě dvou vozidel. Na místo tak zamířily složky integrovaného záchranného systému.",
-    "category": "nehoda",
-    "severity": "MEDIUM",
-    "region_code": "JMK",
-    "municipality": "Jihomoravský kraj",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        16.60462,
-        49.19637
-      ],
-      "latitude": 49.19637,
-      "longitude": 16.60462
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-24T08:28:00+00:00",
-    "last_updated": "2026-12-24T08:28:00+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "POZARY_JMK"
-    ],
-    "source_url": "https://www.pozary.cz/clanek/311656-na-silnici-cislo-380-u-obce-sokolnice-doslo-okolo-devate-hodiny/",
-    "sources": [
-      {
-        "source_name": "POZARY_JMK",
-        "source_id": "https://www.pozary.cz/clanek/311656-na-silnici-cislo-380-u-obce-sokolnice-doslo-okolo-devate-hodiny/",
-        "source_url": "https://www.pozary.cz/clanek/311656-na-silnici-cislo-380-u-obce-sokolnice-doslo-okolo-devate-hodiny/",
-        "title": "Na silnici číslo 380 u obce Sokolnice došlo okolo deváté hodiny k dopravní nehodě dvou vozidel. Na…",
-        "published_at": "2026-12-24T08:28:00+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Požáry.cz (JMK)",
-      "region_code": "JMK",
-      "detected_types": "nehoda",
-      "severity_label": "Střední (2)"
-    }
-  },
-  {
-    "id": "live-pozary_jmk-fa72a1517e3a",
-    "incident_code": "DZ-20261224-0622-A85F",
-    "title": "Na 207. kilometru dálnice D1 ve směru na Ostravu došlo k dopravní nehodě osobního automobilu, který…",
-    "canonical_summary": "Na 207. kilometru dálnice D1 ve směru na Ostravu došlo k dopravní nehodě osobního automobilu, který narazil do svodidel. Na místo události vyjely složky integrovaného záchranného systému.",
-    "category": "nehoda",
-    "severity": "MEDIUM",
-    "region_code": "JMK",
-    "municipality": "Ostrava",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        18.26365,
-        49.82437
-      ],
-      "latitude": 49.82437,
-      "longitude": 18.26365
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-24T06:22:00+00:00",
-    "last_updated": "2026-12-24T06:22:00+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "POZARY_JMK"
-    ],
-    "source_url": "https://www.pozary.cz/clanek/311655-na-207-kilometru-dalnice-d1-ve-smeru-na-ostravu-doslo-k/",
-    "sources": [
-      {
-        "source_name": "POZARY_JMK",
-        "source_id": "https://www.pozary.cz/clanek/311655-na-207-kilometru-dalnice-d1-ve-smeru-na-ostravu-doslo-k/",
-        "source_url": "https://www.pozary.cz/clanek/311655-na-207-kilometru-dalnice-d1-ve-smeru-na-ostravu-doslo-k/",
-        "title": "Na 207. kilometru dálnice D1 ve směru na Ostravu došlo k dopravní nehodě osobního automobilu, který…",
-        "published_at": "2026-12-24T06:22:00+00:00"
       }
     ],
     "metadata": {
