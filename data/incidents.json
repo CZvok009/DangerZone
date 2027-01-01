@@ -1,5 +1,49 @@
 [
   {
+    "id": "live-tydenik_policie-2c0509922976",
+    "incident_code": "DZ-20270101-0302-89AF",
+    "title": "Legenda o investičním účtu připravila ženu z Olomoucka o úspory",
+    "canonical_summary": "Kyberpodvodníci si neberou volno ani o vánočních svátcích. Začátkem týdne se na olomoucké policisty obrátila žena z Olomouce, kterou neznámý pachatel připravil o téměř 36 tisíc korun. Předtím ji kontaktoval prostřednictvím aplikace WhatsApp a sdělil jí, že na zapomenutém investičním účtu má 350 tisíc korun. Následně ženě nabídl pomoc s jejich převedením na běžný účet. […] Zdroj",
+    "category": "kriminalita",
+    "severity": "LOW",
+    "region_code": "OLK",
+    "municipality": "Olomouc",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        17.25358,
+        49.59513
+      ],
+      "latitude": 49.59513,
+      "longitude": 17.25358
+    },
+    "status": "ACTIVE",
+    "first_seen": "2027-01-01T03:02:29+00:00",
+    "last_updated": "2027-01-01T03:02:29+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/legenda-o-investicnim-uctu-pripravila-zenu-z-olomoucka-o-uspory/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542648",
+        "source_url": "https://tydenikpolicie.cz/legenda-o-investicnim-uctu-pripravila-zenu-z-olomoucka-o-uspory/",
+        "title": "Legenda o investičním účtu připravila ženu z Olomoucka o úspory",
+        "published_at": "2027-01-01T03:02:29+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "OLK",
+      "detected_types": "podvod",
+      "severity_label": "Nízká (1)"
+    }
+  },
+  {
     "id": "live-tydenik_policie-e9cdd47e9b0d",
     "incident_code": "DZ-20261231-1921-18D9",
     "title": "Pacient na Plzeňsku utekl ze sanitky. Srazilo ho auto a na místě zemřel",
@@ -569,50 +613,6 @@
       "region_code": "PLK",
       "detected_types": "jiné",
       "severity_label": "Nízká (1)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-27357ce2f291",
-    "incident_code": "DZ-20261231-0812-B88B",
-    "title": "Českobudějovičtí policisté pátrají po neznámém cyklistovi",
-    "canonical_summary": "Českobudějovičtí dopravní policisté se obrací na sdělovací prostředky a širokou veřejnost se žádostí o zveřejnění výzvy k dopravní nehodě, která se stala dne 17. prosince, okolo 14:00 hodin, na ulici Riegrova v Českých Budějovicích. U domu č.p. 1 došlo ke srážce cyklisty a chodkyně, která šla ulicí 28. října. Po střetu upadli oba na zem. […] Zdroj",
-    "category": "pohřešovaní",
-    "severity": "HIGH",
-    "region_code": "JHC",
-    "municipality": "České Budějovice",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        14.47614,
-        48.97668
-      ],
-      "latitude": 48.97668,
-      "longitude": 14.47614
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-31T08:12:29+00:00",
-    "last_updated": "2026-12-31T08:12:29+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/ceskobudejovicti-policiste-patraji-po-neznamem-cyklistovi-je-pravdepodobne-hluchonemy/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542689",
-        "source_url": "https://tydenikpolicie.cz/ceskobudejovicti-policiste-patraji-po-neznamem-cyklistovi-je-pravdepodobne-hluchonemy/",
-        "title": "Českobudějovičtí policisté pátrají po neznámém cyklistovi",
-        "published_at": "2026-12-31T08:12:29+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "JHC",
-      "detected_types": "pátrání, nehoda",
-      "severity_label": "Vysoká (3)"
     }
   },
   {
