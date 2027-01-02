@@ -1,5 +1,181 @@
 [
   {
+    "id": "live-pozary_jmk-32d62d6d7952",
+    "incident_code": "DZ-20270102-1317-25DC",
+    "title": "HasiNET v roce 2026 vyhlásil poplach u tisíců zásahů, jednotky v přehledné aplikaci denně sledují i svou akceschopnost",
+    "canonical_summary": "Když se na konci roku ohlédneme za tím, co všechno se v aplikaci Hasinet za uplynulých dvanáct měsíců odehrálo, nebyla to jen obyčejná čísla v záznamech. Byly to skutečné situace, kdy hasiči nechávali rozdělanou práci, vstávali uprostřed noci a vyráželi pomáhat tam, kde bylo potřeba.",
+    "category": "nehoda",
+    "severity": "LOW",
+    "region_code": "JMK",
+    "municipality": "Jihomoravský kraj",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60371,
+        49.19477
+      ],
+      "latitude": 49.19477,
+      "longitude": 16.60371
+    },
+    "status": "ACTIVE",
+    "first_seen": "2027-01-02T13:17:00+00:00",
+    "last_updated": "2027-01-02T13:17:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/311935-hasinet-v-roce-2026-vyhlasil-poplach-u-tisicu-zasahu-jednotky-v-prehledne-aplikaci-denne-sleduji-i-svou-akceschopnost/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/311935-hasinet-v-roce-2026-vyhlasil-poplach-u-tisicu-zasahu-jednotky-v-prehledne-aplikaci-denne-sleduji-i-svou-akceschopnost/",
+        "source_url": "https://www.pozary.cz/clanek/311935-hasinet-v-roce-2026-vyhlasil-poplach-u-tisicu-zasahu-jednotky-v-prehledne-aplikaci-denne-sleduji-i-svou-akceschopnost/",
+        "title": "HasiNET v roce 2026 vyhlásil poplach u tisíců zásahů, jednotky v přehledné aplikaci denně sledují i svou akceschopnost",
+        "published_at": "2027-01-02T13:17:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "jiné",
+      "severity_label": "Nízká (1)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-a2dfc5b1f52b",
+    "incident_code": "DZ-20270102-1012-669A",
+    "title": "Na silnici číslo 414 u obce Dobré Pole došlo k havárii motocyklu k místu události tak zamířily…",
+    "canonical_summary": "Na silnici číslo 414 u obce Dobré Pole došlo k havárii motocyklu k místu události tak zamířily složky IZS.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Jihomoravský kraj",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60371,
+        49.19524
+      ],
+      "latitude": 49.19524,
+      "longitude": 16.60371
+    },
+    "status": "ACTIVE",
+    "first_seen": "2027-01-02T10:12:00+00:00",
+    "last_updated": "2027-01-02T10:12:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/312032-na-silnici-cislo-414-u-obce-dobre-pole-doslo-k-havarii-motocyklu/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/312032-na-silnici-cislo-414-u-obce-dobre-pole-doslo-k-havarii-motocyklu/",
+        "source_url": "https://www.pozary.cz/clanek/312032-na-silnici-cislo-414-u-obce-dobre-pole-doslo-k-havarii-motocyklu/",
+        "title": "Na silnici číslo 414 u obce Dobré Pole došlo k havárii motocyklu k místu události tak zamířily…",
+        "published_at": "2027-01-02T10:12:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "havárie",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-49a013f1b40a",
+    "incident_code": "DZ-20270102-0845-D14E",
+    "title": "Pro podezřelého z napadení nožem si na ubytovnu na Strakonicku došla zásahová jednotka",
+    "canonical_summary": "Hned v první den v roce musela vyjet do akce jihočeská zásahová jednotka. V dopoledních hodinách mířili policisté do jedné ubytovny na Strakonicku, aby zadrželi muže, který měl několik hodin předtím v prostorách ubytovny napadnout jiného muže nožem. Způsobil mu zranění, které si vyžádalo lékařské ošetření ve strakonické nemocnici. „Na místě zasahovala posádka rychlé zdravotnické […] Zdroj",
+    "category": "kriminalita",
+    "severity": "HIGH",
+    "region_code": "JHC",
+    "municipality": "Strakonice",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        13.90075,
+        49.26157
+      ],
+      "latitude": 49.26157,
+      "longitude": 13.90075
+    },
+    "status": "ACTIVE",
+    "first_seen": "2027-01-02T08:45:16+00:00",
+    "last_updated": "2027-01-02T08:45:16+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/pro-podezreleho-z-napadeni-nozem-si-na-ubytovnu-na-strakonicku-dosla-zasahova-jednotka/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542824",
+        "source_url": "https://tydenikpolicie.cz/pro-podezreleho-z-napadeni-nozem-si-na-ubytovnu-na-strakonicku-dosla-zasahova-jednotka/",
+        "title": "Pro podezřelého z napadení nožem si na ubytovnu na Strakonicku došla zásahová jednotka",
+        "published_at": "2027-01-02T08:45:16+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "JHC",
+      "detected_types": "zranění",
+      "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-tydenik_policie-83ec26cd1bd8",
+    "incident_code": "DZ-20270102-0840-5441",
+    "title": "V lese v Chomutově byl nalezen muž v ohrožení života",
+    "canonical_summary": "V pondělí 28. prosince odpoledne vyjížděla hlídka strážnic Městské policie Chomutov do lokality Kamenný Vrch. Na základě oznámení Policie ČR se měl v přilehlém lesíku nacházet muž, u kterého panovala obava o jeho život. Strážnice po příjezdu nalezly nedaleko cesty muže, který zpočátku na jejich oslovení nereagoval. Vzhledem k jeho stavu rozhodly o přivolání zdravotnické […] Zdroj",
+    "category": "kriminalita",
+    "severity": "LOW",
+    "region_code": "ULK",
+    "municipality": "Chomutov",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        13.41493,
+        50.46419
+      ],
+      "latitude": 50.46419,
+      "longitude": 13.41493
+    },
+    "status": "ACTIVE",
+    "first_seen": "2027-01-02T08:40:56+00:00",
+    "last_updated": "2027-01-02T08:40:56+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "TYDENIK_POLICIE"
+    ],
+    "source_url": "https://tydenikpolicie.cz/v-lese-v-chomutove-byl-nalezen-muz-v-ohrozeni-zivota/",
+    "sources": [
+      {
+        "source_name": "TYDENIK_POLICIE",
+        "source_id": "https://tydenikpolicie.cz/?p=542820",
+        "source_url": "https://tydenikpolicie.cz/v-lese-v-chomutove-byl-nalezen-muz-v-ohrozeni-zivota/",
+        "title": "V lese v Chomutově byl nalezen muž v ohrožení života",
+        "published_at": "2027-01-02T08:40:56+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Týdeník Policie",
+      "region_code": "ULK",
+      "detected_types": "jiné",
+      "severity_label": "Nízká (1)"
+    }
+  },
+  {
     "id": "live-pozary_jmk-a721deb68bb5",
     "incident_code": "DZ-20270102-0426-16FC",
     "title": "Krátce před půl šestou byl na linku tísňového volání HZS Jihomoravského kraje nahlášen požár domu v…",
@@ -569,94 +745,6 @@
       "region_code": "PLK",
       "detected_types": "zranění, nehoda",
       "severity_label": "Vysoká (3)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-b679a2d59537",
-    "incident_code": "DZ-20270101-0917-EE55",
-    "title": "Královéhradečtí záchranáři zasahovali během silvestrovské noci u 89 událostí",
-    "canonical_summary": "Operátoři tísňové linky 155 přijali během silvestrovské noci v Královéhradeckém kraji více než stovku volání a výjezdové skupiny zasahovaly u 89 událostí. Oproti loňskému přelomu roku, kdy evidovali 78 událostí, jde o nárůst o 11. Provoz byl vyšší také ve srovnání s běžnou noční službou, během které posádky vyjíždějí přibližně k 60 událostem. Přelom roku […] Zdroj",
-    "category": "kriminalita",
-    "severity": "LOW",
-    "region_code": "HKK",
-    "municipality": "Hradec Králové",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        15.83677,
-        50.21113
-      ],
-      "latitude": 50.21113,
-      "longitude": 15.83677
-    },
-    "status": "ACTIVE",
-    "first_seen": "2027-01-01T09:17:54+00:00",
-    "last_updated": "2027-01-01T09:17:54+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/kralovehradecti-zachranari-zasahovali-behem-silvestrovske-noci-u-89-udalosti/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542755",
-        "source_url": "https://tydenikpolicie.cz/kralovehradecti-zachranari-zasahovali-behem-silvestrovske-noci-u-89-udalosti/",
-        "title": "Královéhradečtí záchranáři zasahovali během silvestrovské noci u 89 událostí",
-        "published_at": "2027-01-01T09:17:54+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "HKK",
-      "detected_types": "jiné",
-      "severity_label": "Nízká (1)"
-    }
-  },
-  {
-    "id": "live-tydenik_policie-25700ddee3e6",
-    "incident_code": "DZ-20270101-0909-DC0E",
-    "title": "Moravskoslezští záchranáři se na Silvestra nezastavili",
-    "canonical_summary": "Posádky ZZS MSK vyjížděly v průběhu silvestrovské noci téměř ke třem stovkám případů. Jen v prvních šesti hodinách nového roku přitom záchranáři ošetřovali 140 pacientů (o 25 více, než před rokem). Množství zásahů bylo v prvních hodinách letošního roku více než dvojnásobné oproti běžným nocím, stejně, jako tomu bylo i během předchozích Silvestrů. Téměř polovina […] Zdroj",
-    "category": "kriminalita",
-    "severity": "LOW",
-    "region_code": "MSK",
-    "municipality": "Moravskoslezský kraj",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        18.26471,
-        49.81696
-      ],
-      "latitude": 49.81696,
-      "longitude": 18.26471
-    },
-    "status": "ACTIVE",
-    "first_seen": "2027-01-01T09:09:05+00:00",
-    "last_updated": "2027-01-01T09:09:05+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "TYDENIK_POLICIE"
-    ],
-    "source_url": "https://tydenikpolicie.cz/moravskoslezsti-zachranari-se-na-silvestra-nezastavili/",
-    "sources": [
-      {
-        "source_name": "TYDENIK_POLICIE",
-        "source_id": "https://tydenikpolicie.cz/?p=542754",
-        "source_url": "https://tydenikpolicie.cz/moravskoslezsti-zachranari-se-na-silvestra-nezastavili/",
-        "title": "Moravskoslezští záchranáři se na Silvestra nezastavili",
-        "published_at": "2027-01-01T09:09:05+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Týdeník Policie",
-      "region_code": "MSK",
-      "detected_types": "jiné",
-      "severity_label": "Nízká (1)"
     }
   },
   {
@@ -1669,94 +1757,6 @@
       "region_code": "JMK",
       "detected_types": "požár",
       "severity_label": "Střední (2)"
-    }
-  },
-  {
-    "id": "live-pozary_jmk-0dc2699d96bb",
-    "incident_code": "DZ-20261227-0854-4E09",
-    "title": "Jihomoravští hasiči vyjeli o Vánocích k 90 událostem, dopravních nehod bylo víc než loni",
-    "canonical_summary": "Během tří vánočních svátků vyjeli jihomoravští hasiči celkem k 90 událostem, loni jich za stejné období evidovali 126. Požárů řešili jedenáct, tedy méně než loňských čtrnáct.",
-    "category": "požár",
-    "severity": "MEDIUM",
-    "region_code": "JMK",
-    "municipality": "Jihomoravský kraj",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        16.60315,
-        49.19759
-      ],
-      "latitude": 49.19759,
-      "longitude": 16.60315
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-27T08:54:00+00:00",
-    "last_updated": "2026-12-27T08:54:00+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "POZARY_JMK"
-    ],
-    "source_url": "https://www.pozary.cz/clanek/311763-jihomoravsti-hasici-vyjeli-o-vanocich-k-90-udalostem-dopravnich-nehod-bylo-vic-nez-loni/",
-    "sources": [
-      {
-        "source_name": "POZARY_JMK",
-        "source_id": "https://www.pozary.cz/clanek/311763-jihomoravsti-hasici-vyjeli-o-vanocich-k-90-udalostem-dopravnich-nehod-bylo-vic-nez-loni/",
-        "source_url": "https://www.pozary.cz/clanek/311763-jihomoravsti-hasici-vyjeli-o-vanocich-k-90-udalostem-dopravnich-nehod-bylo-vic-nez-loni/",
-        "title": "Jihomoravští hasiči vyjeli o Vánocích k 90 událostem, dopravních nehod bylo víc než loni",
-        "published_at": "2026-12-27T08:54:00+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Požáry.cz (JMK)",
-      "region_code": "JMK",
-      "detected_types": "požár, nehoda",
-      "severity_label": "Střední (2)"
-    }
-  },
-  {
-    "id": "live-pozary_jmk-4b0e4afd8ed8",
-    "incident_code": "DZ-20261226-1500-3108",
-    "title": "V ulici Odbojářská v Brně došlo k dopravní nehodě osobního automobilu a cyklisty. Nehoda si…",
-    "canonical_summary": "V ulici Odbojářská v Brně došlo k dopravní nehodě osobního automobilu a cyklisty. Nehoda si vyžádala také zraněný osoby, kterou ošetřila zdravotnická záchranná služba.",
-    "category": "nehoda",
-    "severity": "HIGH",
-    "region_code": "JMK",
-    "municipality": "Brno",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        16.60857,
-        49.19119
-      ],
-      "latitude": 49.19119,
-      "longitude": 16.60857
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-26T15:00:00+00:00",
-    "last_updated": "2026-12-26T15:00:00+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "POZARY_JMK"
-    ],
-    "source_url": "https://www.pozary.cz/clanek/311732-v-ulici-odbojarska-v-brne-doslo-k-dopravni-nehode-osobniho/",
-    "sources": [
-      {
-        "source_name": "POZARY_JMK",
-        "source_id": "https://www.pozary.cz/clanek/311732-v-ulici-odbojarska-v-brne-doslo-k-dopravni-nehode-osobniho/",
-        "source_url": "https://www.pozary.cz/clanek/311732-v-ulici-odbojarska-v-brne-doslo-k-dopravni-nehode-osobniho/",
-        "title": "V ulici Odbojářská v Brně došlo k dopravní nehodě osobního automobilu a cyklisty. Nehoda si…",
-        "published_at": "2026-12-26T15:00:00+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Požáry.cz (JMK)",
-      "region_code": "JMK",
-      "detected_types": "zranění, nehoda",
-      "severity_label": "Vysoká (3)"
     }
   }
 ]
