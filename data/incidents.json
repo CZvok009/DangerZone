@@ -1,5 +1,49 @@
 [
   {
+    "id": "live-pozary_jmk-a721deb68bb5",
+    "incident_code": "DZ-20270102-0426-16FC",
+    "title": "Krátce před půl šestou byl na linku tísňového volání HZS Jihomoravského kraje nahlášen požár domu v…",
+    "canonical_summary": "Krátce před půl šestou byl na linku tísňového volání HZS Jihomoravského kraje nahlášen požár domu v ulici Preslova v Brně. Na místo tak vyjelo několik hasičských vozidel. Průjezd po komunikaci v místě zásahu je omezen.",
+    "category": "požár",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Brno",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60537,
+        49.19662
+      ],
+      "latitude": 49.19662,
+      "longitude": 16.60537
+    },
+    "status": "ACTIVE",
+    "first_seen": "2027-01-02T04:26:00+00:00",
+    "last_updated": "2027-01-02T04:26:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/312027-kratce-pred-pul-sestou-byl-na-linku-tisnoveho-volani-hzs/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/312027-kratce-pred-pul-sestou-byl-na-linku-tisnoveho-volani-hzs/",
+        "source_url": "https://www.pozary.cz/clanek/312027-kratce-pred-pul-sestou-byl-na-linku-tisnoveho-volani-hzs/",
+        "title": "Krátce před půl šestou byl na linku tísňového volání HZS Jihomoravského kraje nahlášen požár domu v…",
+        "published_at": "2027-01-02T04:26:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "požár",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
     "id": "live-pozary_jmk-8a4f4db524d3",
     "incident_code": "DZ-20270101-2126-7535",
     "title": "V souvislosti se silným větrem zasahovali hasiči v Jihomoravském kraji mezi 19. a 22. hodinou u…",
@@ -1705,50 +1749,6 @@
         "source_url": "https://www.pozary.cz/clanek/311732-v-ulici-odbojarska-v-brne-doslo-k-dopravni-nehode-osobniho/",
         "title": "V ulici Odbojářská v Brně došlo k dopravní nehodě osobního automobilu a cyklisty. Nehoda si…",
         "published_at": "2026-12-26T15:00:00+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Požáry.cz (JMK)",
-      "region_code": "JMK",
-      "detected_types": "zranění, nehoda",
-      "severity_label": "Vysoká (3)"
-    }
-  },
-  {
-    "id": "live-pozary_jmk-ac05d0b04581",
-    "incident_code": "DZ-20261226-1211-D63B",
-    "title": "Na 196. kilometru dálnice D1 v Brně zasahují profesionální hasiči u dopravní nehody tří osobních…",
-    "canonical_summary": "Na 196. kilometru dálnice D1 v Brně zasahují profesionální hasiči u dopravní nehody tří osobních automobilů. Dvě zraněné osoby si do své péče převzala zdravotnická záchranná služba.",
-    "category": "nehoda",
-    "severity": "HIGH",
-    "region_code": "JMK",
-    "municipality": "Brno",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        16.61045,
-        49.19264
-      ],
-      "latitude": 49.19264,
-      "longitude": 16.61045
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-26T12:11:00+00:00",
-    "last_updated": "2026-12-26T12:11:00+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "POZARY_JMK"
-    ],
-    "source_url": "https://www.pozary.cz/clanek/311726-na-196-kilometru-dalnice-d1-v-brne-zasahuji-profesionalni/",
-    "sources": [
-      {
-        "source_name": "POZARY_JMK",
-        "source_id": "https://www.pozary.cz/clanek/311726-na-196-kilometru-dalnice-d1-v-brne-zasahuji-profesionalni/",
-        "source_url": "https://www.pozary.cz/clanek/311726-na-196-kilometru-dalnice-d1-v-brne-zasahuji-profesionalni/",
-        "title": "Na 196. kilometru dálnice D1 v Brně zasahují profesionální hasiči u dopravní nehody tří osobních…",
-        "published_at": "2026-12-26T12:11:00+00:00"
       }
     ],
     "metadata": {
