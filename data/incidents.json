@@ -1,5 +1,93 @@
 [
   {
+    "id": "live-pozary_jmk-8a4f4db524d3",
+    "incident_code": "DZ-20270101-2126-7535",
+    "title": "V souvislosti se silným větrem zasahovali hasiči v Jihomoravském kraji mezi 19. a 22. hodinou u…",
+    "canonical_summary": "V souvislosti se silným větrem zasahovali hasiči v Jihomoravském kraji mezi 19. a 22. hodinou u celkem 18 událostí. Ve všech případech se jednalo o popadané stromy na komunikacích, které hasiči motorovými pilami rozřezali a odstranili.",
+    "category": "počasí",
+    "severity": "LOW",
+    "region_code": "JMK",
+    "municipality": "Jihomoravský kraj",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60697,
+        49.19198
+      ],
+      "latitude": 49.19198,
+      "longitude": 16.60697
+    },
+    "status": "ACTIVE",
+    "first_seen": "2027-01-01T21:26:00+00:00",
+    "last_updated": "2027-01-01T21:26:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/312017-v-souvislosti-se-silnym-vetrem-zasahovali-hasici-v-jihomoravskem/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/312017-v-souvislosti-se-silnym-vetrem-zasahovali-hasici-v-jihomoravskem/",
+        "source_url": "https://www.pozary.cz/clanek/312017-v-souvislosti-se-silnym-vetrem-zasahovali-hasici-v-jihomoravskem/",
+        "title": "V souvislosti se silným větrem zasahovali hasiči v Jihomoravském kraji mezi 19. a 22. hodinou u…",
+        "published_at": "2027-01-01T21:26:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "strom",
+      "severity_label": "Nízká (1)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-dc848d5330fc",
+    "incident_code": "DZ-20270101-1844-277B",
+    "title": "Na silnici číslo 362 u obce Rozsíčka došlo k dopravní nehodě osobního automobilu, který narazil do…",
+    "canonical_summary": "Na silnici číslo 362 u obce Rozsíčka došlo k dopravní nehodě osobního automobilu, který narazil do spadlého stromu. Na místo vyjeli profesionální hasiči a policisté.",
+    "category": "nehoda",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Jihomoravský kraj",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.60537,
+        49.19866
+      ],
+      "latitude": 49.19866,
+      "longitude": 16.60537
+    },
+    "status": "ACTIVE",
+    "first_seen": "2027-01-01T18:44:00+00:00",
+    "last_updated": "2027-01-01T18:44:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/312010-na-silnici-cislo-362-u-obce-rozsicka-doslo-k-dopravni-nehode/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/312010-na-silnici-cislo-362-u-obce-rozsicka-doslo-k-dopravni-nehode/",
+        "source_url": "https://www.pozary.cz/clanek/312010-na-silnici-cislo-362-u-obce-rozsicka-doslo-k-dopravni-nehode/",
+        "title": "Na silnici číslo 362 u obce Rozsíčka došlo k dopravní nehodě osobního automobilu, který narazil do…",
+        "published_at": "2027-01-01T18:44:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "nehoda, strom",
+      "severity_label": "Střední (2)"
+    }
+  },
+  {
     "id": "live-tydenik_policie-deb2b6b77cbd",
     "incident_code": "DZ-20270101-1825-49DB",
     "title": "Dva výbuchy v ruce a více než devadesát výjezdů. Zlínští záchranáři se pochlubili ale také psím příběhem se šťastným koncem",
@@ -129,6 +217,50 @@
       "region_code": "PHA",
       "detected_types": "úmrtí",
       "severity_label": "Vysoká (3)"
+    }
+  },
+  {
+    "id": "live-pozary_jmk-877f6fbadb91",
+    "incident_code": "DZ-20270101-1637-B3DB",
+    "title": "K požáru rodinného domu v Lysicích vyjela místní jednotka společně s dalšími jednotkami. Požár…",
+    "canonical_summary": "K požáru rodinného domu v Lysicích vyjela místní jednotka společně s dalšími jednotkami.",
+    "category": "požár",
+    "severity": "MEDIUM",
+    "region_code": "JMK",
+    "municipality": "Jihomoravský kraj",
+    "spatial": {
+      "type": "Point",
+      "coordinates": [
+        16.6028,
+        49.1927
+      ],
+      "latitude": 49.1927,
+      "longitude": 16.6028
+    },
+    "status": "ACTIVE",
+    "first_seen": "2027-01-01T16:37:00+00:00",
+    "last_updated": "2027-01-01T16:37:00+00:00",
+    "event_count": 1,
+    "confidence_score": 0.85,
+    "source_names": [
+      "POZARY_JMK"
+    ],
+    "source_url": "https://www.pozary.cz/clanek/312019-k-pozaru-rodinneho-domu-v-lysicich-vyjela-mistni-jednotka/",
+    "sources": [
+      {
+        "source_name": "POZARY_JMK",
+        "source_id": "https://www.pozary.cz/clanek/312019-k-pozaru-rodinneho-domu-v-lysicich-vyjela-mistni-jednotka/",
+        "source_url": "https://www.pozary.cz/clanek/312019-k-pozaru-rodinneho-domu-v-lysicich-vyjela-mistni-jednotka/",
+        "title": "K požáru rodinného domu v Lysicích vyjela místní jednotka společně s dalšími jednotkami. Požár…",
+        "published_at": "2027-01-01T16:37:00+00:00"
+      }
+    ],
+    "metadata": {
+      "is_live": true,
+      "source_label": "Požáry.cz (JMK)",
+      "region_code": "JMK",
+      "detected_types": "požár",
+      "severity_label": "Střední (2)"
     }
   },
   {
@@ -1625,138 +1757,6 @@
       "region_code": "JMK",
       "detected_types": "zranění, nehoda",
       "severity_label": "Vysoká (3)"
-    }
-  },
-  {
-    "id": "live-pozary_jmk-b2b4629d8897",
-    "incident_code": "DZ-20261225-0444-0F31",
-    "title": "Na 204. kilometru dálnice D1 ve směru na Brno došlo k havárii nákladního vozidla, které narazilo do…",
-    "canonical_summary": "Na 204. kilometru dálnice D1 ve směru na Brno došlo k havárii nákladního vozidla, které narazilo do svodidel. Po nehodě zůstal neprůjezdný levý jízdní pruh. Na místo události zamířily složky integrovaného záchranného systému včetně hasičů, kteří zajistili místo nehody a provedli nezbytná opatření.",
-    "category": "nehoda",
-    "severity": "MEDIUM",
-    "region_code": "JMK",
-    "municipality": "Brno",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        16.60305,
-        49.19816
-      ],
-      "latitude": 49.19816,
-      "longitude": 16.60305
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-25T04:44:00+00:00",
-    "last_updated": "2026-12-25T04:44:00+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "POZARY_JMK"
-    ],
-    "source_url": "https://www.pozary.cz/clanek/311684-na-204-kilometru-dalnice-d1-ve-smeru-na-brno-doslo-k-havarii/",
-    "sources": [
-      {
-        "source_name": "POZARY_JMK",
-        "source_id": "https://www.pozary.cz/clanek/311684-na-204-kilometru-dalnice-d1-ve-smeru-na-brno-doslo-k-havarii/",
-        "source_url": "https://www.pozary.cz/clanek/311684-na-204-kilometru-dalnice-d1-ve-smeru-na-brno-doslo-k-havarii/",
-        "title": "Na 204. kilometru dálnice D1 ve směru na Brno došlo k havárii nákladního vozidla, které narazilo do…",
-        "published_at": "2026-12-25T04:44:00+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Požáry.cz (JMK)",
-      "region_code": "JMK",
-      "detected_types": "nehoda, havárie",
-      "severity_label": "Střední (2)"
-    }
-  },
-  {
-    "id": "live-pozary_jmk-67e7685eaf28",
-    "incident_code": "DZ-20261224-1610-263E",
-    "title": "V ulici Kociánka v Brně došlo k havárii osobního automobilu, který narazil do sloupu. Na místě…",
-    "canonical_summary": "V ulici Kociánka v Brně došlo k havárii osobního automobilu, který narazil do sloupu. Na místě události zasahují složky integrovaného záchranného systému, které provádějí záchranné a vyprošťovací práce.",
-    "category": "nehoda",
-    "severity": "MEDIUM",
-    "region_code": "JMK",
-    "municipality": "Brno",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        16.6065,
-        49.19326
-      ],
-      "latitude": 49.19326,
-      "longitude": 16.6065
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-24T16:10:00+00:00",
-    "last_updated": "2026-12-24T16:10:00+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "POZARY_JMK"
-    ],
-    "source_url": "https://www.pozary.cz/clanek/311676-v-ulici-kocianka-v-brne-doslo-k-havarii-osobniho-automobilu/",
-    "sources": [
-      {
-        "source_name": "POZARY_JMK",
-        "source_id": "https://www.pozary.cz/clanek/311676-v-ulici-kocianka-v-brne-doslo-k-havarii-osobniho-automobilu/",
-        "source_url": "https://www.pozary.cz/clanek/311676-v-ulici-kocianka-v-brne-doslo-k-havarii-osobniho-automobilu/",
-        "title": "V ulici Kociánka v Brně došlo k havárii osobního automobilu, který narazil do sloupu. Na místě…",
-        "published_at": "2026-12-24T16:10:00+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Požáry.cz (JMK)",
-      "region_code": "JMK",
-      "detected_types": "havárie",
-      "severity_label": "Střední (2)"
-    }
-  },
-  {
-    "id": "live-pozary_jmk-647854d31863",
-    "incident_code": "DZ-20261224-1400-F55C",
-    "title": "Třicet jihomoravských hasičů uspělo u soudu, vedení sboru musí znovu posoudit jejich pohotovost",
-    "canonical_summary": "Krajský soud v Brně ve třech rozsudcích zrušil rozhodnutí ředitele Hasičského záchranného sboru Jihomoravského kraje i předcházející usnesení ředitelky jeho kanceláře a věci vrátil k dalšímu řízení. Týkají se celkem třiceti příslušníků, kteří se domáhali doplatků služebního příjmu v souvislosti se služební pohotovostí. První rozsudek soud vydal 20. října 2026, další dva 19. listopadu 2026.",
-    "category": "nehoda",
-    "severity": "LOW",
-    "region_code": "JMK",
-    "municipality": "Brno",
-    "spatial": {
-      "type": "Point",
-      "coordinates": [
-        16.60308,
-        49.19267
-      ],
-      "latitude": 49.19267,
-      "longitude": 16.60308
-    },
-    "status": "ACTIVE",
-    "first_seen": "2026-12-24T14:00:00+00:00",
-    "last_updated": "2026-12-24T14:00:00+00:00",
-    "event_count": 1,
-    "confidence_score": 0.85,
-    "source_names": [
-      "POZARY_JMK"
-    ],
-    "source_url": "https://www.pozary.cz/clanek/311522-tricet-jihomoravskych-hasicu-uspelo-u-soudu-vedeni-sboru-musi-znovu-posoudit-jejich-pohotovost/",
-    "sources": [
-      {
-        "source_name": "POZARY_JMK",
-        "source_id": "https://www.pozary.cz/clanek/311522-tricet-jihomoravskych-hasicu-uspelo-u-soudu-vedeni-sboru-musi-znovu-posoudit-jejich-pohotovost/",
-        "source_url": "https://www.pozary.cz/clanek/311522-tricet-jihomoravskych-hasicu-uspelo-u-soudu-vedeni-sboru-musi-znovu-posoudit-jejich-pohotovost/",
-        "title": "Třicet jihomoravských hasičů uspělo u soudu, vedení sboru musí znovu posoudit jejich pohotovost",
-        "published_at": "2026-12-24T14:00:00+00:00"
-      }
-    ],
-    "metadata": {
-      "is_live": true,
-      "source_label": "Požáry.cz (JMK)",
-      "region_code": "JMK",
-      "detected_types": "jiné",
-      "severity_label": "Nízká (1)"
     }
   }
 ]
